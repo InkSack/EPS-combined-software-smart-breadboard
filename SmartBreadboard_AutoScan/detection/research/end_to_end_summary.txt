@@ -1,0 +1,12 @@
+Single [('V4', {'correct': 23, 'wrong': 5}), ('V5', {'correct': 25, 'wrong': 1})]
+White paper {'gt': 102, 'matched': 87, 'pred': 94, 'correct': 85} {'gt': 102, 'matched': 88, 'correct': 87, 'pred': 90}
+Breadboard {'gt': 102, 'matched': 87, 'pred': 94, 'correct': 85} {'gt': 102, 'matched': 88, 'correct': 87, 'pred': 90}
+Negative blank Single part []
+Negative blank White paper []
+Negative blank Breadboard []
+Negative wire Single part []
+Negative wire White paper []
+Negative wire Breadboard []
+Negative dots Single part []
+Negative dots White paper []
+Negative dots Breadboard []

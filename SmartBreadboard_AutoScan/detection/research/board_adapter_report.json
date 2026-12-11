@@ -1,0 +1,41 @@
+{
+  "training_views": 1475,
+  "validation_views": 68,
+  "counts_by_source": {
+    "archived real individual photo": 186,
+    "individual augmented": 186,
+    "synthetic mounted component": 210,
+    "synthetic mounted augmented": 210,
+    "synthetic board negative": 105,
+    "procedural top-view package crop": 290,
+    "new real mounted crop": 81,
+    "new real mounted augmented": 210,
+    "new real negative": 65
+  },
+  "training_by_class": {
+    "Resistor": 216,
+    "Diode": 77,
+    "Inductor": 34,
+    "Fuse": 24,
+    "Electrolytic capacitor": 196,
+    "Ceramic capacitor": 140,
+    "Film capacitor": 28,
+    "LED": 114,
+    "Transistor / TO-92": 106,
+    "TO-220 semiconductor": 76,
+    "DIP integrated circuit": 58,
+    "Photoresistor": 14,
+    "Thermistor": 8,
+    "Push button": 78,
+    "Potentiometer": 64,
+    "Bridge rectifier": 12,
+    "Rocker switch": 10,
+    "7-segment display": 10,
+    "Buzzer": 24,
+    "Pin header": 24,
+    "IC socket": 10,
+    "Other": 152
+  },
+  "validation_crop_top1": 0.8676470588235294,
+  "validation_limit": "New adaptation photo-group holdout; previous V8 head may have seen the atlas. Synthetic negatives only. Not scene accuracy."
+}

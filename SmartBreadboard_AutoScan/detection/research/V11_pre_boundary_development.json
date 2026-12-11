@@ -1,0 +1,596 @@
+[
+  {
+    "file": "board_03.jpg",
+    "scale": 1,
+    "truth": 5,
+    "localized": 3,
+    "correct": 3,
+    "accepted": 8,
+    "review": 2,
+    "time_s": 68.5,
+    "matches": [
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.788
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.457
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.407
+      }
+    ],
+    "boxes": [
+      [
+        [
+          376,
+          72,
+          409,
+          106
+        ],
+        "Photoresistor",
+        "Photoresistor"
+      ],
+      [
+        [
+          380,
+          74,
+          459,
+          118
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          173,
+          110,
+          313,
+          181
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          617,
+          111,
+          741,
+          187
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          201,
+          310,
+          338,
+          375
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          119,
+          312,
+          187,
+          367
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          715,
+          334,
+          744,
+          405
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          323,
+          514,
+          360,
+          551
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          144,
+          559,
+          183,
+          578
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          297,
+          656,
+          330,
+          665
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ]
+    ],
+    "info": {
+      "reason": "Background estimated from snapshot (full-frame fallback) | 51 tiles | 320 candidate regions, 286 second-pass comparisons | grid scale ~12px (estimate).",
+      "pitch": 12,
+      "tiles": 51,
+      "proposals": 320,
+      "capped": true
+    }
+  },
+  {
+    "file": "board_03.jpg",
+    "scale": 0.55,
+    "truth": 5,
+    "localized": 4,
+    "correct": 4,
+    "accepted": 7,
+    "review": 4,
+    "time_s": 59.6,
+    "matches": [
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.707
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.482
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.401
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.317
+      }
+    ],
+    "boxes": [
+      [
+        [
+          211,
+          40,
+          243,
+          66
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          57,
+          52,
+          175,
+          78
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          94,
+          55,
+          173,
+          100
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          293,
+          53,
+          314,
+          74
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          315,
+          53,
+          409,
+          111
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          294,
+          76,
+          316,
+          100
+        ],
+        "Potentiometer",
+        "Potentiometer"
+      ],
+      [
+        [
+          294,
+          98,
+          324,
+          121
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          65,
+          170,
+          102,
+          199
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          386,
+          173,
+          425,
+          191
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          389,
+          182,
+          414,
+          227
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          177,
+          282,
+          198,
+          304
+        ],
+        null,
+        "Rocker switch"
+      ]
+    ],
+    "info": {
+      "reason": "Background estimated from snapshot (full-frame fallback) | 16 tiles | 320 candidate regions, 297 second-pass comparisons | grid scale ~8px (estimate).",
+      "pitch": 8,
+      "tiles": 16,
+      "proposals": 320,
+      "capped": true
+    }
+  },
+  {
+    "file": "board_18.jpg",
+    "scale": 1,
+    "truth": 10,
+    "localized": 1,
+    "correct": 1,
+    "accepted": 15,
+    "review": 2,
+    "time_s": 39.0,
+    "matches": [
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.825
+      }
+    ],
+    "boxes": [
+      [
+        [
+          694,
+          258,
+          764,
+          491
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          625,
+          298,
+          689,
+          456
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          641,
+          335,
+          699,
+          371
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          769,
+          350,
+          804,
+          377
+        ],
+        "Film capacitor",
+        "Film capacitor"
+      ],
+      [
+        [
+          732,
+          382,
+          761,
+          416
+        ],
+        null,
+        "Fuse"
+      ],
+      [
+        [
+          528,
+          456,
+          547,
+          472
+        ],
+        "Transistor / TO-92",
+        "Transistor / TO-92"
+      ],
+      [
+        [
+          680,
+          569,
+          703,
+          589
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          698,
+          557,
+          731,
+          577
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          699,
+          566,
+          730,
+          587
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          654,
+          601,
+          678,
+          615
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          708,
+          597,
+          737,
+          617
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          646,
+          630,
+          670,
+          647
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          673,
+          711,
+          699,
+          728
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          729,
+          708,
+          759,
+          754
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          764,
+          737,
+          797,
+          751
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          799,
+          724,
+          828,
+          741
+        ],
+        null,
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          781,
+          903,
+          808,
+          922
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ]
+    ],
+    "info": {
+      "reason": "Background estimated from snapshot (grid support) | 44 tiles | 183 candidate regions, 154 second-pass comparisons | grid scale ~19px (estimate).",
+      "pitch": 19,
+      "tiles": 44,
+      "proposals": 183,
+      "capped": false
+    }
+  },
+  {
+    "file": "board_18.jpg",
+    "scale": 0.55,
+    "truth": 10,
+    "localized": 2,
+    "correct": 2,
+    "accepted": 7,
+    "review": 0,
+    "time_s": 50.8,
+    "matches": [
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.797
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.688
+      }
+    ],
+    "boxes": [
+      [
+        [
+          367,
+          126,
+          377,
+          134
+        ],
+        "Photoresistor",
+        "Photoresistor"
+      ],
+      [
+        [
+          503,
+          150,
+          515,
+          191
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          404,
+          170,
+          421,
+          194
+        ],
+        "Ceramic capacitor",
+        "Ceramic capacitor"
+      ],
+      [
+        [
+          488,
+          162,
+          507,
+          210
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          355,
+          185,
+          383,
+          202
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          398,
+          223,
+          415,
+          253
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          411,
+          297,
+          434,
+          307
+        ],
+        "Resistor",
+        "Resistor"
+      ]
+    ],
+    "info": {
+      "reason": "Background estimated from snapshot (grid support) | 34 tiles | 255 candidate regions, 227 second-pass comparisons | grid scale ~10px (estimate).",
+      "pitch": 10,
+      "tiles": 34,
+      "proposals": 255,
+      "capped": false
+    }
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "synthetic_tiles_train": 240,
+  "synthetic_tiles_test": 40,
+  "real_tiles_train": 37,
+  "real_tiles_test": 15,
+  "training_tokens": 48246,
+  "heldout_tokens": 8072,
+  "validation": {
+    "synthetic": {
+      "tiles": 40,
+      "annotated_bodies": 324,
+      "proposal_hits_iou_0_3": 209,
+      "proposals": 431
+    },
+    "real board tile": {
+      "tiles": 15,
+      "annotated_bodies": 32,
+      "proposal_hits_iou_0_3": 28,
+      "proposals": 266
+    }
+  },
+  "note": "Box proposal recall at IoU 0.3; not final detection/classification accuracy; real boards annotations incomplete."
+}

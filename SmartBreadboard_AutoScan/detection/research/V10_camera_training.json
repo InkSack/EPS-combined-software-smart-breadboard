@@ -1,0 +1,41 @@
+{
+  "train_views": 1743,
+  "val_views": 206,
+  "validation_top1": 0.7669902912621359,
+  "validation_objectness_accuracy": 0.9805825242718447,
+  "counts_by_source": {
+    "real atlas": 186,
+    "atlas camera simulation": 186,
+    "real mounted": 81,
+    "mounted camera simulation": 243,
+    "synthetic mounted": 450,
+    "synthetic mounted degraded": 450,
+    "synthetic negative": 275,
+    "real negative simulation": 78
+  },
+  "training_by_class": {
+    "Resistor": 240,
+    "Diode": 84,
+    "Inductor": 58,
+    "Fuse": 58,
+    "Electrolytic capacitor": 140,
+    "Ceramic capacitor": 112,
+    "Film capacitor": 54,
+    "LED": 116,
+    "Transistor / TO-92": 84,
+    "TO-220 semiconductor": 88,
+    "DIP integrated circuit": 82,
+    "Photoresistor": 18,
+    "Thermistor": 8,
+    "Push button": 74,
+    "Potentiometer": 74,
+    "Bridge rectifier": 14,
+    "Rocker switch": 10,
+    "7-segment display": 10,
+    "Buzzer": 60,
+    "Pin header": 32,
+    "IC socket": 10,
+    "Other": 317
+  },
+  "note": "Holdout of new adaptation atlas file groups and synthetic scenes; old model may have seen some prior photos. Simulations are not real new camera photos and crop accuracy is not scene accuracy."
+}

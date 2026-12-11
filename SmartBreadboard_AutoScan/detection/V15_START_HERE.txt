@@ -1,0 +1,43 @@
+EPS SMART BREADBOARD V15 — NUMBERED BOARD GEOMETRY
+=================================================
+This is a complete standalone package, not a patch. Extract the entire ZIP
+into a new folder. Keep your working V14 folder as a backup.
+
+MAIN DETECTOR + ESP32
+1. Keep your existing working camera firmware. V15 does not require reflashing.
+   If starting fresh, the included firmware is in firmware/EPS_XIAO_Camera.
+   Board: Seeed XIAO ESP32S3; PSRAM OPI; USB CDC On Boot enabled.
+2. Double-click START_Windows.bat (64-bit Python 3.12). Approve installation
+   of dependencies only if your institution permits it.
+3. Connect USB, select COM port, continuous AF and 5 MP snapshot ON.
+   Keep orientation as Correct mirror (left/right) if this matches your camera.
+4. Capture & Scan as usual. V14 detection, memory, calibration and preview remain.
+5. Click V15 Numbered grid (or tick Automatically open numbered grid after
+   board scan). The workbench fits the current snapshot; no empty board needed.
+6. Choose the correct profile: 170 = 17 columns, 400 = 30, 830 = 63.
+   For other layouts choose Custom and set the actual numbered column count
+   and centre E–F spacing in 2.54 mm pitch units. Use Suggest profile if unsure.
+7. Check the labelled A1/J1 and the printed end numbers. Use Reverse numbers
+   or Reverse letters as needed, then Confirm printed numbering. Provisional
+   coordinates are NOT absolute identifiers until confirmed.
+8. Green circle = aperture candidate; orange = estimated/unobserved hole;
+   blue square = probable rail-hole location. Click near a hole to inspect.
+   Export JSON & overlay saves a reusable coordinate map and PNG. No component
+   pins, occupancy, wire endpoints, rail polarity or electrical connections
+   are inferred. Rail rows are provisional and may be omitted.
+9. If automatic fit refuses, use a sharper whole board photo or the
+   4 named visible holes fallback. Choose four visible known holes spanning
+   both banks and both ends; exact corner holes are not mandatory.
+10. Optional: mount printed tags and calibrate once. See V15_GUIDE.md.
+
+GRID-ONLY TEST (no ESP32, no neural model, no training)
+Run START_GRID.bat. On a fresh PC, permit grid-only dependency installation.
+Open research/v11_photos/board_18.jpg. Select 400 / 30 columns.
+This crowded example demonstrates estimated holes below bodies and jumper wires.
+Try research/v11_photos/board_08.jpg with the 830 / 63-column profile.
+The source photos are credited in the previous research manifests.
+
+IMPORTANT: photograph the FULL board, focus sharply and keep it stationary.
+Keep grid calibration separate from V14 component detection. Estimated holes
+are never used to erase component pixels. V15 only locates geometric holes.
+Read V15_GUIDE.md for exact methods, results, limitations and next steps.

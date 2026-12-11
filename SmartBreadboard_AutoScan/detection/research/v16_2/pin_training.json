@@ -1,0 +1,261 @@
+{
+  "model": {
+    "schema": "eps-v16.2-endpoint-logistic",
+    "features": [
+      "ridge_mean",
+      "ridge_support",
+      "head",
+      "tail",
+      "continuation",
+      "gap",
+      "bend",
+      "axis_align",
+      "start_offset",
+      "endpoint_offset",
+      "longest_weak",
+      "residual_mean",
+      "metal_tail",
+      "kind_axial",
+      "kind_dip",
+      "periodic_support",
+      "periodic_continuation",
+      "hole_novelty"
+    ],
+    "mean": [
+      0.5915354891272712,
+      0.6158272085534412,
+      0.6787985959980111,
+      0.587400871622054,
+      0.12807662794301952,
+      1.7324788913098847,
+      0.23060233803161637,
+      0.74720914969774,
+      0.13581335477045225,
+      0.02354730789673517,
+      0.27145016850700776,
+      0.5702701024433117,
+      0.4667539736707219,
+      0.16148866262623077,
+      0.48464390916708344,
+      0.5551160363911963,
+      0.02662799964166273,
+      0.19960486950539486
+    ],
+    "scale": [
+      0.3738673201173589,
+      0.3772222772844566,
+      0.40307080190046113,
+      0.41450010703872303,
+      0.07978447767636511,
+      1.5908903554799638,
+      0.2105598694709886,
+      0.27340563939227036,
+      0.12446256828361629,
+      0.04692002600651481,
+      0.30675303521684716,
+      0.38894178617361935,
+      0.34719201524516907,
+      0.36798107895572,
+      0.4997641348419127,
+      0.3849869080130548,
+      0.0505849674098525,
+      0.23431378498510666
+    ],
+    "coef": [
+      2.012134801995077,
+      0.6912187533259722,
+      -0.37940596535546345,
+      0.8811098240149591,
+      -0.5405204553630427,
+      -3.3071467786031743,
+      -0.35366498386743933,
+      3.1995380748763584,
+      0.04688957854979933,
+      0.7267735991569578,
+      1.0359826626892203,
+      -0.9219492729643023,
+      -0.5829768418031033,
+      -1.9265094173257626,
+      -1.9215229239744884,
+      2.694795293781641,
+      -0.22737318367880405,
+      2.018352311644262
+    ],
+    "intercept": -1.51367394165115,
+    "count": 30775,
+    "positive": 1158,
+    "old_candidates": 27952,
+    "new_candidates": 2823,
+    "source": "New procedural bent/occluded endpoint scenes plus existing synthetic ranker features; not calibrated on real measurements."
+  },
+  "scenes": [
+    {
+      "seed": 29600,
+      "kind": "axial",
+      "stress": "bent",
+      "features": 57,
+      "positives": 2
+    },
+    {
+      "seed": 29601,
+      "kind": "radial",
+      "stress": "bent",
+      "features": 133,
+      "positives": 2
+    },
+    {
+      "seed": 29602,
+      "kind": "triple",
+      "stress": "bent",
+      "features": 112,
+      "positives": 3
+    },
+    {
+      "seed": 29603,
+      "kind": "dip",
+      "stress": "bent",
+      "features": 132,
+      "positives": 10
+    },
+    {
+      "seed": 29604,
+      "kind": "axial",
+      "stress": "clutter",
+      "features": 104,
+      "positives": 2
+    },
+    {
+      "seed": 29605,
+      "kind": "radial",
+      "stress": "clutter",
+      "features": 126,
+      "positives": 2
+    },
+    {
+      "seed": 29606,
+      "kind": "triple",
+      "stress": "clutter",
+      "features": 98,
+      "positives": 3
+    },
+    {
+      "seed": 29607,
+      "kind": "dip",
+      "stress": "clutter",
+      "features": 155,
+      "positives": 4
+    },
+    {
+      "seed": 29608,
+      "kind": "axial",
+      "stress": "lowcontrast",
+      "features": 89,
+      "positives": 2
+    },
+    {
+      "seed": 29609,
+      "kind": "radial",
+      "stress": "lowcontrast",
+      "features": 133,
+      "positives": 2
+    },
+    {
+      "seed": 29610,
+      "kind": "triple",
+      "stress": "lowcontrast",
+      "features": 125,
+      "positives": 0
+    },
+    {
+      "seed": 29611,
+      "kind": "dip",
+      "stress": "lowcontrast",
+      "features": 132,
+      "positives": 10
+    },
+    {
+      "seed": 29612,
+      "kind": "axial",
+      "stress": "loose",
+      "features": 90,
+      "positives": 2
+    },
+    {
+      "seed": 29613,
+      "kind": "radial",
+      "stress": "loose",
+      "features": 89,
+      "positives": 2
+    },
+    {
+      "seed": 29614,
+      "kind": "triple",
+      "stress": "loose",
+      "features": 114,
+      "positives": 3
+    },
+    {
+      "seed": 29615,
+      "kind": "dip",
+      "stress": "loose",
+      "features": 152,
+      "positives": 16
+    },
+    {
+      "seed": 29616,
+      "kind": "axial",
+      "stress": "registration",
+      "features": 90,
+      "positives": 2
+    },
+    {
+      "seed": 29617,
+      "kind": "radial",
+      "stress": "registration",
+      "features": 127,
+      "positives": 2
+    },
+    {
+      "seed": 29618,
+      "kind": "triple",
+      "stress": "registration",
+      "features": 135,
+      "positives": 3
+    },
+    {
+      "seed": 29619,
+      "kind": "dip",
+      "stress": "registration",
+      "features": 140,
+      "positives": 10
+    },
+    {
+      "seed": 29620,
+      "kind": "axial",
+      "stress": "one_missing",
+      "features": 63,
+      "positives": 1
+    },
+    {
+      "seed": 29621,
+      "kind": "radial",
+      "stress": "one_missing",
+      "features": 145,
+      "positives": 1
+    },
+    {
+      "seed": 29622,
+      "kind": "triple",
+      "stress": "one_missing",
+      "features": 160,
+      "positives": 2
+    },
+    {
+      "seed": 29623,
+      "kind": "dip",
+      "stress": "one_missing",
+      "features": 122,
+      "positives": 7
+    }
+  ]
+}

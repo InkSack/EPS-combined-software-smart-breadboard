@@ -1,0 +1,175 @@
+{
+  "note": "Replay of archived examples previously tested during development; not independent data. Direct scenes inspected as smoke tests, not measured precision/recall.",
+  "runtime": "Linux native C API CPU",
+  "single_part": [
+    {
+      "file": "single_ceramic_capacitor.jpg",
+      "expected": "Ceramic capacitor",
+      "label": "Ceramic capacitor",
+      "score": 0.898520290851593,
+      "correct": true
+    },
+    {
+      "file": "single_diode.jpg",
+      "expected": "Diode",
+      "label": "Diode",
+      "score": 0.924652636051178,
+      "correct": true
+    },
+    {
+      "file": "single_electrolytic_capacitor.jpg",
+      "expected": "Electrolytic capacitor",
+      "label": "Electrolytic capacitor",
+      "score": 0.813075602054596,
+      "correct": true
+    },
+    {
+      "file": "single_led.jpg",
+      "expected": "LED",
+      "label": "LED",
+      "score": 0.8909403681755066,
+      "correct": true
+    },
+    {
+      "file": "single_resistor.jpg",
+      "expected": "Resistor",
+      "label": "Resistor",
+      "score": 0.8523871302604675,
+      "correct": true
+    },
+    {
+      "file": "single_transistor_to-92.jpg",
+      "expected": "Transistor / TO-92",
+      "label": "Transistor / TO-92",
+      "score": 0.963519275188446,
+      "correct": true
+    }
+  ],
+  "correct": 6,
+  "direct_scenes": [
+    {
+      "file": "test_scene_1.jpg",
+      "proposals": 4,
+      "accepted": [
+        {
+          "label": "Film capacitor",
+          "box": [
+            456,
+            280,
+            617,
+            446
+          ],
+          "score": 0.9938634037971497
+        },
+        {
+          "label": "Resistor",
+          "box": [
+            159,
+            477,
+            418,
+            617
+          ],
+          "score": 0.8345362544059753
+        },
+        {
+          "label": "Resistor",
+          "box": [
+            59,
+            153,
+            143,
+            349
+          ],
+          "score": 0.629818856716156
+        },
+        {
+          "label": "Diode",
+          "box": [
+            209,
+            303,
+            378,
+            476
+          ],
+          "score": 0.8602781295776367
+        }
+      ]
+    },
+    {
+      "file": "test_scene_2.jpg",
+      "proposals": 7,
+      "accepted": [
+        {
+          "label": "Electrolytic capacitor",
+          "box": [
+            377,
+            14,
+            443,
+            131
+          ],
+          "score": 0.6933991312980652
+        },
+        {
+          "label": "TO-220 semiconductor",
+          "box": [
+            462,
+            187,
+            567,
+            274
+          ],
+          "score": 0.8192980885505676
+        },
+        {
+          "label": "Push button",
+          "box": [
+            525,
+            422,
+            591,
+            496
+          ],
+          "score": 0.7322947978973389
+        },
+        {
+          "label": "Transistor / TO-92",
+          "box": [
+            315,
+            135,
+            393,
+            212
+          ],
+          "score": 0.9434823989868164
+        },
+        {
+          "label": "Thermistor",
+          "box": [
+            426,
+            344,
+            497,
+            470
+          ],
+          "score": 0.9887470602989197
+        },
+        {
+          "label": "Diode",
+          "box": [
+            382,
+            265,
+            547,
+            349
+          ],
+          "score": 0.8875875473022461
+        },
+        {
+          "label": "Ceramic capacitor",
+          "box": [
+            300,
+            378,
+            362,
+            491
+          ],
+          "score": 0.8529275059700012
+        }
+      ]
+    }
+  ],
+  "blank_accepted": 0,
+  "elapsed_seconds": 2.13
+}

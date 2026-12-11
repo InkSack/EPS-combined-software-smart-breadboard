@@ -1,0 +1,27 @@
+test_end_to_end_calibrated_scene (test_detector.TestDetector.test_end_to_end_calibrated_scene) ... ok
+test_inference_matches_learner_and_read_only (test_detector.TestDetector.test_inference_matches_learner_and_read_only) ... ok
+test_missing_file (test_detector.TestDetector.test_missing_file) ... ok
+test_reference_never_accepted (test_detector.TestDetector.test_reference_never_accepted) ... ok
+test_scene_classification_automatically_calls_model (test_detector.TestDetector.test_scene_classification_automatically_calls_model) ... ok
+test_scene_regions_and_no_model (test_detector.TestDetector.test_scene_regions_and_no_model) ... ok
+test_uncalibrated_and_stale (test_detector.TestDetector.test_uncalibrated_and_stale) ... ok
+test_batch_order (test_live_controls.TestControls.test_batch_order) ... ok
+test_control_ack (test_live_controls.TestControls.test_control_ack) ... ok
+test_control_invalid (test_live_controls.TestControls.test_control_invalid) ... ok
+test_get (test_live_controls.TestControls.test_get) ... ok
+test_get_malformed (test_live_controls.TestControls.test_get_malformed) ... ok
+test_get_old_firmware (test_live_controls.TestControls.test_get_old_firmware) ... ok
+test_slider_limits (test_live_controls.TestControls.test_slider_limits) ... ok
+test_capture (test_v9.V9Tests.test_capture) ... ok
+test_focus (test_v9.V9Tests.test_focus) ... ok
+test_grid_proposal (test_v9.V9Tests.test_grid_proposal) ... ok
+test_high_resolution (test_v9.V9Tests.test_high_resolution) ... ok
+test_old_fw_focus (test_v9.V9Tests.test_old_fw_focus) ... ok
+test_other_never_shown_in_direct (test_v9.V9Tests.test_other_never_shown_in_direct) ... ok
+test_preview (test_v9.V9Tests.test_preview) ... ok
+test_preview_checksum (test_v9.V9Tests.test_preview_checksum) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 5.037s
+
+OK

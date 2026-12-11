@@ -1,0 +1,839 @@
+[
+  {
+    "file": "01_1-2_Resistor.png",
+    "cl": "Resistor",
+    "w": 2.5,
+    "h": 0.9,
+    "lead": "axial",
+    "crop": [
+      327,
+      211,
+      353,
+      231
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG20240417120447_jpg.rf.c6f580b542c3d81c5944a7234a4305fa.jpg",
+    "annotation": [
+      0.7828125,
+      0.57265625,
+      0.3625,
+      0.25625
+    ],
+    "annotation_class": "Resistor",
+    "family": "Resistor",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "01 Axial and wound packages",
+    "slot": "1.2"
+  },
+  {
+    "file": "01_1-4_Resistor.png",
+    "cl": "Resistor",
+    "w": 2.5,
+    "h": 0.9,
+    "lead": "axial",
+    "crop": [
+      764,
+      214,
+      786,
+      247
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG_20240417_115849_jpg.rf.bb37133c2db8e0cb89f438a742a5b137.jpg",
+    "annotation": [
+      0.37109375,
+      0.82734375,
+      0.2515625,
+      0.34453125
+    ],
+    "annotation_class": "Resistor",
+    "family": "Resistor",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "01 Axial and wound packages",
+    "slot": "1.4"
+  },
+  {
+    "file": "01_1-5_Resistor.png",
+    "cl": "Resistor",
+    "w": 2.2,
+    "h": 0.8,
+    "lead": "axial",
+    "crop": [
+      983,
+      203,
+      995,
+      226
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG_20240417_115054_jpg.rf.da8dde82ec54d5506c9dc1675c72e354.jpg",
+    "annotation": [
+      0.65625,
+      0.240625,
+      0.12734375,
+      0.190625
+    ],
+    "annotation_class": "Resistor",
+    "family": "Resistor",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "01 Axial and wound packages",
+    "slot": "1.5"
+  },
+  {
+    "file": "01_2-3_Diode.png",
+    "cl": "Diode",
+    "w": 1.5,
+    "h": 0.8,
+    "lead": "axial",
+    "crop": [
+      543,
+      405,
+      565,
+      428
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG_20240220_121328_jpg.rf.6642685bdf6c1d593bd09b0a1e2e221f.jpg",
+    "annotation": [
+      0.80078125,
+      0.5296875,
+      0.21328125,
+      0.21171875
+    ],
+    "annotation_class": "Diode",
+    "family": "Diode",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "01 Axial and wound packages",
+    "slot": "2.3"
+  },
+  {
+    "file": "01_2-5_Diode.png",
+    "cl": "Diode",
+    "w": 1.8,
+    "h": 0.7,
+    "lead": "axial",
+    "crop": [
+      976,
+      420,
+      998,
+      435
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG20240220121349_jpg.rf.b4c8192f4fefa3efcd9e2fd6308c8441.jpg",
+    "annotation": [
+      0.28828125,
+      0.40078125,
+      0.31015625,
+      0.0546875
+    ],
+    "annotation_class": "Diode",
+    "family": "Diode",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "01 Axial and wound packages",
+    "slot": "2.5"
+  },
+  {
+    "file": "01_4-2_Inductor.png",
+    "cl": "Inductor",
+    "w": 2.4,
+    "h": 2.2,
+    "lead": "radial",
+    "crop": [
+      331,
+      811,
+      393,
+      869
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG_20240220_135037_jpg.rf.40fb55cd36742aec0f73ce8f898d8860.jpg",
+    "annotation": [
+      0.8265625,
+      0.5203125,
+      0.16328125,
+      0.12890625
+    ],
+    "annotation_class": "Inductor",
+    "family": "Inductor",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "01 Axial and wound packages",
+    "slot": "4.2"
+  },
+  {
+    "file": "01_4-6_Inductor.png",
+    "cl": "Inductor",
+    "w": 1.8,
+    "h": 1.8,
+    "lead": "radial",
+    "crop": [
+      1201,
+      802,
+      1236,
+      840
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG20240220133745_jpg.rf.a098027b2a7a440316c7468b89d2f586.jpg",
+    "annotation": [
+      0.38125,
+      0.2515625,
+      0.121875,
+      0.12734375
+    ],
+    "annotation_class": "Inductor",
+    "family": "Inductor",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "01 Axial and wound packages",
+    "slot": "4.6"
+  },
+  {
+    "file": "02_1-5_Capacitor.png",
+    "cl": "Capacitor",
+    "w": 2.5,
+    "h": 2.3,
+    "lead": "radial",
+    "crop": [
+      1013,
+      158,
+      1079,
+      218
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG_20240228_124619_jpg.rf.177a08492fedd5c4971a6acc1fa8ae84.jpg",
+    "annotation": [
+      0.2109375,
+      0.446875,
+      0.39921875,
+      0.28125
+    ],
+    "annotation_class": "Capacitor-10mf",
+    "family": "Electrolytic capacitor",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "02 Capacitor variants",
+    "slot": "1.5"
+  },
+  {
+    "file": "02_1-6_Capacitor.png",
+    "cl": "Capacitor",
+    "w": 2.4,
+    "h": 2.1,
+    "lead": "radial",
+    "crop": [
+      1213,
+      208,
+      1275,
+      260
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG_20240228_141050_jpg.rf.7625cad76354ddfe38d1d4660418bdba.jpg",
+    "annotation": [
+      0.603125,
+      0.20703125,
+      0.3875,
+      0.19609375
+    ],
+    "annotation_class": "Capacitor-10mf",
+    "family": "Electrolytic capacitor",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "02 Capacitor variants",
+    "slot": "1.6"
+  },
+  {
+    "file": "02_2-3_Capacitor.png",
+    "cl": "Capacitor",
+    "w": 2.0,
+    "h": 3.0,
+    "lead": "radial",
+    "crop": [
+      539,
+      400,
+      588,
+      479
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG_20240228_130319_jpg.rf.8f41d33060f9a69305421ff5bf4ee03c.jpg",
+    "annotation": [
+      0.2359375,
+      0.77578125,
+      0.1875,
+      0.28125
+    ],
+    "annotation_class": "Capacitor-470mf",
+    "family": "Electrolytic capacitor",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "02 Capacitor variants",
+    "slot": "2.3"
+  },
+  {
+    "file": "02_2-4_Capacitor.png",
+    "cl": "Capacitor",
+    "w": 2.2,
+    "h": 2.5,
+    "lead": "radial",
+    "crop": [
+      720,
+      386,
+      774,
+      446
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG20240228132855_jpg.rf.388bf3c0ae674f71bcadaf7a454a4682.jpg",
+    "annotation": [
+      0.346875,
+      0.3203125,
+      0.19140625,
+      0.15
+    ],
+    "annotation_class": "Capacitor-470mf",
+    "family": "Electrolytic capacitor",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "02 Capacitor variants",
+    "slot": "2.4"
+  },
+  {
+    "file": "02_3-1_Capacitor.png",
+    "cl": "Capacitor",
+    "w": 1.2,
+    "h": 1.5,
+    "lead": "radial",
+    "crop": [
+      139,
+      644,
+      164,
+      677
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG20240228142346_jpg.rf.e867dd185082b9f314fccabe3bbfaf19.jpg",
+    "annotation": [
+      0.40078125,
+      0.48046875,
+      0.13203125,
+      0.18046875
+    ],
+    "annotation_class": "Low-Voltage-Ceramic-Capacitor",
+    "family": "Ceramic capacitor",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "02 Capacitor variants",
+    "slot": "3.1"
+  },
+  {
+    "file": "02_3-2_Capacitor.png",
+    "cl": "Capacitor",
+    "w": 1.5,
+    "h": 1.6,
+    "lead": "radial",
+    "crop": [
+      377,
+      586,
+      429,
+      640
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG_20240228_141050_jpg.rf.7625cad76354ddfe38d1d4660418bdba.jpg",
+    "annotation": [
+      0.33046875,
+      0.7875,
+      0.3265625,
+      0.21953125
+    ],
+    "annotation_class": "Low-Voltage-Ceramic-Capacitor",
+    "family": "Ceramic capacitor",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "02 Capacitor variants",
+    "slot": "3.2"
+  },
+  {
+    "file": "02_3-6_Capacitor.png",
+    "cl": "Capacitor",
+    "w": 1.4,
+    "h": 1.6,
+    "lead": "radial",
+    "crop": [
+      1170,
+      650,
+      1200,
+      688
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG_20240228_125719_jpg.rf.e96381a18be180347b0c4e11cb4740b1.jpg",
+    "annotation": [
+      0.7015625,
+      0.60625,
+      0.09921875,
+      0.2
+    ],
+    "annotation_class": "Low-Voltage-Ceramic-Capacitor",
+    "family": "Ceramic capacitor",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "02 Capacitor variants",
+    "slot": "3.6"
+  },
+  {
+    "file": "02_4-3_Capacitor.png",
+    "cl": "Capacitor",
+    "w": 1.2,
+    "h": 1.4,
+    "lead": "radial",
+    "crop": [
+      570,
+      809,
+      605,
+      848
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG20240220115659_jpg.rf.8bc7a0c945de24f4e6411e8c0f983d30.jpg",
+    "annotation": [
+      0.7046875,
+      0.3078125,
+      0.1453125,
+      0.06796875
+    ],
+    "annotation_class": "High-Voltage-Ceramic-Capacitor",
+    "family": "Ceramic capacitor",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "02 Capacitor variants",
+    "slot": "4.3"
+  },
+  {
+    "file": "02_4-4_Capacitor.png",
+    "cl": "Capacitor",
+    "w": 1.3,
+    "h": 1.5,
+    "lead": "radial",
+    "crop": [
+      745,
+      813,
+      786,
+      865
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG20240220122236_jpg.rf.59780ce122b6e4f8ba8e50b87d2fc6c5.jpg",
+    "annotation": [
+      0.54140625,
+      0.475,
+      0.0859375,
+      0.11953125
+    ],
+    "annotation_class": "High-Voltage-Ceramic-Capacitor",
+    "family": "Ceramic capacitor",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "02 Capacitor variants",
+    "slot": "4.4"
+  },
+  {
+    "file": "02_6-3_Capacitor.png",
+    "cl": "Capacitor",
+    "w": 2.2,
+    "h": 2.6,
+    "lead": "radial",
+    "crop": [
+      522,
+      1198,
+      589,
+      1276
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG_20240219_114814_jpg.rf.a3b6282d9230d8bc4cfc38e83026f8da.jpg",
+    "annotation": [
+      0.6015625,
+      0.825,
+      0.10546875,
+      0.1421875
+    ],
+    "annotation_class": "Film-Capacitor",
+    "family": "Film capacitor",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "02 Capacitor variants",
+    "slot": "6.3"
+  },
+  {
+    "file": "03_1-1_LED.png",
+    "cl": "LED",
+    "w": 1.4,
+    "h": 1.8,
+    "lead": "radial",
+    "crop": [
+      99,
+      194,
+      117,
+      219
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG_5242_JPG.rf.b495cc8d39c92088fe25a38153527322.jpg",
+    "annotation": [
+      0.715625,
+      0.1296875,
+      0.10703125,
+      0.1203125
+    ],
+    "annotation_class": "LED-Light",
+    "family": "LED",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "03 Semiconductors and sensors",
+    "slot": "1.1"
+  },
+  {
+    "file": "03_1-2_LED.png",
+    "cl": "LED",
+    "w": 1.4,
+    "h": 1.9,
+    "lead": "radial",
+    "crop": [
+      311,
+      178,
+      333,
+      211
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG_5229_JPG.rf.01188484868100d3d71f1788fac46fb9.jpg",
+    "annotation": [
+      0.6015625,
+      0.15703125,
+      0.13125,
+      0.20390625
+    ],
+    "annotation_class": "LED-Light",
+    "family": "LED",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "03 Semiconductors and sensors",
+    "slot": "1.2"
+  },
+  {
+    "file": "03_1-3_LED.png",
+    "cl": "LED",
+    "w": 1.8,
+    "h": 2.0,
+    "lead": "radial",
+    "crop": [
+      541,
+      226,
+      560,
+      250
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG_5141_JPG.rf.879ba45a3fbf949591cfdbc6be440b18.jpg",
+    "annotation": [
+      0.2359375,
+      0.58515625,
+      0.12734375,
+      0.11875
+    ],
+    "annotation_class": "LED-Light",
+    "family": "LED",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "03 Semiconductors and sensors",
+    "slot": "1.3"
+  },
+  {
+    "file": "03_1-6_LED.png",
+    "cl": "LED",
+    "w": 1.7,
+    "h": 1.8,
+    "lead": "radial",
+    "crop": [
+      1158,
+      197,
+      1178,
+      219
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG_5221_JPG.rf.88fab5b795ad99ada09d949623a4c19d.jpg",
+    "annotation": [
+      0.6609375,
+      0.325,
+      0.16796875,
+      0.1203125
+    ],
+    "annotation_class": "LED-Light",
+    "family": "LED",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "03 Semiconductors and sensors",
+    "slot": "1.6"
+  },
+  {
+    "file": "03_2-4_Transistor.png",
+    "cl": "Transistor",
+    "w": 1.7,
+    "h": 2.1,
+    "lead": "three",
+    "crop": [
+      761,
+      387,
+      782,
+      416
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG_20240228_123603_jpg.rf.24a8b54330a6295e5db5a95d2123d5a4.jpg",
+    "annotation": [
+      0.77109375,
+      0.50390625,
+      0.0546875,
+      0.1265625
+    ],
+    "annotation_class": "BJT-Transistor",
+    "family": "Transistor / TO-92",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "03 Semiconductors and sensors",
+    "slot": "2.4"
+  },
+  {
+    "file": "03_2-1_Transistor.png",
+    "cl": "Transistor",
+    "w": 1.7,
+    "h": 1.8,
+    "lead": "three",
+    "crop": [
+      102,
+      407,
+      119,
+      427
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG20240228133110_01_jpg.rf.7fb1d6f6a49eb08f652902c05e62b27a.jpg",
+    "annotation": [
+      0.4703125,
+      0.75078125,
+      0.09609375,
+      0.1171875
+    ],
+    "annotation_class": "BJT-Transistor",
+    "family": "Transistor / TO-92",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "03 Semiconductors and sensors",
+    "slot": "2.1"
+  },
+  {
+    "file": "03_2-6_Transistor.png",
+    "cl": "Transistor",
+    "w": 1.8,
+    "h": 2.0,
+    "lead": "three",
+    "crop": [
+      1204,
+      431,
+      1227,
+      461
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG20240228132045_jpg.rf.617b88b936a99188e7030b547c7e500e.jpg",
+    "annotation": [
+      0.571875,
+      0.61953125,
+      0.090625,
+      0.13046875
+    ],
+    "annotation_class": "BJT-Transistor",
+    "family": "Transistor / TO-92",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "03 Semiconductors and sensors",
+    "slot": "2.6"
+  },
+  {
+    "file": "03_3-2_TO-220_package.png",
+    "cl": "TO-220 package",
+    "w": 3.7,
+    "h": 5.2,
+    "lead": "three",
+    "crop": [
+      319,
+      604,
+      382,
+      697
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG_20240228_132351_jpg.rf.96000a5c9a3ad02afda41f124fa76c50.jpg",
+    "annotation": [
+      0.24453125,
+      0.675,
+      0.32578125,
+      0.49140625
+    ],
+    "annotation_class": "MOSFET",
+    "family": "TO-220 semiconductor",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "03 Semiconductors and sensors",
+    "slot": "3.2"
+  },
+  {
+    "file": "03_3-5_TO-220_package.png",
+    "cl": "TO-220 package",
+    "w": 3.7,
+    "h": 4.4,
+    "lead": "three",
+    "crop": [
+      975,
+      606,
+      1047,
+      688
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG_20240228_123716_jpg.rf.3127d0656469d06a21db3446f4356f43.jpg",
+    "annotation": [
+      0.61953125,
+      0.409375,
+      0.27265625,
+      0.27109375
+    ],
+    "annotation_class": "MOSFET",
+    "family": "TO-220 semiconductor",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "03 Semiconductors and sensors",
+    "slot": "3.5"
+  },
+  {
+    "file": "03_5-3_IC.png",
+    "cl": "IC",
+    "w": 6.7,
+    "h": 2.6,
+    "lead": "dip7",
+    "crop": [
+      527,
+      1034,
+      587,
+      1059
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG_20240220_134936_jpg.rf.ef0eda4ef92410e9f5492717ebc310f2.jpg",
+    "annotation": [
+      0.646875,
+      0.5796875,
+      0.13203125,
+      0.08125
+    ],
+    "annotation_class": "IC-Chip",
+    "family": "DIP integrated circuit",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "03 Semiconductors and sensors",
+    "slot": "5.3"
+  },
+  {
+    "file": "03_5-5_IC.png",
+    "cl": "IC",
+    "w": 4.7,
+    "h": 2.8,
+    "lead": "dip4",
+    "crop": [
+      959,
+      1022,
+      1014,
+      1056
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG_20240220_134141_jpg.rf.fc390980afa79db41f04b6639120fd7f.jpg",
+    "annotation": [
+      0.1375,
+      0.4109375,
+      0.10625,
+      0.09609375
+    ],
+    "annotation_class": "IC-Chip",
+    "family": "DIP integrated circuit",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "03 Semiconductors and sensors",
+    "slot": "5.5"
+  },
+  {
+    "file": "04_1-5_Switch.png",
+    "cl": "Switch",
+    "w": 2.5,
+    "h": 2.8,
+    "lead": "quad",
+    "crop": [
+      963,
+      190,
+      1008,
+      242
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG_20240228_133205_jpg.rf.62b5479ed7a43878118daceafe09f4f2.jpg",
+    "annotation": [
+      0.71640625,
+      0.271875,
+      0.0953125,
+      0.11015625
+    ],
+    "annotation_class": "Tact-Switch",
+    "family": "Push button",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "04 Switches and other packages",
+    "slot": "1.5"
+  },
+  {
+    "file": "04_2-2_Switch.png",
+    "cl": "Switch",
+    "w": 2.5,
+    "h": 2.5,
+    "lead": "quad",
+    "crop": [
+      341,
+      395,
+      380,
+      444
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG_20240220_132310_jpg.rf.dba585db7c1fc20f1834bf1972d1d98f.jpg",
+    "annotation": [
+      0.096875,
+      0.45546875,
+      0.14921875,
+      0.13046875
+    ],
+    "annotation_class": "Push-Switch",
+    "family": "Push button",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "04 Switches and other packages",
+    "slot": "2.2"
+  },
+  {
+    "file": "04_3-2_Potentiometer.png",
+    "cl": "Potentiometer",
+    "w": 2.8,
+    "h": 3.2,
+    "lead": "three",
+    "crop": [
+      327,
+      621,
+      351,
+      652
+    ],
+    "dataset": "ElectroCom61",
+    "original_file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/train/images/IMG20240309112450_jpg.rf.25101c2805b864b2a6e465bf3bf1628c.jpg",
+    "annotation": [
+      0.6265625,
+      0.55390625,
+      0.071875,
+      0.09375
+    ],
+    "annotation_class": "Trimmer-Potentiometer",
+    "family": "Potentiometer",
+    "source": "https://data.mendeley.com/datasets/6scy6h8sjz/2",
+    "license": "CC BY 4.0",
+    "sheet": "04 Switches and other packages",
+    "slot": "3.2"
+  }
+]

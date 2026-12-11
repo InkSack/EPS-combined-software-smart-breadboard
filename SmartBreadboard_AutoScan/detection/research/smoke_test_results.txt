@@ -1,0 +1,10 @@
+PASS blank Single part
+PASS blank White paper
+PASS blank Breadboard
+PASS Electrolytic capacitor
+PASS Transistor / TO-92
+PASS Diode
+PASS Ceramic capacitor
+PASS Resistor
+PASS LED
+PASS example multi-part scene

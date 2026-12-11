@@ -1,0 +1,50 @@
+V16.1 RELEASE: Read V16_1_START_HERE.txt and V16_1_GUIDE.md first. The original camera and component-detection setup below remains applicable; the current mapping button is V16.1 Grid & pins.
+
+EPS SMART BREADBOARD V16 — read V16_START_HERE.txt first.
+The following V14 instructions remain applicable for camera/detection.
+After capture, use V16 Grid & pins. Confirm numbering, then Map component pins.
+
+EPS SMART BREADBOARD V14 — VISUAL COMPARISON & GRID AUTO SCAN
+==================================================
+1. Extract the entire ZIP into a new folder.
+2. Connect the XIAO ESP32-S3 Sense with your OV5640 autofocus camera.
+3. If V11/V12 (protocol 4) already works, keep it: no reflash is required.
+   Otherwise, in Arduino IDE open firmware/EPS_XIAO_Camera/EPS_XIAO_Camera.ino.
+   Keep the companion .cpp and .h files next to the sketch.
+   Board: Seeed XIAO ESP32S3. USB CDC On Boot: Enabled. PSRAM: OPI.
+   Upload. Close the Arduino Serial Monitor.
+4. Double-click START_Windows.bat. The model is included and ready.
+   Accept the Python 3.12 dependency setup only if your University allows it.
+5. Select your COM port -> Connect USB. Preview begins automatically.
+   Mount the camera overhead, with diffuse light and the board filling the image.
+   Continuous AF, 5 MP and burst=3 are selected by default.
+   Camera orientation defaults to Correct mirror (left/right).
+   If needed select As received, Flip top/bottom, Rotate 180 degrees,
+   or either 90-degree rotation. The correction is saved locally and
+   applies to preview and snapshots. Changing it clears the reference.
+6. Click Capture & Scan when the camera and board are steady.
+   There is NO empty-board capture, no training step, and no need to change modes.
+   Filter board features and Show grid traces are ON by default.
+   Cyan: observed holes and grid links. Red/blue: visible rail markings.
+   Gold line: possible centre gap. These lines are not electrical wiring.
+   OPTIONAL: Map board photo (no recognition), or Use empty reference
+   (same board and exact camera view; not required). Export map saves a
+   PNG and JSON. Clear reference removes it for this session.
+7. Keep Deep scan + retries enabled; start with Match floor = 55%.
+   Watch the scan progress. Ambiguous body candidates get up to two extra rounds.
+   Review amber boxes rather than forcing a label. Raising the floor can reduce
+   wrong labels but increases uncertain/missed matches. The score is not a probability.
+8. If a component is wrong or missing: select its box or choose Tag missed part,
+   draw a tight box, select/type the correct label and click Remember label.
+   This is optional; tags persist locally. Clear memory removes all saved tags.
+9. Camera controls provides live exposure, gain, white balance, sharpness,
+   denoise (if supported), JPEG quality, orientation and lens correction.
+   Lower JPEG number = more image detail (and larger USB transfer).
+10. Open photo & scan works without the ESP32. Use Set scan area if cluttered.
+    For awkward angled images, Straighten board (4 corners), then Rescan snapshot.
+
+Read README.md and research/V14_RESEARCH_AND_RESULTS.md for evidence and limitations.
+This is a detection prototype, not a validated automatic electrical schematic.
+
+Research library: research/V14_PHOTO_LIBRARY.html (262 new attributed photo crops).
+Older V12 photos remain included (985), accessible from the same gallery.

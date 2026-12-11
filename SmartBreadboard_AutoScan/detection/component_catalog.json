@@ -1,0 +1,173 @@
+{
+  "Resistor": {
+    "pins": "2, axial in this package",
+    "dimensions": "MRS25 example: 6.5 mm body length, 2.5 mm diameter",
+    "appearance": "Beige carbon film, blue metal film, green high-power wirewound, rectangular white cement body.",
+    "caution": "Colour bands need a sharply resolved body and correct reading direction. Resistance not measured.",
+    "source": "https://www.vishay.com/docs/28724/mrs16m25.pdf",
+    "view_hint": "Side/overhead: two opposed wires plus multiple colour bands. End view hides band count; rotate if possible. Axial inductors can be indistinguishable."
+  },
+  "LED": {
+    "pins": "Usually 2, radial; RGB types may have more",
+    "dimensions": "Common 3 mm and 5 mm lens diameters; 2.54 mm pitch in Kingbright WP7113",
+    "appearance": "Colourless transparent, red/amber/yellow/green/blue diffused lens; round 3/5 mm and rectangular shapes; RGB packages with 4 or more pins.",
+    "caution": "Cathode flat or long/short leads may be obscured or trimmed. Colour of light and polarity not verified.",
+    "source": "https://www.kingbrightusa.com/webimages/HELI2.pdf",
+    "view_hint": "Top shows a circle, side shows dome and flange or flat package and leads. Transparent unlit LEDs can vanish into a white backdrop."
+  },
+  "Diode": {
+    "pins": "2, axial in DO-35/DO-41",
+    "dimensions": "1N4148 DO-35: 1.5\u20131.75 mm body diameter, up to 3.4 mm length",
+    "appearance": "Amber/red glass DO-35, black moulded DO-41, larger black power rectifier. 1N4001 DO-41 example: approx. 4.1\u20135.2 mm body length, 2\u20132.7 mm diameter.",
+    "caution": "Zener, signal and rectifier packages can look alike. Exact type and polarity not verified.",
+    "source": "https://www.vishay.com/docs/81857/1n4148.pdf",
+    "view_hint": "Side: axial leads, a single cathode marker or visible glass junction; end view hides these. Signal, Zener and rectifier diode values require markings/test."
+  },
+  "Ceramic capacitor": {
+    "pins": "Normally 2, radial",
+    "dimensions": "KEMET CGP examples: lead spacing 5, 7.5, 10 or 12.5 mm; smaller types also exist",
+    "appearance": "Circular orange, brown, blue or yellow disc; small yellow/brown dipped multilayer package; larger high-voltage discs.",
+    "caution": "Ceramic and other dipped packages overlap visually. Exact capacitance not measured.",
+    "source": "https://content.kemet.com/datasheets/KEM_C1127_CGP.pdf",
+    "view_hint": "Side/oblique: both leads come from same edge; face view may show markings. Edge-on discs can look like film caps, thermistors, tantalum or LDRs."
+  },
+  "Electrolytic capacitor": {
+    "pins": "2, usually radial in beginner kits",
+    "dimensions": "Panasonic ECEA1VKA330B example: \u00d86.3 \u00d7 7 mm, 5 mm lead pitch",
+    "appearance": "Blue, black, green, brown, red or purple sleeve; small/large aluminium cans; radial and axial varieties.",
+    "caution": "A top view may hide polarity stripe and leads. Exact voltage/capacitance not verified.",
+    "source": "https://industrial.panasonic.com/sa/products/pt/aluminum-cap-lead/models/ECEA1VKA330B",
+    "view_hint": "Side shows cylindrical sleeve, printed negative stripe, two leads; top shows circular metal cap and sometimes vent, underside may expose rubber seal."
+  },
+  "Film capacitor": {
+    "pins": "Usually 2, radial",
+    "dimensions": "WIMA MKS 02 example: 2.5 mm lead pitch; body dimensions vary.",
+    "appearance": "Rectangular red/yellow/blue moulded box, dipped green/brown/red epoxy, large orange radial film body.",
+    "caution": "Some film and ceramic packages look similar.",
+    "view_hint": "Top view mainly rectangular; side view reveals body thickness, rounded dipped finish and two leads. Cannot prove dielectric from appearance.",
+    "source": "https://www.wima.de/en/our-product-range/capacitors-in-pcm-2-5/mks-02/"
+  },
+  "Transistor / TO-92": {
+    "pins": "3 in common TO-92 package",
+    "dimensions": "PN2222 example: approximately 4.83 \u00d7 4.76 mm package, excluding leads",
+    "appearance": "Black epoxy flat face with curved rear; lead splay and body lettering vary.",
+    "caution": "TO-92 may contain other functions; BJT type, pin order and identity need markings/datasheet.",
+    "source": "https://www.onsemi.com/download/data-sheet/pdf/pn2222-d.pdf",
+    "view_hint": "Front shows flat face/pins; back is half-round; top can look like a dark bead. Three leads are a clue, not verified by camera."
+  },
+  "TO-220 semiconductor": {
+    "pins": "Typically 3",
+    "dimensions": "Package-dependent; prominent tab / mounting hole",
+    "appearance": "Black rectangular moulding with silver or insulating mounting tab and hole, front/back variants.",
+    "caution": "Regulators, MOSFETs, BJTs, IGBTs and other devices can use this package. Identify from markings.",
+    "view_hint": "Side can be very thin; front/back usually show tab/hole and three leads. Regulators and transistors share the package."
+  },
+  "DIP integrated circuit": {
+    "pins": "Multiple, two parallel rows",
+    "dimensions": "Common DIP lead pitch 2.54 mm; body length and width vary",
+    "appearance": "Rectangular dark body, row of metal pins each side; often notch/dot and printed identifier.",
+    "caution": "Chip function and pin numbering require markings/datasheet; top-view occlusion can hide pins."
+  },
+  "IC socket": {
+    "pins": "Multiple, two rows of contacts",
+    "dimensions": "Varies with pin count",
+    "appearance": "Rectangular frame with exposed rows of sockets and central recess.",
+    "caution": "May be confused with DIP IC in a shallow view."
+  },
+  "Inductor": {
+    "pins": "Often 2",
+    "dimensions": "Package-dependent; Murata 10 mH choke photographed: about 12 \u00d7 12 mm. Axial choke may be resistor-sized.",
+    "appearance": "Green/blue banded axial choke, black ferrite drum/radial choke, exposed copper bobbin, wound toroidal core; shielded block also exists.",
+    "caution": "External stress test identified only 2 of 6 example crops. Inspect markings, lead arrangement or use an LCR meter.",
+    "view_hint": "Top: circular ring or drum cap, visible copper winding. Side: bobbin profile, axial bands or two radial leads. Resistor-shaped inductors can require an LCR measurement.",
+    "source": "https://www.bourns.com/docs/Product-Datasheets/9230_series.pdf"
+  },
+  "Photoresistor": {
+    "pins": "2, radial",
+    "dimensions": "Common small disc packages; diameter varies",
+    "appearance": "Pale cream/brown flat disc with zigzag photosensitive track, two radial leads.",
+    "caution": "Pattern must be resolved to distinguish from ceramic capacitor.",
+    "view_hint": "Face view of serpentine track separates it from some ceramic discs; back and edge views may not."
+  },
+  "Thermistor": {
+    "pins": "Usually 2",
+    "dimensions": "Bead, disc or encapsulated types",
+    "appearance": "Black bead or disc, blue/green coated discs, encapsulated probe.",
+    "caution": "Visual identification difficult for many thermistor packages.",
+    "view_hint": "Face of disc or bead and two radial leads; markings or temperature/resistance test usually needed."
+  },
+  "Push button": {
+    "pins": "Often 4 for tactile pushbuttons; variants have 2 or more",
+    "dimensions": "Package-dependent, e.g. compact square body",
+    "appearance": "Square or rectangular base, centre actuator and terminals around sides.",
+    "caution": "Pin continuity and normally-open/closed function not verified."
+  },
+  "Potentiometer": {
+    "pins": "Usually 3",
+    "dimensions": "Package-dependent",
+    "appearance": "Blue/white rectangular trimmer, round metal or plastic rotary potentiometer, different shaft lengths.",
+    "caution": "Resistance and pin function are not verified.",
+    "view_hint": "Top: slotted adjustment screw or shaft; side: body and three terminals."
+  },
+  "Buzzer": {
+    "pins": "Usually 2",
+    "dimensions": "Package-dependent",
+    "appearance": "Round black housing, often sound opening on top.",
+    "caution": "Active/passive type needs marking or test."
+  },
+  "Pin header": {
+    "pins": "Multiple, one or more rows",
+    "dimensions": "Often 2.54 mm pitch",
+    "appearance": "Repeated straight metal posts in plastic carrier.",
+    "caution": "Actual count and connections not inferred."
+  },
+  "Bridge rectifier": {
+    "pins": "Usually 4",
+    "dimensions": "Package-dependent",
+    "appearance": "Block or round black package with four terminals and polarity marks.",
+    "caution": "Pin order requires markings/datasheet."
+  },
+  "Fuse": {
+    "pins": "Usually 2 terminals",
+    "dimensions": "Varies",
+    "appearance": "Glass or ceramic tube with metallic end caps or axial wires.",
+    "caution": "Current rating and continuity not determined."
+  },
+  "7-segment display": {
+    "pins": "Multiple",
+    "dimensions": "Varies with segment size",
+    "appearance": "Rectangular housing, seven segment windows and often decimal dot.",
+    "caution": "Common-anode/cathode and pinout require datasheet."
+  },
+  "Rocker switch": {
+    "pins": "Varies",
+    "dimensions": "Package-dependent",
+    "appearance": "Rectangular panel housing with pivoting actuator.",
+    "caution": "Switch contacts and electrical rating not verified."
+  },
+  "Unknown": {
+    "pins": "Not determined",
+    "dimensions": "Not determined",
+    "appearance": "Unsupported package, poor focus, uncertain family, or indistinguishable visible features.",
+    "caution": "Do not use this result to infer a circuit connection.",
+    "view_hint": "Use closer image or a different view; do not infer values or circuit connections."
+  },
+  "Crystal / resonator": {
+    "pins": "Usually two, some resonators have three or more",
+    "dimensions": "Package-dependent; axial/radial metal cans and ceramic cases",
+    "appearance": "Oval or rectangular metal can, often frequency marking; ceramic resonators can look like capacitors.",
+    "caution": "Exact frequency or oscillator functionality not established visually."
+  },
+  "DIP switch": {
+    "pins": "Two rows, typically 2 pins per switch position",
+    "dimensions": "Package-dependent, often 2.54 mm pitch",
+    "appearance": "Red, blue or black rectangular body with individual sliding actuators and printed ON / numbers.",
+    "caution": "Switch state and pin connectivity are not verified from this label."
+  },
+  "Resistor network": {
+    "pins": "Commonly single inline row, or DIP",
+    "dimensions": "Package-dependent, often 2.54 mm pitch",
+    "appearance": "Long thin resin body, many leads and marking; similar to SIP capacitive networks.",
+    "caution": "Internal topology and resistance not established visually."
+  }
+}

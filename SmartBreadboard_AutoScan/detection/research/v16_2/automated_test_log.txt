@@ -1,0 +1,8 @@
+............................................................................/workspace/scratch/540fc875cbaa/EPS_Smart_Breadboard_V16_2/tests/test_v16_2.py:27: ResourceWarning: unclosed file <_io.TextIOWrapper name='/workspace/scratch/540fc875cbaa/EPS_Smart_Breadboard_V16_2/research/v16_2/phone_development.json' mode='r' encoding='UTF-8'>
+  ann=json.load(open(ROOT/'research/v16_2/phone_development.json'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..........
+----------------------------------------------------------------------
+Ran 86 tests in 49.506s
+
+OK

@@ -1,0 +1,1592 @@
+[
+  {
+    "seed": 18000,
+    "kind": "axial",
+    "stress": "normal",
+    "old": {
+      "id": "C1",
+      "label": "Resistor",
+      "status": "Strong proposal",
+      "expected": [
+        "A27",
+        "E26"
+      ],
+      "predicted": [
+        "E26",
+        "A27"
+      ],
+      "correct": true,
+      "pin_matches": 2,
+      "strong": true,
+      "rank_score": 1.0362920667998012,
+      "rank_margin": 0.6637726699119583,
+      "reason": "Compatible package geometry, visible lead evidence and separated alternatives. Verify before use.",
+      "seconds": 0.188
+    },
+    "new": {
+      "id": "C1",
+      "label": "Resistor",
+      "status": "Review candidate",
+      "expected": [
+        "A27",
+        "E26"
+      ],
+      "predicted": [
+        "A27",
+        "E26"
+      ],
+      "correct": true,
+      "pin_matches": 2,
+      "strong": false,
+      "rank_score": 0.7918046053624933,
+      "rank_margin": 0.7918046053624933,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.571
+    }
+  },
+  {
+    "seed": 18001,
+    "kind": "radial",
+    "stress": "normal",
+    "old": {
+      "id": "C1",
+      "label": "Ceramic capacitor",
+      "status": "Unresolved",
+      "expected": [
+        "D9",
+        "D10"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.16
+    },
+    "new": {
+      "id": "C1",
+      "label": "Ceramic capacitor",
+      "status": "Review candidate",
+      "expected": [
+        "D9",
+        "D10"
+      ],
+      "predicted": [
+        "D10",
+        "D9"
+      ],
+      "correct": true,
+      "pin_matches": 2,
+      "strong": false,
+      "rank_score": 0.8179102139006899,
+      "rank_margin": 0.8179102139006899,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.569
+    }
+  },
+  {
+    "seed": 18002,
+    "kind": "triple",
+    "stress": "normal",
+    "old": {
+      "id": "C1",
+      "label": "Transistor / TO-92",
+      "status": "Strong proposal",
+      "expected": [
+        "G8",
+        "G9",
+        "G10"
+      ],
+      "predicted": [
+        "G8",
+        "G9",
+        "G10"
+      ],
+      "correct": true,
+      "pin_matches": 3,
+      "strong": true,
+      "rank_score": 0.8586695323744308,
+      "rank_margin": 0.33839755968970775,
+      "reason": "Compatible package geometry, visible lead evidence and separated alternatives. Verify before use.",
+      "seconds": 0.232
+    },
+    "new": {
+      "id": "C1",
+      "label": "Transistor / TO-92",
+      "status": "Strong proposal",
+      "expected": [
+        "G8",
+        "G9",
+        "G10"
+      ],
+      "predicted": [
+        "G10",
+        "G9",
+        "G8"
+      ],
+      "correct": true,
+      "pin_matches": 3,
+      "strong": true,
+      "rank_score": 0.8399904628007256,
+      "rank_margin": 0.8399904628007256,
+      "reason": "Compatible package geometry, visible lead evidence and separated alternatives. Verify before use.",
+      "seconds": 0.588
+    }
+  },
+  {
+    "seed": 18003,
+    "kind": "dip",
+    "stress": "normal",
+    "old": {
+      "id": "C1",
+      "label": "DIP integrated circuit",
+      "status": "Unresolved",
+      "expected": [
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "F20",
+        "F21",
+        "F22",
+        "F23",
+        "F24",
+        "F25"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.429
+    },
+    "new": {
+      "id": "C1",
+      "label": "DIP integrated circuit",
+      "status": "Unresolved",
+      "expected": [
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "F20",
+        "F21",
+        "F22",
+        "F23",
+        "F24",
+        "F25"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 1.322
+    }
+  },
+  {
+    "seed": 18004,
+    "kind": "axial",
+    "stress": "bent",
+    "old": {
+      "id": "C1",
+      "label": "Diode",
+      "status": "Review candidate",
+      "expected": [
+        "C7",
+        "C14"
+      ],
+      "predicted": [
+        "C13",
+        "C8"
+      ],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": 0.6058889104215252,
+      "rank_margin": 0.010535320583256902,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.304
+    },
+    "new": {
+      "id": "C1",
+      "label": "Diode",
+      "status": "Review candidate",
+      "expected": [
+        "C7",
+        "C14"
+      ],
+      "predicted": [
+        "C8",
+        "C12"
+      ],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": 0.8538514610281019,
+      "rank_margin": 0.04731825485616925,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.564
+    }
+  },
+  {
+    "seed": 18005,
+    "kind": "radial",
+    "stress": "bent",
+    "old": {
+      "id": "C1",
+      "label": "Electrolytic capacitor",
+      "status": "Review candidate",
+      "expected": [
+        "B14",
+        "C14"
+      ],
+      "predicted": [
+        "B14",
+        "B13"
+      ],
+      "correct": false,
+      "pin_matches": 1,
+      "strong": false,
+      "rank_score": 0.3628531577711264,
+      "rank_margin": 0.04851287077422506,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.156
+    },
+    "new": {
+      "id": "C1",
+      "label": "Electrolytic capacitor",
+      "status": "Review candidate",
+      "expected": [
+        "B14",
+        "C14"
+      ],
+      "predicted": [
+        "B14",
+        "C14"
+      ],
+      "correct": true,
+      "pin_matches": 2,
+      "strong": false,
+      "rank_score": 0.6556818575698458,
+      "rank_margin": 0.6556818575698458,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.465
+    }
+  },
+  {
+    "seed": 18006,
+    "kind": "triple",
+    "stress": "bent",
+    "old": {
+      "id": "C1",
+      "label": "Transistor / TO-92",
+      "status": "Review candidate",
+      "expected": [
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "predicted": [
+        "G12",
+        "G11",
+        "G10"
+      ],
+      "correct": true,
+      "pin_matches": 3,
+      "strong": false,
+      "rank_score": 0.6221363435116022,
+      "rank_margin": 0.09219045862351849,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.201
+    },
+    "new": {
+      "id": "C1",
+      "label": "Transistor / TO-92",
+      "status": "Review candidate",
+      "expected": [
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "predicted": [
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "correct": true,
+      "pin_matches": 3,
+      "strong": false,
+      "rank_score": 0.8460477677638427,
+      "rank_margin": 0.3423802810845217,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.749
+    }
+  },
+  {
+    "seed": 18007,
+    "kind": "dip",
+    "stress": "bent",
+    "old": {
+      "id": "C1",
+      "label": "DIP integrated circuit",
+      "status": "Review candidate",
+      "expected": [
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11"
+      ],
+      "predicted": [
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11"
+      ],
+      "correct": true,
+      "pin_matches": 16,
+      "strong": false,
+      "rank_score": 0.7961495227975978,
+      "rank_margin": 0.7961495227975978,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.367
+    },
+    "new": {
+      "id": "C1",
+      "label": "DIP integrated circuit",
+      "status": "Review candidate",
+      "expected": [
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11"
+      ],
+      "predicted": [
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11"
+      ],
+      "correct": true,
+      "pin_matches": 16,
+      "strong": false,
+      "rank_score": 0.8540725627790221,
+      "rank_margin": 0.8540725627790221,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 1.185
+    }
+  },
+  {
+    "seed": 18008,
+    "kind": "axial",
+    "stress": "clutter",
+    "old": {
+      "id": "C1",
+      "label": "Fuse",
+      "status": "Unresolved",
+      "expected": [
+        "C11",
+        "C14"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.274
+    },
+    "new": {
+      "id": "C1",
+      "label": "Fuse",
+      "status": "Strong proposal",
+      "expected": [
+        "C11",
+        "C14"
+      ],
+      "predicted": [
+        "C14",
+        "C11"
+      ],
+      "correct": true,
+      "pin_matches": 2,
+      "strong": true,
+      "rank_score": 0.9151538892705169,
+      "rank_margin": 0.30838086825688393,
+      "reason": "Compatible package geometry, visible lead evidence and separated alternatives. Verify before use.",
+      "seconds": 0.635
+    }
+  },
+  {
+    "seed": 18009,
+    "kind": "radial",
+    "stress": "clutter",
+    "old": {
+      "id": "C1",
+      "label": "LED",
+      "status": "Review candidate",
+      "expected": [
+        "G14",
+        "G15"
+      ],
+      "predicted": [
+        "G14",
+        "G16"
+      ],
+      "correct": false,
+      "pin_matches": 1,
+      "strong": false,
+      "rank_score": 0.5908964531439157,
+      "rank_margin": 0.1396718346404281,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.291
+    },
+    "new": {
+      "id": "C1",
+      "label": "LED",
+      "status": "Strong proposal",
+      "expected": [
+        "G14",
+        "G15"
+      ],
+      "predicted": [
+        "G14",
+        "G15"
+      ],
+      "correct": true,
+      "pin_matches": 2,
+      "strong": true,
+      "rank_score": 0.9275625114096236,
+      "rank_margin": 0.16711261502280073,
+      "reason": "Compatible package geometry, visible lead evidence and separated alternatives. Verify before use.",
+      "seconds": 0.933
+    }
+  },
+  {
+    "seed": 18010,
+    "kind": "triple",
+    "stress": "clutter",
+    "old": {
+      "id": "C1",
+      "label": "Transistor / TO-92",
+      "status": "Unresolved",
+      "expected": [
+        "A13",
+        "B13",
+        "C13"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.208
+    },
+    "new": {
+      "id": "C1",
+      "label": "Transistor / TO-92",
+      "status": "Review candidate",
+      "expected": [
+        "A13",
+        "B13",
+        "C13"
+      ],
+      "predicted": [
+        "B13",
+        "A13",
+        "C11"
+      ],
+      "correct": false,
+      "pin_matches": 2,
+      "strong": false,
+      "rank_score": 0.38871312849686435,
+      "rank_margin": 0.38871312849686435,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.452
+    }
+  },
+  {
+    "seed": 18011,
+    "kind": "dip",
+    "stress": "clutter",
+    "old": {
+      "id": "C1",
+      "label": "DIP integrated circuit",
+      "status": "Unresolved",
+      "expected": [
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.313
+    },
+    "new": {
+      "id": "C1",
+      "label": "DIP integrated circuit",
+      "status": "Review candidate",
+      "expected": [
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9"
+      ],
+      "predicted": [
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9"
+      ],
+      "correct": true,
+      "pin_matches": 14,
+      "strong": false,
+      "rank_score": 0.7159276422822474,
+      "rank_margin": 0.7159276422822474,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.842
+    }
+  },
+  {
+    "seed": 18012,
+    "kind": "axial",
+    "stress": "loose",
+    "old": {
+      "id": "C1",
+      "label": "Resistor",
+      "status": "Review candidate",
+      "expected": [
+        "B14",
+        "B20"
+      ],
+      "predicted": [
+        "B15",
+        "A20"
+      ],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": 0.6238581942797146,
+      "rank_margin": 0.029409708049544125,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.184
+    },
+    "new": {
+      "id": "C1",
+      "label": "Resistor",
+      "status": "Review candidate",
+      "expected": [
+        "B14",
+        "B20"
+      ],
+      "predicted": [
+        "B19",
+        "B14"
+      ],
+      "correct": false,
+      "pin_matches": 1,
+      "strong": false,
+      "rank_score": 0.8173960441807,
+      "rank_margin": 0.00039656477369964804,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.442
+    }
+  },
+  {
+    "seed": 18013,
+    "kind": "radial",
+    "stress": "loose",
+    "old": {
+      "id": "C1",
+      "label": "Ceramic capacitor",
+      "status": "Unresolved",
+      "expected": [
+        "I10",
+        "I11"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.156
+    },
+    "new": {
+      "id": "C1",
+      "label": "Ceramic capacitor",
+      "status": "Review candidate",
+      "expected": [
+        "I10",
+        "I11"
+      ],
+      "predicted": [
+        "I11",
+        "G10"
+      ],
+      "correct": false,
+      "pin_matches": 1,
+      "strong": false,
+      "rank_score": 0.447049036139664,
+      "rank_margin": 0.0026898613777214253,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.614
+    }
+  },
+  {
+    "seed": 18014,
+    "kind": "triple",
+    "stress": "loose",
+    "old": {
+      "id": "C1",
+      "label": "Transistor / TO-92",
+      "status": "Review candidate",
+      "expected": [
+        "B8",
+        "B9",
+        "B10"
+      ],
+      "predicted": [
+        "B9",
+        "B8",
+        "B7"
+      ],
+      "correct": false,
+      "pin_matches": 2,
+      "strong": false,
+      "rank_score": 0.3337985148399611,
+      "rank_margin": 0.04948295186664653,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.166
+    },
+    "new": {
+      "id": "C1",
+      "label": "Transistor / TO-92",
+      "status": "Review candidate",
+      "expected": [
+        "B8",
+        "B9",
+        "B10"
+      ],
+      "predicted": [
+        "B10",
+        "B8",
+        "B9"
+      ],
+      "correct": true,
+      "pin_matches": 3,
+      "strong": false,
+      "rank_score": 0.7714504825001889,
+      "rank_margin": 0.36506549963849216,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.502
+    }
+  },
+  {
+    "seed": 18015,
+    "kind": "dip",
+    "stress": "loose",
+    "old": {
+      "id": "C1",
+      "label": "DIP integrated circuit",
+      "status": "Unresolved",
+      "expected": [
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "F22",
+        "F23",
+        "F24",
+        "F25",
+        "F26"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.371
+    },
+    "new": {
+      "id": "C1",
+      "label": "DIP integrated circuit",
+      "status": "Unresolved",
+      "expected": [
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "F22",
+        "F23",
+        "F24",
+        "F25",
+        "F26"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 1.124
+    }
+  },
+  {
+    "seed": 18016,
+    "kind": "axial",
+    "stress": "registration",
+    "old": {
+      "id": "C1",
+      "label": "Diode",
+      "status": "Review candidate",
+      "expected": [
+        "D10",
+        "C14"
+      ],
+      "predicted": [
+        "D10",
+        "C14"
+      ],
+      "correct": true,
+      "pin_matches": 2,
+      "strong": false,
+      "rank_score": 0.6549108659037297,
+      "rank_margin": 0.14398051794562183,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.268
+    },
+    "new": {
+      "id": "C1",
+      "label": "Diode",
+      "status": "Review candidate",
+      "expected": [
+        "D10",
+        "C14"
+      ],
+      "predicted": [
+        "C14",
+        "D10"
+      ],
+      "correct": true,
+      "pin_matches": 2,
+      "strong": false,
+      "rank_score": 0.6775290965236617,
+      "rank_margin": 0.021051818663048727,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.512
+    }
+  },
+  {
+    "seed": 18017,
+    "kind": "radial",
+    "stress": "registration",
+    "old": {
+      "id": "C1",
+      "label": "Electrolytic capacitor",
+      "status": "Review candidate",
+      "expected": [
+        "G10",
+        "G11"
+      ],
+      "predicted": [
+        "G11",
+        "G10"
+      ],
+      "correct": true,
+      "pin_matches": 2,
+      "strong": false,
+      "rank_score": 0.6948549615389514,
+      "rank_margin": 0.14640556159142115,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.239
+    },
+    "new": {
+      "id": "C1",
+      "label": "Electrolytic capacitor",
+      "status": "Strong proposal",
+      "expected": [
+        "G10",
+        "G11"
+      ],
+      "predicted": [
+        "G10",
+        "G11"
+      ],
+      "correct": true,
+      "pin_matches": 2,
+      "strong": true,
+      "rank_score": 0.890270923585903,
+      "rank_margin": 0.46223371257924467,
+      "reason": "Compatible package geometry, visible lead evidence and separated alternatives. Verify before use.",
+      "seconds": 0.718
+    }
+  },
+  {
+    "seed": 18018,
+    "kind": "triple",
+    "stress": "registration",
+    "old": {
+      "id": "C1",
+      "label": "Transistor / TO-92",
+      "status": "Unresolved",
+      "expected": [
+        "D18",
+        "D19",
+        "D20"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.277
+    },
+    "new": {
+      "id": "C1",
+      "label": "Transistor / TO-92",
+      "status": "Review candidate",
+      "expected": [
+        "D18",
+        "D19",
+        "D20"
+      ],
+      "predicted": [
+        "D20",
+        "D18",
+        "D19"
+      ],
+      "correct": true,
+      "pin_matches": 3,
+      "strong": false,
+      "rank_score": 0.8282592342798556,
+      "rank_margin": 0.8282592342798556,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.773
+    }
+  },
+  {
+    "seed": 18019,
+    "kind": "dip",
+    "stress": "registration",
+    "old": {
+      "id": "C1",
+      "label": "DIP integrated circuit",
+      "status": "Unresolved",
+      "expected": [
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.338
+    },
+    "new": {
+      "id": "C1",
+      "label": "DIP integrated circuit",
+      "status": "Unresolved",
+      "expected": [
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 1.084
+    }
+  },
+  {
+    "seed": 18020,
+    "kind": "axial",
+    "stress": "lowcontrast",
+    "old": {
+      "id": "C1",
+      "label": "Fuse",
+      "status": "Unresolved",
+      "expected": [
+        "A6",
+        "E6"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.16
+    },
+    "new": {
+      "id": "C1",
+      "label": "Fuse",
+      "status": "Strong proposal",
+      "expected": [
+        "A6",
+        "E6"
+      ],
+      "predicted": [
+        "E6",
+        "A6"
+      ],
+      "correct": true,
+      "pin_matches": 2,
+      "strong": true,
+      "rank_score": 0.931475517465711,
+      "rank_margin": 0.3408521996387275,
+      "reason": "Compatible package geometry, visible lead evidence and separated alternatives. Verify before use.",
+      "seconds": 0.372
+    }
+  },
+  {
+    "seed": 18021,
+    "kind": "radial",
+    "stress": "lowcontrast",
+    "old": {
+      "id": "C1",
+      "label": "LED",
+      "status": "Review candidate",
+      "expected": [
+        "I7",
+        "I8"
+      ],
+      "predicted": [
+        "I7",
+        "I8"
+      ],
+      "correct": true,
+      "pin_matches": 2,
+      "strong": false,
+      "rank_score": 0.652674685435265,
+      "rank_margin": 0.10363486059104954,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.242
+    },
+    "new": {
+      "id": "C1",
+      "label": "LED",
+      "status": "Strong proposal",
+      "expected": [
+        "I7",
+        "I8"
+      ],
+      "predicted": [
+        "I7",
+        "I8"
+      ],
+      "correct": true,
+      "pin_matches": 2,
+      "strong": true,
+      "rank_score": 0.9131166230786503,
+      "rank_margin": 0.9131166230786503,
+      "reason": "Compatible package geometry, visible lead evidence and separated alternatives. Verify before use.",
+      "seconds": 0.662
+    }
+  },
+  {
+    "seed": 18022,
+    "kind": "triple",
+    "stress": "lowcontrast",
+    "old": {
+      "id": "C1",
+      "label": "Transistor / TO-92",
+      "status": "Review candidate",
+      "expected": [
+        "H12",
+        "H13",
+        "H14"
+      ],
+      "predicted": [
+        "H13",
+        "H12",
+        "G12"
+      ],
+      "correct": false,
+      "pin_matches": 2,
+      "strong": false,
+      "rank_score": 0.5614632935918127,
+      "rank_margin": 0.05931800849775837,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.153
+    },
+    "new": {
+      "id": "C1",
+      "label": "Transistor / TO-92",
+      "status": "Review candidate",
+      "expected": [
+        "H12",
+        "H13",
+        "H14"
+      ],
+      "predicted": [
+        "H13",
+        "H12",
+        "J11"
+      ],
+      "correct": false,
+      "pin_matches": 2,
+      "strong": false,
+      "rank_score": 0.6634667918485994,
+      "rank_margin": 0.0006332171778994367,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.431
+    }
+  },
+  {
+    "seed": 18023,
+    "kind": "dip",
+    "stress": "lowcontrast",
+    "old": {
+      "id": "C1",
+      "label": "DIP integrated circuit",
+      "status": "Unresolved",
+      "expected": [
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "F10",
+        "F11",
+        "F12",
+        "F13"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.37
+    },
+    "new": {
+      "id": "C1",
+      "label": "DIP integrated circuit",
+      "status": "Unresolved",
+      "expected": [
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "F10",
+        "F11",
+        "F12",
+        "F13"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.855
+    }
+  },
+  {
+    "seed": 18024,
+    "kind": "axial",
+    "stress": "one_missing",
+    "old": {
+      "id": "C1",
+      "label": "Resistor",
+      "status": "Unresolved",
+      "expected": [
+        "B12",
+        "B15"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.169
+    },
+    "new": {
+      "id": "C1",
+      "label": "Resistor",
+      "status": "Unresolved",
+      "expected": [
+        "B12",
+        "B15"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.551
+    }
+  },
+  {
+    "seed": 18025,
+    "kind": "radial",
+    "stress": "one_missing",
+    "old": {
+      "id": "C1",
+      "label": "Ceramic capacitor",
+      "status": "Review candidate",
+      "expected": [
+        "B10",
+        "C10"
+      ],
+      "predicted": [
+        "E12",
+        "E10"
+      ],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": 0.2637672114764921,
+      "rank_margin": 0.2637672114764921,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.173
+    },
+    "new": {
+      "id": "C1",
+      "label": "Ceramic capacitor",
+      "status": "Review candidate",
+      "expected": [
+        "B10",
+        "C10"
+      ],
+      "predicted": [
+        "B10",
+        "C12"
+      ],
+      "correct": false,
+      "pin_matches": 1,
+      "strong": false,
+      "rank_score": 0.47337423528634937,
+      "rank_margin": 0.020743298985020087,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.522
+    }
+  },
+  {
+    "seed": 18026,
+    "kind": "triple",
+    "stress": "one_missing",
+    "old": {
+      "id": "C1",
+      "label": "Transistor / TO-92",
+      "status": "Unresolved",
+      "expected": [
+        "D9",
+        "D10",
+        "D11"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.227
+    },
+    "new": {
+      "id": "C1",
+      "label": "Transistor / TO-92",
+      "status": "Unresolved",
+      "expected": [
+        "D9",
+        "D10",
+        "D11"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.697
+    }
+  },
+  {
+    "seed": 18027,
+    "kind": "dip",
+    "stress": "one_missing",
+    "old": {
+      "id": "C1",
+      "label": "DIP integrated circuit",
+      "status": "Unresolved",
+      "expected": [
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "F11",
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.382
+    },
+    "new": {
+      "id": "C1",
+      "label": "DIP integrated circuit",
+      "status": "Unresolved",
+      "expected": [
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "F11",
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 1.093
+    }
+  },
+  {
+    "seed": 18028,
+    "kind": "axial",
+    "stress": "hidden",
+    "old": {
+      "id": "C1",
+      "label": "Diode",
+      "status": "Review candidate",
+      "expected": [
+        "H9",
+        "I14"
+      ],
+      "predicted": [
+        "G11",
+        "J12"
+      ],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": 0.33428065846634347,
+      "rank_margin": 0.33428065846634347,
+      "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+      "seconds": 0.153
+    },
+    "new": {
+      "id": "C1",
+      "label": "Diode",
+      "status": "Unresolved",
+      "expected": [
+        "H9",
+        "I14"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.549
+    }
+  },
+  {
+    "seed": 18029,
+    "kind": "radial",
+    "stress": "hidden",
+    "old": {
+      "id": "C1",
+      "label": "Electrolytic capacitor",
+      "status": "Unresolved",
+      "expected": [
+        "D7",
+        "D8"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.201
+    },
+    "new": {
+      "id": "C1",
+      "label": "Electrolytic capacitor",
+      "status": "Unresolved",
+      "expected": [
+        "D7",
+        "D8"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.595
+    }
+  },
+  {
+    "seed": 18030,
+    "kind": "triple",
+    "stress": "hidden",
+    "old": {
+      "id": "C1",
+      "label": "Transistor / TO-92",
+      "status": "Unresolved",
+      "expected": [
+        "A26",
+        "B26",
+        "C26"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.151
+    },
+    "new": {
+      "id": "C1",
+      "label": "Transistor / TO-92",
+      "status": "Unresolved",
+      "expected": [
+        "A26",
+        "B26",
+        "C26"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.451
+    }
+  },
+  {
+    "seed": 18031,
+    "kind": "dip",
+    "stress": "hidden",
+    "old": {
+      "id": "C1",
+      "label": "DIP integrated circuit",
+      "status": "Unresolved",
+      "expected": [
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.361
+    },
+    "new": {
+      "id": "C1",
+      "label": "DIP integrated circuit",
+      "status": "Unresolved",
+      "expected": [
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9"
+      ],
+      "predicted": [],
+      "correct": false,
+      "pin_matches": 0,
+      "strong": false,
+      "rank_score": null,
+      "rank_margin": null,
+      "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+      "seconds": 0.996
+    }
+  }
+]

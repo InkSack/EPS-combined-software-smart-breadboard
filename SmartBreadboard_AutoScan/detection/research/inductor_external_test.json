@@ -1,0 +1,120 @@
+[
+  {
+    "source": "https://commons.wikimedia.org/wiki/File:Toroidal_inductor.jpg",
+    "original_file": "Toroidal inductor.jpg",
+    "crop": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "expected": "Inductor",
+    "V4": [],
+    "V4_detail": "Uncertain component \u2014 Uncertain: Resistor / Other. Try a closer, sharper view.",
+    "V5_round1": [],
+    "V5_round1_detail": "Uncertain component \u2014 Not a supported component. Try a closer, sharper view.",
+    "V5": [],
+    "V5_detail": "Uncertain component \u2014 Uncertain: Inductor / Other. Try a closer, sharper view."
+  },
+  {
+    "source": "https://commons.wikimedia.org/wiki/File:KIG_miniature_radial_bead_inductors.jpg",
+    "original_file": "KIG miniature radial bead inductors.jpg",
+    "crop": [
+      0.22,
+      0.05,
+      0.9,
+      0.43
+    ],
+    "expected": "Inductor",
+    "V4": [
+      "Ceramic capacitor"
+    ],
+    "V4_detail": "One component recognised.",
+    "V5_round1": [
+      "Ceramic capacitor"
+    ],
+    "V5_round1_detail": "One component recognised.",
+    "V5": [
+      "Ceramic capacitor"
+    ],
+    "V5_detail": "One component recognised."
+  },
+  {
+    "source": "https://commons.wikimedia.org/wiki/File:Inductors-photo.JPG",
+    "original_file": "Inductors-photo.JPG",
+    "crop": [
+      0.02,
+      0.23,
+      0.23,
+      1
+    ],
+    "expected": "Inductor",
+    "V4": [
+      "Inductor"
+    ],
+    "V4_detail": "One component recognised.",
+    "V5_round1": [],
+    "V5_round1_detail": "Uncertain component \u2014 Uncertain: Inductor / Electrolytic capacitor. Try a closer, sharper view.",
+    "V5": [],
+    "V5_detail": "Uncertain component \u2014 Uncertain: Inductor / Electrolytic capacitor. Try a closer, sharper view."
+  },
+  {
+    "source": "https://commons.wikimedia.org/wiki/File:Inductors-photo.JPG",
+    "original_file": "Inductors-photo.JPG",
+    "crop": [
+      0.23,
+      0.22,
+      0.43,
+      0.93
+    ],
+    "expected": "Inductor",
+    "V4": [],
+    "V4_detail": "Uncertain component \u2014 Not a supported component. Try a closer, sharper view.",
+    "V5_round1": [],
+    "V5_round1_detail": "Uncertain component \u2014 Not a supported component. Try a closer, sharper view.",
+    "V5": [],
+    "V5_detail": "Uncertain component \u2014 Not a supported component. Try a closer, sharper view."
+  },
+  {
+    "source": "https://commons.wikimedia.org/wiki/File:Inductors-photo.JPG",
+    "original_file": "Inductors-photo.JPG",
+    "crop": [
+      0.43,
+      0,
+      0.81,
+      1
+    ],
+    "expected": "Inductor",
+    "V4": [],
+    "V4_detail": "Uncertain component \u2014 Uncertain: Inductor / Resistor. Try a closer, sharper view.",
+    "V5_round1": [],
+    "V5_round1_detail": "Uncertain component \u2014 Uncertain: Inductor / Buzzer. Try a closer, sharper view.",
+    "V5": [
+      "Inductor"
+    ],
+    "V5_detail": "One component recognised."
+  },
+  {
+    "source": "https://commons.wikimedia.org/wiki/File:Toroidal_coil.JPG",
+    "original_file": "Toroidal coil.JPG",
+    "crop": [
+      0.26,
+      0.4,
+      0.8,
+      0.94
+    ],
+    "expected": "Inductor",
+    "V4": [
+      "Inductor"
+    ],
+    "V4_detail": "One component recognised.",
+    "V5_round1": [
+      "Inductor"
+    ],
+    "V5_round1_detail": "One component recognised.",
+    "V5": [
+      "Inductor"
+    ],
+    "V5_detail": "One component recognised."
+  }
+]

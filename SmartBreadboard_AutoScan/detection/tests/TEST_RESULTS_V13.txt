@@ -1,0 +1,6 @@
+...........................................
+----------------------------------------------------------------------
+Ran 43 tests in 5.824s
+
+OK
+Actual bundled model loaded and inferred successfully through Python ONNX Runtime. Default V13 head active; targeted study inactive. Grid photo rail and lattice test passed.

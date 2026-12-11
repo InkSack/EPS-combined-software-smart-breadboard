@@ -1,0 +1,91 @@
+{
+  "all_v11": {
+    "n": 1233,
+    "correct": 1035
+  },
+  "same_classes": {
+    "all": {
+      "n": 1139,
+      "V10": 776,
+      "V11": 956
+    },
+    "real_mounted": {
+      "n": 19,
+      "V10": 18,
+      "V11": 16
+    },
+    "degraded_mounted": {
+      "n": 19,
+      "V10": 12,
+      "V11": 15
+    },
+    "commons_actual": {
+      "n": 29,
+      "V10": 24,
+      "V11": 23
+    },
+    "synthetic": {
+      "n": 680,
+      "V10": 391,
+      "V11": 558
+    }
+  },
+  "per_source": {
+    "Chand original": {
+      "common_n": 300,
+      "V10": 298,
+      "V11": 300
+    },
+    "Commons mounted simulated": {
+      "common_n": 19,
+      "V10": 12,
+      "V11": 15
+    },
+    "synthetic negative": {
+      "common_n": 50,
+      "V10": 47,
+      "V11": 49
+    },
+    "synthetic mounted simulated": {
+      "common_n": 315,
+      "V10": 133,
+      "V11": 203
+    },
+    "Commons mounted": {
+      "common_n": 19,
+      "V10": 18,
+      "V11": 16
+    },
+    "synthetic mounted": {
+      "common_n": 315,
+      "V10": 211,
+      "V11": 306
+    },
+    "Commons original simulated": {
+      "common_n": 10,
+      "V10": 3,
+      "V11": 4
+    },
+    "prior atlas": {
+      "common_n": 25,
+      "V10": 23,
+      "V11": 19
+    },
+    "Chand simulated": {
+      "common_n": 51,
+      "V10": 18,
+      "V11": 29
+    },
+    "Commons original": {
+      "common_n": 10,
+      "V10": 6,
+      "V11": 7
+    },
+    "prior atlas simulated": {
+      "common_n": 25,
+      "V10": 7,
+      "V11": 8
+    }
+  },
+  "note": "V10 runtime crop blend vs V11 runtime blend, same crops; not scene localization. Old model may have seen reused source photos. Original Chand sequential views are not independent parts."
+}

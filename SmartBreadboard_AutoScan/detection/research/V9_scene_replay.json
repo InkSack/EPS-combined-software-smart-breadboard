@@ -1,0 +1,357 @@
+{
+  "water_level": {
+    "roi": [
+      320,
+      255,
+      1080,
+      760
+    ],
+    "seconds": 9.247117042541504,
+    "info": {
+      "reason": "V9: 6 local tiles, 105 body proposals; 29 shown (background rejected). Review matches."
+    },
+    "detections": [
+      {
+        "box": [
+          913,
+          688,
+          961,
+          724
+        ],
+        "label": "Electrolytic capacitor",
+        "candidate": "Electrolytic capacitor",
+        "score": 0.6792374849319458
+      },
+      {
+        "box": [
+          831,
+          699,
+          875,
+          729
+        ],
+        "label": "Electrolytic capacitor",
+        "candidate": "Electrolytic capacitor",
+        "score": 0.5617368221282959
+      },
+      {
+        "box": [
+          469,
+          356,
+          501,
+          389
+        ],
+        "label": "LED",
+        "candidate": "LED",
+        "score": 0.6130384802818298
+      },
+      {
+        "box": [
+          430,
+          590,
+          460,
+          626
+        ],
+        "label": "LED",
+        "candidate": "LED",
+        "score": 0.5784088969230652
+      },
+      {
+        "box": [
+          901,
+          607,
+          936,
+          640
+        ],
+        "label": "LED",
+        "candidate": "LED",
+        "score": 0.6817114353179932
+      },
+      {
+        "box": [
+          823,
+          606,
+          856,
+          640
+        ],
+        "label": "LED",
+        "candidate": "LED",
+        "score": 0.6703698635101318
+      },
+      {
+        "box": [
+          681,
+          598,
+          711,
+          631
+        ],
+        "label": "LED",
+        "candidate": "LED",
+        "score": 0.6061742901802063
+      },
+      {
+        "box": [
+          597,
+          444,
+          630,
+          474
+        ],
+        "label": "Electrolytic capacitor",
+        "candidate": "Electrolytic capacitor",
+        "score": 0.6874052882194519
+      },
+      {
+        "box": [
+          549,
+          605,
+          581,
+          633
+        ],
+        "label": "LED",
+        "candidate": "LED",
+        "score": 0.6351840496063232
+      },
+      {
+        "box": [
+          561,
+          697,
+          592,
+          725
+        ],
+        "label": "Electrolytic capacitor",
+        "candidate": "Electrolytic capacitor",
+        "score": 0.6511940956115723
+      },
+      {
+        "box": [
+          682,
+          696,
+          709,
+          725
+        ],
+        "label": "Electrolytic capacitor",
+        "candidate": "Electrolytic capacitor",
+        "score": 0.6472164392471313
+      },
+      {
+        "box": [
+          445,
+          696,
+          472,
+          725
+        ],
+        "label": "Electrolytic capacitor",
+        "candidate": "Electrolytic capacitor",
+        "score": 0.660551905632019
+      },
+      {
+        "box": [
+          433,
+          407,
+          456,
+          441
+        ],
+        "label": "Electrolytic capacitor",
+        "candidate": "Electrolytic capacitor",
+        "score": 0.6752721071243286
+      },
+      {
+        "box": [
+          662,
+          662,
+          684,
+          685
+        ],
+        "label": "Transistor / TO-92",
+        "candidate": "Transistor / TO-92",
+        "score": 0.6827484369277954
+      },
+      {
+        "box": [
+          548,
+          416,
+          571,
+          438
+        ],
+        "label": "Transistor / TO-92",
+        "candidate": "Transistor / TO-92",
+        "score": 0.573503851890564
+      },
+      {
+        "box": [
+          557,
+          352,
+          579,
+          376
+        ],
+        "label": "Transistor / TO-92",
+        "candidate": "Transistor / TO-92",
+        "score": 0.7188974618911743
+      },
+      {
+        "box": [
+          802,
+          661,
+          825,
+          682
+        ],
+        "label": "Transistor / TO-92",
+        "candidate": "Transistor / TO-92",
+        "score": 0.5929664373397827
+      },
+      {
+        "box": [
+          402,
+          663,
+          426,
+          683
+        ],
+        "label": "Transistor / TO-92",
+        "candidate": "Transistor / TO-92",
+        "score": 0.7039839029312134
+      },
+      {
+        "box": [
+          500,
+          410,
+          522,
+          429
+        ],
+        "label": "Transistor / TO-92",
+        "candidate": "Transistor / TO-92",
+        "score": 0.6879699230194092
+      },
+      {
+        "box": [
+          385,
+          323,
+          398,
+          360
+        ],
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "score": 0.889674186706543
+      },
+      {
+        "box": [
+          874,
+          664,
+          892,
+          684
+        ],
+        "label": "Transistor / TO-92",
+        "candidate": "Transistor / TO-92",
+        "score": 0.6499537825584412
+      },
+      {
+        "box": [
+          631,
+          342,
+          651,
+          367
+        ],
+        "label": "Electrolytic capacitor",
+        "candidate": "Electrolytic capacitor",
+        "score": 0.6176760196685791
+      },
+      {
+        "box": [
+          502,
+          633,
+          524,
+          649
+        ],
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "score": 0.9354295134544373
+      },
+      {
+        "box": [
+          938,
+          654,
+          961,
+          666
+        ],
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "score": 0.7774333953857422
+      },
+      {
+        "box": [
+          764,
+          637,
+          786,
+          648
+        ],
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "score": 0.6898477077484131
+      },
+      {
+        "box": [
+          911,
+          604,
+          923,
+          620
+        ],
+        "label": "LED",
+        "candidate": "LED",
+        "score": 0.6358323097229004
+      },
+      {
+        "box": [
+          877,
+          536,
+          889,
+          553
+        ],
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "score": 0.8053143620491028
+      },
+      {
+        "box": [
+          494,
+          638,
+          510,
+          650
+        ],
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "score": 0.6876100897789001
+      },
+      {
+        "box": [
+          782,
+          666,
+          793,
+          681
+        ],
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "score": 0.6858563423156738
+      }
+    ],
+    "scope": "development/training scene"
+  },
+  "eeg": {
+    "roi": null,
+    "seconds": 15.239880323410034,
+    "info": {
+      "reason": "V9: 20 local tiles, 125 body proposals; 1 shown (background rejected). Review matches."
+    },
+    "detections": [
+      {
+        "box": [
+          716,
+          623,
+          756,
+          647
+        ],
+        "label": "Ceramic capacitor",
+        "candidate": "Ceramic capacitor",
+        "score": 0.6278400421142578
+      }
+    ],
+    "scope": "external photo not used for training or threshold tuning"
+  }
+}

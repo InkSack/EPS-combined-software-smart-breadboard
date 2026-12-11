@@ -1,0 +1,2562 @@
+[
+  {
+    "seed": 14000,
+    "kind": "axial",
+    "stress": "normal",
+    "candidates": 59,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14001,
+    "kind": "radial",
+    "stress": "normal",
+    "candidates": 76,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14002,
+    "kind": "triple",
+    "stress": "normal",
+    "candidates": 86,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14003,
+    "kind": "dip",
+    "stress": "normal",
+    "candidates": 116,
+    "positives": 10,
+    "true_visible": 10
+  },
+  {
+    "seed": 14004,
+    "kind": "axial",
+    "stress": "bent",
+    "candidates": 52,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14005,
+    "kind": "radial",
+    "stress": "bent",
+    "candidates": 55,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14006,
+    "kind": "triple",
+    "stress": "bent",
+    "candidates": 62,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14007,
+    "kind": "dip",
+    "stress": "bent",
+    "candidates": 134,
+    "positives": 10,
+    "true_visible": 10
+  },
+  {
+    "seed": 14008,
+    "kind": "axial",
+    "stress": "clutter",
+    "candidates": 65,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14009,
+    "kind": "radial",
+    "stress": "clutter",
+    "candidates": 89,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14010,
+    "kind": "triple",
+    "stress": "clutter",
+    "candidates": 66,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14011,
+    "kind": "dip",
+    "stress": "clutter",
+    "candidates": 137,
+    "positives": 4,
+    "true_visible": 10
+  },
+  {
+    "seed": 14012,
+    "kind": "axial",
+    "stress": "loose",
+    "candidates": 54,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14013,
+    "kind": "radial",
+    "stress": "loose",
+    "candidates": 76,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14014,
+    "kind": "triple",
+    "stress": "loose",
+    "candidates": 53,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14015,
+    "kind": "dip",
+    "stress": "loose",
+    "candidates": 152,
+    "positives": 12,
+    "true_visible": 12
+  },
+  {
+    "seed": 14016,
+    "kind": "axial",
+    "stress": "registration",
+    "candidates": 68,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14017,
+    "kind": "radial",
+    "stress": "registration",
+    "candidates": 76,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14018,
+    "kind": "triple",
+    "stress": "registration",
+    "candidates": 52,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14019,
+    "kind": "dip",
+    "stress": "registration",
+    "candidates": 148,
+    "positives": 2,
+    "true_visible": 12
+  },
+  {
+    "seed": 14020,
+    "kind": "axial",
+    "stress": "lowcontrast",
+    "candidates": 33,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14021,
+    "kind": "radial",
+    "stress": "lowcontrast",
+    "candidates": 75,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14022,
+    "kind": "triple",
+    "stress": "lowcontrast",
+    "candidates": 90,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14023,
+    "kind": "dip",
+    "stress": "lowcontrast",
+    "candidates": 158,
+    "positives": 14,
+    "true_visible": 14
+  },
+  {
+    "seed": 14024,
+    "kind": "axial",
+    "stress": "one_missing",
+    "candidates": 62,
+    "positives": 1,
+    "true_visible": 1
+  },
+  {
+    "seed": 14025,
+    "kind": "radial",
+    "stress": "one_missing",
+    "candidates": 68,
+    "positives": 1,
+    "true_visible": 1
+  },
+  {
+    "seed": 14026,
+    "kind": "triple",
+    "stress": "one_missing",
+    "candidates": 71,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14027,
+    "kind": "dip",
+    "stress": "one_missing",
+    "candidates": 128,
+    "positives": 11,
+    "true_visible": 11
+  },
+  {
+    "seed": 14028,
+    "kind": "axial",
+    "stress": "hidden",
+    "candidates": 53,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14029,
+    "kind": "radial",
+    "stress": "hidden",
+    "candidates": 91,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14030,
+    "kind": "triple",
+    "stress": "hidden",
+    "candidates": 63,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14031,
+    "kind": "dip",
+    "stress": "hidden",
+    "candidates": 150,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14032,
+    "kind": "axial",
+    "stress": "normal",
+    "candidates": 59,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14033,
+    "kind": "radial",
+    "stress": "normal",
+    "candidates": 66,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14034,
+    "kind": "triple",
+    "stress": "normal",
+    "candidates": 78,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14035,
+    "kind": "dip",
+    "stress": "normal",
+    "candidates": 161,
+    "positives": 14,
+    "true_visible": 14
+  },
+  {
+    "seed": 14036,
+    "kind": "axial",
+    "stress": "bent",
+    "candidates": 62,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14037,
+    "kind": "radial",
+    "stress": "bent",
+    "candidates": 86,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14038,
+    "kind": "triple",
+    "stress": "bent",
+    "candidates": 109,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14039,
+    "kind": "dip",
+    "stress": "bent",
+    "candidates": 150,
+    "positives": 12,
+    "true_visible": 12
+  },
+  {
+    "seed": 14040,
+    "kind": "axial",
+    "stress": "clutter",
+    "candidates": 40,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14041,
+    "kind": "radial",
+    "stress": "clutter",
+    "candidates": 60,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14042,
+    "kind": "triple",
+    "stress": "clutter",
+    "candidates": 74,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14043,
+    "kind": "dip",
+    "stress": "clutter",
+    "candidates": 142,
+    "positives": 6,
+    "true_visible": 10
+  },
+  {
+    "seed": 14044,
+    "kind": "axial",
+    "stress": "loose",
+    "candidates": 48,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14045,
+    "kind": "radial",
+    "stress": "loose",
+    "candidates": 65,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14046,
+    "kind": "triple",
+    "stress": "loose",
+    "candidates": 98,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14047,
+    "kind": "dip",
+    "stress": "loose",
+    "candidates": 163,
+    "positives": 16,
+    "true_visible": 16
+  },
+  {
+    "seed": 14048,
+    "kind": "axial",
+    "stress": "registration",
+    "candidates": 59,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14049,
+    "kind": "radial",
+    "stress": "registration",
+    "candidates": 96,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14050,
+    "kind": "triple",
+    "stress": "registration",
+    "candidates": 61,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14051,
+    "kind": "dip",
+    "stress": "registration",
+    "candidates": 144,
+    "positives": 12,
+    "true_visible": 12
+  },
+  {
+    "seed": 14052,
+    "kind": "axial",
+    "stress": "lowcontrast",
+    "candidates": 57,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14053,
+    "kind": "radial",
+    "stress": "lowcontrast",
+    "candidates": 94,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14054,
+    "kind": "triple",
+    "stress": "lowcontrast",
+    "candidates": 64,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14055,
+    "kind": "dip",
+    "stress": "lowcontrast",
+    "candidates": 134,
+    "positives": 2,
+    "true_visible": 8
+  },
+  {
+    "seed": 14056,
+    "kind": "axial",
+    "stress": "one_missing",
+    "candidates": 51,
+    "positives": 1,
+    "true_visible": 1
+  },
+  {
+    "seed": 14057,
+    "kind": "radial",
+    "stress": "one_missing",
+    "candidates": 60,
+    "positives": 1,
+    "true_visible": 1
+  },
+  {
+    "seed": 14058,
+    "kind": "triple",
+    "stress": "one_missing",
+    "candidates": 62,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14059,
+    "kind": "dip",
+    "stress": "one_missing",
+    "candidates": 154,
+    "positives": 13,
+    "true_visible": 13
+  },
+  {
+    "seed": 14060,
+    "kind": "axial",
+    "stress": "hidden",
+    "candidates": 64,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14061,
+    "kind": "radial",
+    "stress": "hidden",
+    "candidates": 92,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14062,
+    "kind": "triple",
+    "stress": "hidden",
+    "candidates": 79,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14063,
+    "kind": "dip",
+    "stress": "hidden",
+    "candidates": 136,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14064,
+    "kind": "axial",
+    "stress": "normal",
+    "candidates": 49,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14065,
+    "kind": "radial",
+    "stress": "normal",
+    "candidates": 70,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14066,
+    "kind": "triple",
+    "stress": "normal",
+    "candidates": 71,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14067,
+    "kind": "dip",
+    "stress": "normal",
+    "candidates": 162,
+    "positives": 2,
+    "true_visible": 16
+  },
+  {
+    "seed": 14068,
+    "kind": "axial",
+    "stress": "bent",
+    "candidates": 53,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14069,
+    "kind": "radial",
+    "stress": "bent",
+    "candidates": 78,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14070,
+    "kind": "triple",
+    "stress": "bent",
+    "candidates": 66,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14071,
+    "kind": "dip",
+    "stress": "bent",
+    "candidates": 126,
+    "positives": 6,
+    "true_visible": 12
+  },
+  {
+    "seed": 14072,
+    "kind": "axial",
+    "stress": "clutter",
+    "candidates": 58,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14073,
+    "kind": "radial",
+    "stress": "clutter",
+    "candidates": 87,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14074,
+    "kind": "triple",
+    "stress": "clutter",
+    "candidates": 77,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14075,
+    "kind": "dip",
+    "stress": "clutter",
+    "candidates": 142,
+    "positives": 10,
+    "true_visible": 10
+  },
+  {
+    "seed": 14076,
+    "kind": "axial",
+    "stress": "loose",
+    "candidates": 56,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14077,
+    "kind": "radial",
+    "stress": "loose",
+    "candidates": 78,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14078,
+    "kind": "triple",
+    "stress": "loose",
+    "candidates": 72,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14079,
+    "kind": "dip",
+    "stress": "loose",
+    "candidates": 156,
+    "positives": 2,
+    "true_visible": 14
+  },
+  {
+    "seed": 14080,
+    "kind": "axial",
+    "stress": "registration",
+    "candidates": 35,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14081,
+    "kind": "radial",
+    "stress": "registration",
+    "candidates": 66,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14082,
+    "kind": "triple",
+    "stress": "registration",
+    "candidates": 73,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14083,
+    "kind": "dip",
+    "stress": "registration",
+    "candidates": 160,
+    "positives": 12,
+    "true_visible": 12
+  },
+  {
+    "seed": 14084,
+    "kind": "axial",
+    "stress": "lowcontrast",
+    "candidates": 65,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14085,
+    "kind": "radial",
+    "stress": "lowcontrast",
+    "candidates": 68,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14086,
+    "kind": "triple",
+    "stress": "lowcontrast",
+    "candidates": 65,
+    "positives": 0,
+    "true_visible": 3
+  },
+  {
+    "seed": 14087,
+    "kind": "dip",
+    "stress": "lowcontrast",
+    "candidates": 116,
+    "positives": 10,
+    "true_visible": 10
+  },
+  {
+    "seed": 14088,
+    "kind": "axial",
+    "stress": "one_missing",
+    "candidates": 63,
+    "positives": 1,
+    "true_visible": 1
+  },
+  {
+    "seed": 14089,
+    "kind": "radial",
+    "stress": "one_missing",
+    "candidates": 70,
+    "positives": 1,
+    "true_visible": 1
+  },
+  {
+    "seed": 14090,
+    "kind": "triple",
+    "stress": "one_missing",
+    "candidates": 63,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14091,
+    "kind": "dip",
+    "stress": "one_missing",
+    "candidates": 118,
+    "positives": 3,
+    "true_visible": 11
+  },
+  {
+    "seed": 14092,
+    "kind": "axial",
+    "stress": "hidden",
+    "candidates": 49,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14093,
+    "kind": "radial",
+    "stress": "hidden",
+    "candidates": 78,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14094,
+    "kind": "triple",
+    "stress": "hidden",
+    "candidates": 67,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14095,
+    "kind": "dip",
+    "stress": "hidden",
+    "candidates": 136,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14096,
+    "kind": "axial",
+    "stress": "normal",
+    "candidates": 54,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14097,
+    "kind": "radial",
+    "stress": "normal",
+    "candidates": 75,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14098,
+    "kind": "triple",
+    "stress": "normal",
+    "candidates": 57,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14099,
+    "kind": "dip",
+    "stress": "normal",
+    "candidates": 130,
+    "positives": 8,
+    "true_visible": 8
+  },
+  {
+    "seed": 14100,
+    "kind": "axial",
+    "stress": "bent",
+    "candidates": 34,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14101,
+    "kind": "radial",
+    "stress": "bent",
+    "candidates": 78,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14102,
+    "kind": "triple",
+    "stress": "bent",
+    "candidates": 75,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14103,
+    "kind": "dip",
+    "stress": "bent",
+    "candidates": 107,
+    "positives": 4,
+    "true_visible": 8
+  },
+  {
+    "seed": 14104,
+    "kind": "axial",
+    "stress": "clutter",
+    "candidates": 50,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14105,
+    "kind": "radial",
+    "stress": "clutter",
+    "candidates": 92,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14106,
+    "kind": "triple",
+    "stress": "clutter",
+    "candidates": 64,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14107,
+    "kind": "dip",
+    "stress": "clutter",
+    "candidates": 160,
+    "positives": 12,
+    "true_visible": 12
+  },
+  {
+    "seed": 14108,
+    "kind": "axial",
+    "stress": "loose",
+    "candidates": 66,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14109,
+    "kind": "radial",
+    "stress": "loose",
+    "candidates": 68,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14110,
+    "kind": "triple",
+    "stress": "loose",
+    "candidates": 42,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14111,
+    "kind": "dip",
+    "stress": "loose",
+    "candidates": 128,
+    "positives": 12,
+    "true_visible": 12
+  },
+  {
+    "seed": 14112,
+    "kind": "axial",
+    "stress": "registration",
+    "candidates": 55,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14113,
+    "kind": "radial",
+    "stress": "registration",
+    "candidates": 79,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14114,
+    "kind": "triple",
+    "stress": "registration",
+    "candidates": 98,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14115,
+    "kind": "dip",
+    "stress": "registration",
+    "candidates": 149,
+    "positives": 3,
+    "true_visible": 12
+  },
+  {
+    "seed": 14116,
+    "kind": "axial",
+    "stress": "lowcontrast",
+    "candidates": 70,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14117,
+    "kind": "radial",
+    "stress": "lowcontrast",
+    "candidates": 82,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14118,
+    "kind": "triple",
+    "stress": "lowcontrast",
+    "candidates": 99,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14119,
+    "kind": "dip",
+    "stress": "lowcontrast",
+    "candidates": 140,
+    "positives": 8,
+    "true_visible": 8
+  },
+  {
+    "seed": 14120,
+    "kind": "axial",
+    "stress": "one_missing",
+    "candidates": 44,
+    "positives": 1,
+    "true_visible": 1
+  },
+  {
+    "seed": 14121,
+    "kind": "radial",
+    "stress": "one_missing",
+    "candidates": 94,
+    "positives": 0,
+    "true_visible": 1
+  },
+  {
+    "seed": 14122,
+    "kind": "triple",
+    "stress": "one_missing",
+    "candidates": 99,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14123,
+    "kind": "dip",
+    "stress": "one_missing",
+    "candidates": 116,
+    "positives": 9,
+    "true_visible": 9
+  },
+  {
+    "seed": 14124,
+    "kind": "axial",
+    "stress": "hidden",
+    "candidates": 51,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14125,
+    "kind": "radial",
+    "stress": "hidden",
+    "candidates": 59,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14126,
+    "kind": "triple",
+    "stress": "hidden",
+    "candidates": 67,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14127,
+    "kind": "dip",
+    "stress": "hidden",
+    "candidates": 172,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14128,
+    "kind": "axial",
+    "stress": "normal",
+    "candidates": 58,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14129,
+    "kind": "radial",
+    "stress": "normal",
+    "candidates": 92,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14130,
+    "kind": "triple",
+    "stress": "normal",
+    "candidates": 73,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14131,
+    "kind": "dip",
+    "stress": "normal",
+    "candidates": 162,
+    "positives": 16,
+    "true_visible": 16
+  },
+  {
+    "seed": 14132,
+    "kind": "axial",
+    "stress": "bent",
+    "candidates": 54,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14133,
+    "kind": "radial",
+    "stress": "bent",
+    "candidates": 75,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14134,
+    "kind": "triple",
+    "stress": "bent",
+    "candidates": 90,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14135,
+    "kind": "dip",
+    "stress": "bent",
+    "candidates": 140,
+    "positives": 10,
+    "true_visible": 10
+  },
+  {
+    "seed": 14136,
+    "kind": "axial",
+    "stress": "clutter",
+    "candidates": 66,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14137,
+    "kind": "radial",
+    "stress": "clutter",
+    "candidates": 60,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14138,
+    "kind": "triple",
+    "stress": "clutter",
+    "candidates": 95,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14139,
+    "kind": "dip",
+    "stress": "clutter",
+    "candidates": 153,
+    "positives": 12,
+    "true_visible": 12
+  },
+  {
+    "seed": 14140,
+    "kind": "axial",
+    "stress": "loose",
+    "candidates": 38,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14141,
+    "kind": "radial",
+    "stress": "loose",
+    "candidates": 78,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14142,
+    "kind": "triple",
+    "stress": "loose",
+    "candidates": 98,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14143,
+    "kind": "dip",
+    "stress": "loose",
+    "candidates": 140,
+    "positives": 8,
+    "true_visible": 8
+  },
+  {
+    "seed": 14144,
+    "kind": "axial",
+    "stress": "registration",
+    "candidates": 58,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14145,
+    "kind": "radial",
+    "stress": "registration",
+    "candidates": 68,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14146,
+    "kind": "triple",
+    "stress": "registration",
+    "candidates": 53,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14147,
+    "kind": "dip",
+    "stress": "registration",
+    "candidates": 116,
+    "positives": 8,
+    "true_visible": 8
+  },
+  {
+    "seed": 14148,
+    "kind": "axial",
+    "stress": "lowcontrast",
+    "candidates": 58,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14149,
+    "kind": "radial",
+    "stress": "lowcontrast",
+    "candidates": 62,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14150,
+    "kind": "triple",
+    "stress": "lowcontrast",
+    "candidates": 73,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14151,
+    "kind": "dip",
+    "stress": "lowcontrast",
+    "candidates": 142,
+    "positives": 8,
+    "true_visible": 10
+  },
+  {
+    "seed": 14152,
+    "kind": "axial",
+    "stress": "one_missing",
+    "candidates": 61,
+    "positives": 1,
+    "true_visible": 1
+  },
+  {
+    "seed": 14153,
+    "kind": "radial",
+    "stress": "one_missing",
+    "candidates": 92,
+    "positives": 1,
+    "true_visible": 1
+  },
+  {
+    "seed": 14154,
+    "kind": "triple",
+    "stress": "one_missing",
+    "candidates": 76,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14155,
+    "kind": "dip",
+    "stress": "one_missing",
+    "candidates": 144,
+    "positives": 2,
+    "true_visible": 9
+  },
+  {
+    "seed": 14156,
+    "kind": "axial",
+    "stress": "hidden",
+    "candidates": 54,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14157,
+    "kind": "radial",
+    "stress": "hidden",
+    "candidates": 82,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14158,
+    "kind": "triple",
+    "stress": "hidden",
+    "candidates": 69,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14159,
+    "kind": "dip",
+    "stress": "hidden",
+    "candidates": 130,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14160,
+    "kind": "axial",
+    "stress": "normal",
+    "candidates": 38,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14161,
+    "kind": "radial",
+    "stress": "normal",
+    "candidates": 63,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14162,
+    "kind": "triple",
+    "stress": "normal",
+    "candidates": 64,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14163,
+    "kind": "dip",
+    "stress": "normal",
+    "candidates": 168,
+    "positives": 6,
+    "true_visible": 16
+  },
+  {
+    "seed": 14164,
+    "kind": "axial",
+    "stress": "bent",
+    "candidates": 48,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14165,
+    "kind": "radial",
+    "stress": "bent",
+    "candidates": 66,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14166,
+    "kind": "triple",
+    "stress": "bent",
+    "candidates": 79,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14167,
+    "kind": "dip",
+    "stress": "bent",
+    "candidates": 156,
+    "positives": 14,
+    "true_visible": 14
+  },
+  {
+    "seed": 14168,
+    "kind": "axial",
+    "stress": "clutter",
+    "candidates": 58,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14169,
+    "kind": "radial",
+    "stress": "clutter",
+    "candidates": 84,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14170,
+    "kind": "triple",
+    "stress": "clutter",
+    "candidates": 71,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14171,
+    "kind": "dip",
+    "stress": "clutter",
+    "candidates": 154,
+    "positives": 12,
+    "true_visible": 12
+  },
+  {
+    "seed": 14172,
+    "kind": "axial",
+    "stress": "loose",
+    "candidates": 58,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14173,
+    "kind": "radial",
+    "stress": "loose",
+    "candidates": 82,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14174,
+    "kind": "triple",
+    "stress": "loose",
+    "candidates": 98,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14175,
+    "kind": "dip",
+    "stress": "loose",
+    "candidates": 166,
+    "positives": 2,
+    "true_visible": 16
+  },
+  {
+    "seed": 14176,
+    "kind": "axial",
+    "stress": "registration",
+    "candidates": 59,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14177,
+    "kind": "radial",
+    "stress": "registration",
+    "candidates": 82,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14178,
+    "kind": "triple",
+    "stress": "registration",
+    "candidates": 60,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14179,
+    "kind": "dip",
+    "stress": "registration",
+    "candidates": 137,
+    "positives": 8,
+    "true_visible": 8
+  },
+  {
+    "seed": 14180,
+    "kind": "axial",
+    "stress": "lowcontrast",
+    "candidates": 53,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14181,
+    "kind": "radial",
+    "stress": "lowcontrast",
+    "candidates": 64,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14182,
+    "kind": "triple",
+    "stress": "lowcontrast",
+    "candidates": 76,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14183,
+    "kind": "dip",
+    "stress": "lowcontrast",
+    "candidates": 136,
+    "positives": 12,
+    "true_visible": 12
+  },
+  {
+    "seed": 14184,
+    "kind": "axial",
+    "stress": "one_missing",
+    "candidates": 58,
+    "positives": 1,
+    "true_visible": 1
+  },
+  {
+    "seed": 14185,
+    "kind": "radial",
+    "stress": "one_missing",
+    "candidates": 68,
+    "positives": 1,
+    "true_visible": 1
+  },
+  {
+    "seed": 14186,
+    "kind": "triple",
+    "stress": "one_missing",
+    "candidates": 87,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14187,
+    "kind": "dip",
+    "stress": "one_missing",
+    "candidates": 130,
+    "positives": 7,
+    "true_visible": 7
+  },
+  {
+    "seed": 14188,
+    "kind": "axial",
+    "stress": "hidden",
+    "candidates": 53,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14189,
+    "kind": "radial",
+    "stress": "hidden",
+    "candidates": 62,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14190,
+    "kind": "triple",
+    "stress": "hidden",
+    "candidates": 65,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14191,
+    "kind": "dip",
+    "stress": "hidden",
+    "candidates": 168,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14192,
+    "kind": "axial",
+    "stress": "normal",
+    "candidates": 57,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14193,
+    "kind": "radial",
+    "stress": "normal",
+    "candidates": 80,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14194,
+    "kind": "triple",
+    "stress": "normal",
+    "candidates": 98,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14195,
+    "kind": "dip",
+    "stress": "normal",
+    "candidates": 156,
+    "positives": 14,
+    "true_visible": 14
+  },
+  {
+    "seed": 14196,
+    "kind": "axial",
+    "stress": "bent",
+    "candidates": 57,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14197,
+    "kind": "radial",
+    "stress": "bent",
+    "candidates": 59,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14198,
+    "kind": "triple",
+    "stress": "bent",
+    "candidates": 71,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14199,
+    "kind": "dip",
+    "stress": "bent",
+    "candidates": 160,
+    "positives": 10,
+    "true_visible": 14
+  },
+  {
+    "seed": 14200,
+    "kind": "axial",
+    "stress": "clutter",
+    "candidates": 40,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14201,
+    "kind": "radial",
+    "stress": "clutter",
+    "candidates": 65,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14202,
+    "kind": "triple",
+    "stress": "clutter",
+    "candidates": 100,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14203,
+    "kind": "dip",
+    "stress": "clutter",
+    "candidates": 143,
+    "positives": 8,
+    "true_visible": 8
+  },
+  {
+    "seed": 14204,
+    "kind": "axial",
+    "stress": "loose",
+    "candidates": 44,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14205,
+    "kind": "radial",
+    "stress": "loose",
+    "candidates": 68,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14206,
+    "kind": "triple",
+    "stress": "loose",
+    "candidates": 82,
+    "positives": 0,
+    "true_visible": 3
+  },
+  {
+    "seed": 14207,
+    "kind": "dip",
+    "stress": "loose",
+    "candidates": 130,
+    "positives": 8,
+    "true_visible": 8
+  },
+  {
+    "seed": 14208,
+    "kind": "axial",
+    "stress": "registration",
+    "candidates": 63,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14209,
+    "kind": "radial",
+    "stress": "registration",
+    "candidates": 92,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14210,
+    "kind": "triple",
+    "stress": "registration",
+    "candidates": 83,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14211,
+    "kind": "dip",
+    "stress": "registration",
+    "candidates": 160,
+    "positives": 13,
+    "true_visible": 14
+  },
+  {
+    "seed": 14212,
+    "kind": "axial",
+    "stress": "lowcontrast",
+    "candidates": 56,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14213,
+    "kind": "radial",
+    "stress": "lowcontrast",
+    "candidates": 82,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14214,
+    "kind": "triple",
+    "stress": "lowcontrast",
+    "candidates": 88,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14215,
+    "kind": "dip",
+    "stress": "lowcontrast",
+    "candidates": 142,
+    "positives": 14,
+    "true_visible": 14
+  },
+  {
+    "seed": 14216,
+    "kind": "axial",
+    "stress": "one_missing",
+    "candidates": 53,
+    "positives": 1,
+    "true_visible": 1
+  },
+  {
+    "seed": 14217,
+    "kind": "radial",
+    "stress": "one_missing",
+    "candidates": 62,
+    "positives": 1,
+    "true_visible": 1
+  },
+  {
+    "seed": 14218,
+    "kind": "triple",
+    "stress": "one_missing",
+    "candidates": 60,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14219,
+    "kind": "dip",
+    "stress": "one_missing",
+    "candidates": 116,
+    "positives": 9,
+    "true_visible": 9
+  },
+  {
+    "seed": 14220,
+    "kind": "axial",
+    "stress": "hidden",
+    "candidates": 44,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14221,
+    "kind": "radial",
+    "stress": "hidden",
+    "candidates": 80,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14222,
+    "kind": "triple",
+    "stress": "hidden",
+    "candidates": 74,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14223,
+    "kind": "dip",
+    "stress": "hidden",
+    "candidates": 150,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14224,
+    "kind": "axial",
+    "stress": "normal",
+    "candidates": 63,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14225,
+    "kind": "radial",
+    "stress": "normal",
+    "candidates": 49,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14226,
+    "kind": "triple",
+    "stress": "normal",
+    "candidates": 76,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14227,
+    "kind": "dip",
+    "stress": "normal",
+    "candidates": 110,
+    "positives": 8,
+    "true_visible": 8
+  },
+  {
+    "seed": 14228,
+    "kind": "axial",
+    "stress": "bent",
+    "candidates": 54,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14229,
+    "kind": "radial",
+    "stress": "bent",
+    "candidates": 96,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14230,
+    "kind": "triple",
+    "stress": "bent",
+    "candidates": 62,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14231,
+    "kind": "dip",
+    "stress": "bent",
+    "candidates": 126,
+    "positives": 12,
+    "true_visible": 12
+  },
+  {
+    "seed": 14232,
+    "kind": "axial",
+    "stress": "clutter",
+    "candidates": 59,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14233,
+    "kind": "radial",
+    "stress": "clutter",
+    "candidates": 97,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14234,
+    "kind": "triple",
+    "stress": "clutter",
+    "candidates": 98,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14235,
+    "kind": "dip",
+    "stress": "clutter",
+    "candidates": 152,
+    "positives": 2,
+    "true_visible": 12
+  },
+  {
+    "seed": 14236,
+    "kind": "axial",
+    "stress": "loose",
+    "candidates": 50,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14237,
+    "kind": "radial",
+    "stress": "loose",
+    "candidates": 72,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14238,
+    "kind": "triple",
+    "stress": "loose",
+    "candidates": 89,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14239,
+    "kind": "dip",
+    "stress": "loose",
+    "candidates": 162,
+    "positives": 14,
+    "true_visible": 14
+  },
+  {
+    "seed": 14240,
+    "kind": "axial",
+    "stress": "registration",
+    "candidates": 57,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14241,
+    "kind": "radial",
+    "stress": "registration",
+    "candidates": 91,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14242,
+    "kind": "triple",
+    "stress": "registration",
+    "candidates": 79,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14243,
+    "kind": "dip",
+    "stress": "registration",
+    "candidates": 156,
+    "positives": 14,
+    "true_visible": 14
+  },
+  {
+    "seed": 14244,
+    "kind": "axial",
+    "stress": "lowcontrast",
+    "candidates": 52,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14245,
+    "kind": "radial",
+    "stress": "lowcontrast",
+    "candidates": 68,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14246,
+    "kind": "triple",
+    "stress": "lowcontrast",
+    "candidates": 73,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14247,
+    "kind": "dip",
+    "stress": "lowcontrast",
+    "candidates": 148,
+    "positives": 2,
+    "true_visible": 12
+  },
+  {
+    "seed": 14248,
+    "kind": "axial",
+    "stress": "one_missing",
+    "candidates": 59,
+    "positives": 1,
+    "true_visible": 1
+  },
+  {
+    "seed": 14249,
+    "kind": "radial",
+    "stress": "one_missing",
+    "candidates": 76,
+    "positives": 1,
+    "true_visible": 1
+  },
+  {
+    "seed": 14250,
+    "kind": "triple",
+    "stress": "one_missing",
+    "candidates": 72,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14251,
+    "kind": "dip",
+    "stress": "one_missing",
+    "candidates": 146,
+    "positives": 13,
+    "true_visible": 13
+  },
+  {
+    "seed": 14252,
+    "kind": "axial",
+    "stress": "hidden",
+    "candidates": 57,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14253,
+    "kind": "radial",
+    "stress": "hidden",
+    "candidates": 80,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14254,
+    "kind": "triple",
+    "stress": "hidden",
+    "candidates": 62,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14255,
+    "kind": "dip",
+    "stress": "hidden",
+    "candidates": 148,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14256,
+    "kind": "axial",
+    "stress": "normal",
+    "candidates": 58,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14257,
+    "kind": "radial",
+    "stress": "normal",
+    "candidates": 101,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14258,
+    "kind": "triple",
+    "stress": "normal",
+    "candidates": 61,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14259,
+    "kind": "dip",
+    "stress": "normal",
+    "candidates": 148,
+    "positives": 2,
+    "true_visible": 12
+  },
+  {
+    "seed": 14260,
+    "kind": "axial",
+    "stress": "bent",
+    "candidates": 36,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14261,
+    "kind": "radial",
+    "stress": "bent",
+    "candidates": 68,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14262,
+    "kind": "triple",
+    "stress": "bent",
+    "candidates": 100,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14263,
+    "kind": "dip",
+    "stress": "bent",
+    "candidates": 132,
+    "positives": 8,
+    "true_visible": 8
+  },
+  {
+    "seed": 14264,
+    "kind": "axial",
+    "stress": "clutter",
+    "candidates": 53,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14265,
+    "kind": "radial",
+    "stress": "clutter",
+    "candidates": 68,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14266,
+    "kind": "triple",
+    "stress": "clutter",
+    "candidates": 69,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14267,
+    "kind": "dip",
+    "stress": "clutter",
+    "candidates": 134,
+    "positives": 10,
+    "true_visible": 10
+  },
+  {
+    "seed": 14268,
+    "kind": "axial",
+    "stress": "loose",
+    "candidates": 64,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14269,
+    "kind": "radial",
+    "stress": "loose",
+    "candidates": 79,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14270,
+    "kind": "triple",
+    "stress": "loose",
+    "candidates": 62,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14271,
+    "kind": "dip",
+    "stress": "loose",
+    "candidates": 162,
+    "positives": 2,
+    "true_visible": 16
+  },
+  {
+    "seed": 14272,
+    "kind": "axial",
+    "stress": "registration",
+    "candidates": 64,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14273,
+    "kind": "radial",
+    "stress": "registration",
+    "candidates": 61,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14274,
+    "kind": "triple",
+    "stress": "registration",
+    "candidates": 106,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14275,
+    "kind": "dip",
+    "stress": "registration",
+    "candidates": 146,
+    "positives": 10,
+    "true_visible": 10
+  },
+  {
+    "seed": 14276,
+    "kind": "axial",
+    "stress": "lowcontrast",
+    "candidates": 64,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14277,
+    "kind": "radial",
+    "stress": "lowcontrast",
+    "candidates": 60,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14278,
+    "kind": "triple",
+    "stress": "lowcontrast",
+    "candidates": 52,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14279,
+    "kind": "dip",
+    "stress": "lowcontrast",
+    "candidates": 124,
+    "positives": 8,
+    "true_visible": 8
+  },
+  {
+    "seed": 14280,
+    "kind": "axial",
+    "stress": "one_missing",
+    "candidates": 40,
+    "positives": 1,
+    "true_visible": 1
+  },
+  {
+    "seed": 14281,
+    "kind": "radial",
+    "stress": "one_missing",
+    "candidates": 68,
+    "positives": 1,
+    "true_visible": 1
+  },
+  {
+    "seed": 14282,
+    "kind": "triple",
+    "stress": "one_missing",
+    "candidates": 94,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14283,
+    "kind": "dip",
+    "stress": "one_missing",
+    "candidates": 158,
+    "positives": 1,
+    "true_visible": 15
+  },
+  {
+    "seed": 14284,
+    "kind": "axial",
+    "stress": "hidden",
+    "candidates": 61,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14285,
+    "kind": "radial",
+    "stress": "hidden",
+    "candidates": 67,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14286,
+    "kind": "triple",
+    "stress": "hidden",
+    "candidates": 76,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14287,
+    "kind": "dip",
+    "stress": "hidden",
+    "candidates": 163,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14288,
+    "kind": "axial",
+    "stress": "normal",
+    "candidates": 64,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14289,
+    "kind": "radial",
+    "stress": "normal",
+    "candidates": 70,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14290,
+    "kind": "triple",
+    "stress": "normal",
+    "candidates": 43,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14291,
+    "kind": "dip",
+    "stress": "normal",
+    "candidates": 106,
+    "positives": 8,
+    "true_visible": 8
+  },
+  {
+    "seed": 14292,
+    "kind": "axial",
+    "stress": "bent",
+    "candidates": 54,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14293,
+    "kind": "radial",
+    "stress": "bent",
+    "candidates": 77,
+    "positives": 0,
+    "true_visible": 2
+  },
+  {
+    "seed": 14294,
+    "kind": "triple",
+    "stress": "bent",
+    "candidates": 65,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14295,
+    "kind": "dip",
+    "stress": "bent",
+    "candidates": 165,
+    "positives": 7,
+    "true_visible": 16
+  },
+  {
+    "seed": 14296,
+    "kind": "axial",
+    "stress": "clutter",
+    "candidates": 53,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14297,
+    "kind": "radial",
+    "stress": "clutter",
+    "candidates": 67,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14298,
+    "kind": "triple",
+    "stress": "clutter",
+    "candidates": 73,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14299,
+    "kind": "dip",
+    "stress": "clutter",
+    "candidates": 148,
+    "positives": 12,
+    "true_visible": 12
+  },
+  {
+    "seed": 14300,
+    "kind": "axial",
+    "stress": "loose",
+    "candidates": 53,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14301,
+    "kind": "radial",
+    "stress": "loose",
+    "candidates": 88,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14302,
+    "kind": "triple",
+    "stress": "loose",
+    "candidates": 95,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14303,
+    "kind": "dip",
+    "stress": "loose",
+    "candidates": 140,
+    "positives": 10,
+    "true_visible": 10
+  },
+  {
+    "seed": 14304,
+    "kind": "axial",
+    "stress": "registration",
+    "candidates": 58,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14305,
+    "kind": "radial",
+    "stress": "registration",
+    "candidates": 64,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14306,
+    "kind": "triple",
+    "stress": "registration",
+    "candidates": 89,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14307,
+    "kind": "dip",
+    "stress": "registration",
+    "candidates": 148,
+    "positives": 4,
+    "true_visible": 12
+  },
+  {
+    "seed": 14308,
+    "kind": "axial",
+    "stress": "lowcontrast",
+    "candidates": 66,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14309,
+    "kind": "radial",
+    "stress": "lowcontrast",
+    "candidates": 82,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14310,
+    "kind": "triple",
+    "stress": "lowcontrast",
+    "candidates": 70,
+    "positives": 3,
+    "true_visible": 3
+  },
+  {
+    "seed": 14311,
+    "kind": "dip",
+    "stress": "lowcontrast",
+    "candidates": 142,
+    "positives": 14,
+    "true_visible": 14
+  },
+  {
+    "seed": 14312,
+    "kind": "axial",
+    "stress": "one_missing",
+    "candidates": 59,
+    "positives": 1,
+    "true_visible": 1
+  },
+  {
+    "seed": 14313,
+    "kind": "radial",
+    "stress": "one_missing",
+    "candidates": 89,
+    "positives": 1,
+    "true_visible": 1
+  },
+  {
+    "seed": 14314,
+    "kind": "triple",
+    "stress": "one_missing",
+    "candidates": 98,
+    "positives": 2,
+    "true_visible": 2
+  },
+  {
+    "seed": 14315,
+    "kind": "dip",
+    "stress": "one_missing",
+    "candidates": 138,
+    "positives": 13,
+    "true_visible": 13
+  },
+  {
+    "seed": 14316,
+    "kind": "axial",
+    "stress": "hidden",
+    "candidates": 65,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14317,
+    "kind": "radial",
+    "stress": "hidden",
+    "candidates": 81,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14318,
+    "kind": "triple",
+    "stress": "hidden",
+    "candidates": 69,
+    "positives": 0,
+    "true_visible": 0
+  },
+  {
+    "seed": 14319,
+    "kind": "dip",
+    "stress": "hidden",
+    "candidates": 166,
+    "positives": 0,
+    "true_visible": 0
+  }
+]

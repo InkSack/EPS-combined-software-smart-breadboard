@@ -1,0 +1,1825 @@
+[
+  {
+    "file": "board_00.jpg",
+    "category": "board",
+    "title": "File:BreadBoard.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:BreadBoard.jpg",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Chuck",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/57/BreadBoard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Electrolytic capacitor",
+        [
+          249,
+          251,
+          280,
+          294
+        ]
+      ],
+      [
+        "Electrolytic capacitor",
+        [
+          602,
+          225,
+          630,
+          264
+        ]
+      ],
+      [
+        "Electrolytic capacitor",
+        [
+          632,
+          226,
+          651,
+          269
+        ]
+      ],
+      [
+        "Electrolytic capacitor",
+        [
+          552,
+          280,
+          572,
+          320
+        ]
+      ],
+      [
+        "Transistor / TO-92",
+        [
+          363,
+          433,
+          384,
+          457
+        ]
+      ],
+      [
+        "Transistor / TO-92",
+        [
+          464,
+          436,
+          489,
+          461
+        ]
+      ],
+      [
+        "Resistor",
+        [
+          430,
+          401,
+          449,
+          419
+        ]
+      ],
+      [
+        "Resistor",
+        [
+          511,
+          405,
+          531,
+          420
+        ]
+      ],
+      [
+        "Resistor",
+        [
+          242,
+          289,
+          274,
+          302
+        ]
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "board_03.jpg",
+    "category": "board",
+    "title": "File:Circuito en malla.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Circuito_en_malla.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Camilofigueroa",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Circuito_en_malla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Resistor",
+        [
+          170,
+          115,
+          322,
+          175
+        ]
+      ],
+      [
+        "Resistor",
+        [
+          372,
+          70,
+          522,
+          127
+        ]
+      ],
+      [
+        "Resistor",
+        [
+          568,
+          131,
+          720,
+          190
+        ]
+      ],
+      [
+        "Resistor",
+        [
+          523,
+          246,
+          587,
+          397
+        ]
+      ],
+      [
+        "Resistor",
+        [
+          704,
+          267,
+          763,
+          422
+        ]
+      ]
+    ],
+    "split": "val"
+  },
+  {
+    "file": "board_04.jpg",
+    "category": "board",
+    "title": "File:Breadboard (28045530760).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Breadboard_(28045530760).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "The Marmot",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Breadboard_%2828045530760%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Other",
+        [
+          397,
+          216,
+          525,
+          288
+        ]
+      ],
+      [
+        "Other",
+        [
+          576,
+          288,
+          704,
+          360
+        ]
+      ],
+      [
+        "Other",
+        [
+          512,
+          396,
+          640,
+          468
+        ]
+      ],
+      [
+        "Other",
+        [
+          704,
+          180,
+          832,
+          252
+        ]
+      ],
+      [
+        "Other",
+        [
+          704,
+          396,
+          832,
+          468
+        ]
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "board_05.jpg",
+    "category": "board",
+    "title": "File:Breadboard 2.png",
+    "url": "https://commons.wikimedia.org/wiki/File:Breadboard_2.png",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Maskaravivek",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Breadboard_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Other",
+        [
+          132,
+          192,
+          175,
+          256
+        ]
+      ],
+      [
+        "Other",
+        [
+          192,
+          256,
+          234,
+          320
+        ]
+      ],
+      [
+        "Other",
+        [
+          170,
+          353,
+          213,
+          417
+        ]
+      ],
+      [
+        "Other",
+        [
+          234,
+          160,
+          277,
+          224
+        ]
+      ],
+      [
+        "Other",
+        [
+          234,
+          353,
+          277,
+          417
+        ]
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "board_08.jpg",
+    "category": "board",
+    "title": "File:Electronics-White-Breadboard.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Electronics-White-Breadboard.jpg",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Evan-Amos",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/1/19/Electronics-White-Breadboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Other",
+        [
+          397,
+          228,
+          525,
+          304
+        ]
+      ],
+      [
+        "Other",
+        [
+          576,
+          304,
+          704,
+          380
+        ]
+      ],
+      [
+        "Other",
+        [
+          512,
+          419,
+          640,
+          495
+        ]
+      ],
+      [
+        "Other",
+        [
+          704,
+          190,
+          832,
+          266
+        ]
+      ],
+      [
+        "Other",
+        [
+          704,
+          419,
+          832,
+          495
+        ]
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "board_10.jpg",
+    "category": "board",
+    "title": "File:Breadboard04.png",
+    "url": "https://commons.wikimedia.org/wiki/File:Breadboard04.png",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MAbW",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/be/Breadboard04.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Other",
+        [
+          397,
+          288,
+          525,
+          384
+        ]
+      ],
+      [
+        "Other",
+        [
+          576,
+          384,
+          704,
+          480
+        ]
+      ],
+      [
+        "Other",
+        [
+          512,
+          529,
+          640,
+          625
+        ]
+      ],
+      [
+        "Other",
+        [
+          704,
+          240,
+          832,
+          336
+        ]
+      ],
+      [
+        "Other",
+        [
+          704,
+          529,
+          832,
+          625
+        ]
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "board_11.jpg",
+    "category": "board",
+    "title": "File:GL5528 photoresistors 02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:GL5528_photoresistors_02.jpg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Retired electrician",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/a1/GL5528_photoresistors_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Photoresistor",
+        [
+          89,
+          548,
+          189,
+          651
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          178,
+          525,
+          274,
+          631
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          249,
+          474,
+          343,
+          574
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          339,
+          462,
+          431,
+          561
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          418,
+          347,
+          523,
+          435
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          400,
+          427,
+          499,
+          523
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          504,
+          402,
+          592,
+          508
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          570,
+          351,
+          658,
+          449
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          630,
+          307,
+          728,
+          404
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          850,
+          193,
+          946,
+          290
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          911,
+          146,
+          1003,
+          235
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          990,
+          143,
+          1085,
+          230
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          1066,
+          78,
+          1148,
+          168
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          1110,
+          44,
+          1194,
+          138
+        ]
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "board_12.jpg",
+    "category": "board",
+    "title": "File:Breadboard02.png",
+    "url": "https://commons.wikimedia.org/wiki/File:Breadboard02.png",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MAbW",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Breadboard02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Other",
+        [
+          397,
+          220,
+          525,
+          293
+        ]
+      ],
+      [
+        "Other",
+        [
+          576,
+          293,
+          704,
+          366
+        ]
+      ],
+      [
+        "Other",
+        [
+          512,
+          403,
+          640,
+          476
+        ]
+      ],
+      [
+        "Other",
+        [
+          704,
+          183,
+          832,
+          256
+        ]
+      ],
+      [
+        "Other",
+        [
+          704,
+          403,
+          832,
+          476
+        ]
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "board_14.jpg",
+    "category": "board",
+    "title": "File:Breadboard 2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Breadboard_2.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Maskaravivek",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/55/Breadboard_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Other",
+        [
+          326,
+          420,
+          431,
+          560
+        ]
+      ],
+      [
+        "Other",
+        [
+          472,
+          560,
+          578,
+          700
+        ]
+      ],
+      [
+        "Other",
+        [
+          420,
+          770,
+          525,
+          910
+        ]
+      ],
+      [
+        "Other",
+        [
+          578,
+          350,
+          682,
+          490
+        ]
+      ],
+      [
+        "Other",
+        [
+          578,
+          770,
+          682,
+          910
+        ]
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "board_15.jpg",
+    "category": "board",
+    "title": "File:GL5528 photoresistors 01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:GL5528_photoresistors_01.jpg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Retired electrician",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/ad/GL5528_photoresistors_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Photoresistor",
+        [
+          71,
+          199,
+          156,
+          288
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          144,
+          217,
+          224,
+          306
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          218,
+          200,
+          298,
+          285
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          290,
+          227,
+          367,
+          315
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          362,
+          219,
+          433,
+          307
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          415,
+          166,
+          493,
+          249
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          441,
+          241,
+          519,
+          329
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          515,
+          223,
+          600,
+          311
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          593,
+          211,
+          675,
+          303
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          827,
+          209,
+          900,
+          298
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          903,
+          193,
+          980,
+          276
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          978,
+          225,
+          1044,
+          310
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          1041,
+          195,
+          1118,
+          279
+        ]
+      ],
+      [
+        "Photoresistor",
+        [
+          1112,
+          186,
+          1201,
+          268
+        ]
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "board_16.jpg",
+    "category": "board",
+    "title": "File:Breadboard 1480259 60 61 HDR Enhancer.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Breadboard_1480259_60_61_HDR_Enhancer.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Nevit Dilmen (talk)",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/3/36/Breadboard_1480259_60_61_HDR_Enhancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Other",
+        [
+          397,
+          256,
+          525,
+          341
+        ]
+      ],
+      [
+        "Other",
+        [
+          576,
+          341,
+          704,
+          426
+        ]
+      ],
+      [
+        "Other",
+        [
+          512,
+          469,
+          640,
+          554
+        ]
+      ],
+      [
+        "Other",
+        [
+          704,
+          213,
+          832,
+          299
+        ]
+      ],
+      [
+        "Other",
+        [
+          704,
+          469,
+          832,
+          554
+        ]
+      ]
+    ],
+    "split": "val"
+  },
+  {
+    "file": "board_18.jpg",
+    "category": "board",
+    "title": "File:ATMEGA88PA & Breadboard.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:ATMEGA88PA_%26_Breadboard.jpg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "01x07x2022000",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/04/ATMEGA88PA_%26_Breadboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Resistor",
+        [
+          244,
+          211,
+          281,
+          284
+        ]
+      ],
+      [
+        "Resistor",
+        [
+          642,
+          335,
+          691,
+          372
+        ]
+      ],
+      [
+        "Resistor",
+        [
+          720,
+          404,
+          756,
+          461
+        ]
+      ],
+      [
+        "Resistor",
+        [
+          252,
+          457,
+          293,
+          488
+        ]
+      ],
+      [
+        "DIP integrated circuit",
+        [
+          374,
+          328,
+          627,
+          392
+        ]
+      ],
+      [
+        "Crystal / resonator",
+        [
+          503,
+          368,
+          573,
+          441
+        ]
+      ],
+      [
+        "LED",
+        [
+          221,
+          412,
+          272,
+          438
+        ]
+      ],
+      [
+        "Electrolytic capacitor",
+        [
+          762,
+          247,
+          837,
+          300
+        ]
+      ],
+      [
+        "Electrolytic capacitor",
+        [
+          190,
+          476,
+          310,
+          540
+        ]
+      ],
+      [
+        "Transistor / TO-92",
+        [
+          731,
+          429,
+          766,
+          468
+        ]
+      ]
+    ],
+    "split": "val"
+  },
+  {
+    "file": "diode_01.jpg",
+    "category": "diode",
+    "title": "File:6A8 (6A, 800A max) silicon diode in R-6 axial package (14476119781).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:6A8_(6A,_800A_max)_silicon_diode_in_R-6_axial_package_(14476119781).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Mercado Viagens from Brasil",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/f2/6A8_%286A%2C_800A_max%29_silicon_diode_in_R-6_axial_package_%2814476119781%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Diode",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "diode_11.jpg",
+    "category": "diode",
+    "title": "File:Diode-dgc.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Diode-dgc.JPG",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "VladimirZhV",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Diode-dgc.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Diode",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "diode_12.jpg",
+    "category": "diode",
+    "title": "File:DIOD-TH-X-A01-VC (16422918565).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:DIOD-TH-X-A01-VC_(16422918565).jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "oomlout",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/f7/DIOD-TH-X-A01-VC_%2816422918565%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Diode",
+        null
+      ]
+    ],
+    "split": "val"
+  },
+  {
+    "file": "inductor_09.jpg",
+    "category": "inductor",
+    "title": "File:10mH Murata through-hole mini choke 03.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:10mH_Murata_through-hole_mini_choke_03.jpg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Retired electrician",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/23/10mH_Murata_through-hole_mini_choke_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Inductor",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "inductor_10.jpg",
+    "category": "inductor",
+    "title": "File:10mH Murata through-hole mini choke 01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:10mH_Murata_through-hole_mini_choke_01.jpg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Retired electrician",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/0d/10mH_Murata_through-hole_mini_choke_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Inductor",
+        null
+      ]
+    ],
+    "split": "val"
+  },
+  {
+    "file": "ceramic_00.jpg",
+    "category": "ceramic",
+    "title": "File:Condensador ceramico.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Condensador_ceramico.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Condensador_ceramico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Ceramic capacitor",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "ceramic_01.jpg",
+    "category": "ceramic",
+    "title": "File:CAPC-TH-X-PF22-VC (16235274588).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:CAPC-TH-X-PF22-VC_(16235274588).jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "oomlout",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/1/12/CAPC-TH-X-PF22-VC_%2816235274588%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Ceramic capacitor",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "ceramic_05.jpg",
+    "category": "ceramic",
+    "title": "File:100,000pf Ceramic capacitor.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:100,000pf_Ceramic_capacitor.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Suyash Dwivedi",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/9a/100%2C000pf_Ceramic_capacitor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Ceramic capacitor",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "ceramic_06.jpg",
+    "category": "ceramic",
+    "title": "File:CeramicCapacitor-220pF.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:CeramicCapacitor-220pF.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Xofc",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/0b/CeramicCapacitor-220pF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Ceramic capacitor",
+        null
+      ]
+    ],
+    "split": "val"
+  },
+  {
+    "file": "ceramic_10.jpg",
+    "category": "ceramic",
+    "title": "File:100 nF Capacitor.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:100_nF_Capacitor.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "oomlout",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/c6/100_nF_Capacitor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Ceramic capacitor",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "film_00.jpg",
+    "category": "film",
+    "title": "File:Folko-Axial-Bauform.png",
+    "url": "https://commons.wikimedia.org/wiki/File:Folko-Axial-Bauform.png",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Jens Both",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/44/Folko-Axial-Bauform.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Film capacitor",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "film_07.jpg",
+    "category": "film",
+    "title": "File:Epcos boxed film capacitor 03.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Epcos_boxed_film_capacitor_03.jpg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Retired electrician",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/01/Epcos_boxed_film_capacitor_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Film capacitor",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "film_11.jpg",
+    "category": "film",
+    "title": "File:Capacitor class x example 1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Capacitor_class_x_example_1.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "WizardTim",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/87/Capacitor_class_x_example_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Film capacitor",
+        null
+      ]
+    ],
+    "split": "val"
+  },
+  {
+    "file": "photoresistor_02.jpg",
+    "category": "photoresistor",
+    "title": "File:Photoresistor 2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Photoresistor_2.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "oomlout",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/3/33/Photoresistor_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Photoresistor",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "photoresistor_04.jpg",
+    "category": "photoresistor",
+    "title": "File:25mm light-dependent resistor (LDR) (2).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:25mm_light-dependent_resistor_(LDR)_(2).jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Suyash Dwivedi",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/6e/25mm_light-dependent_resistor_%28LDR%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Photoresistor",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "photoresistor_06.jpg",
+    "category": "photoresistor",
+    "title": "File:Photoresistor 3.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Photoresistor_3.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Tiia Monto",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Photoresistor_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Photoresistor",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "photoresistor_07.jpg",
+    "category": "photoresistor",
+    "title": "File:LDR 1480405 6 7 HDR Enhancer 1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:LDR_1480405_6_7_HDR_Enhancer_1.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Nevit Dilmen (talk)",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/bb/LDR_1480405_6_7_HDR_Enhancer_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Photoresistor",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "photoresistor_08.jpg",
+    "category": "photoresistor",
+    "title": "File:LDR-gs-2012.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:LDR-gs-2012.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Arnau 944",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/d3/LDR-gs-2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Photoresistor",
+        null
+      ]
+    ],
+    "split": "val"
+  },
+  {
+    "file": "photoresistor_09.jpg",
+    "category": "photoresistor",
+    "title": "File:25mm light-dependent resistor (LDR) (1).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:25mm_light-dependent_resistor_(LDR)_(1).jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Suyash Dwivedi",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/3/3f/25mm_light-dependent_resistor_%28LDR%29_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Photoresistor",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "photoresistor_10.jpg",
+    "category": "photoresistor",
+    "title": "File:LDR07 Light-dependent CdS photoresistor.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:LDR07_Light-dependent_CdS_photoresistor.jpg",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "nl:user:BenTheWikiMan",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/4e/LDR07_Light-dependent_CdS_photoresistor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Photoresistor",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "photoresistor_12.jpg",
+    "category": "photoresistor",
+    "title": "File:LDR 1480402 3 4 HDR Enhancer.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:LDR_1480402_3_4_HDR_Enhancer.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Nevit Dilmen (talk)",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/2b/LDR_1480402_3_4_HDR_Enhancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Photoresistor",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "thermistor_04.jpg",
+    "category": "thermistor",
+    "title": "File:(\u062a\u0631\u0645\u06cc\u0633\u062a\u0648\u0631 \u0627\u0646 \u062a\u06cc \u0633\u06cc)NTC Thermistor.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:(%D8%AA%D8%B1%D9%85%DB%8C%D8%B3%D8%AA%D9%88%D8%B1_%D8%A7%D9%86_%D8%AA%DB%8C_%D8%B3%DB%8C)NTC_Thermistor.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Abbasbkz",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/e5/%28%D8%AA%D8%B1%D9%85%DB%8C%D8%B3%D8%AA%D9%88%D8%B1_%D8%A7%D9%86_%D8%AA%DB%8C_%D8%B3%DB%8C%29NTC_Thermistor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Thermistor",
+        null
+      ]
+    ],
+    "split": "val"
+  },
+  {
+    "file": "thermistor_10.jpg",
+    "category": "thermistor",
+    "title": "File:NTC Thermistor.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:NTC_Thermistor.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Soumyapatra13",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/fe/NTC_Thermistor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Thermistor",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "pot_01.jpg",
+    "category": "pot",
+    "title": "File:10k Ohm Potentiometer - POT-103-BIG (4149943231).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:10k_Ohm_Potentiometer_-_POT-103-BIG_(4149943231).jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "oomlout",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/bd/10k_Ohm_Potentiometer_-_POT-103-BIG_%284149943231%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Potentiometer",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "pot_04.jpg",
+    "category": "pot",
+    "title": "File:Bourns TRIMIT trimming potentiometer 2016-11-06.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Bourns_TRIMIT_trimming_potentiometer_2016-11-06.jpg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Junkyardsparkle",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/05/Bourns_TRIMIT_trimming_potentiometer_2016-11-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Potentiometer",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "pot_07.jpg",
+    "category": "pot",
+    "title": "File:10K trimpot.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:10K_trimpot.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "16x2_LCD_Display.jpg: oomlout\nderivative work: Bomazi",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/ed/10K_trimpot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Potentiometer",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "pot_09.jpg",
+    "category": "pot",
+    "title": "File:3\u04304.685.134 \u0441\u043f\u0430\u0440\u0435\u043d\u043d\u044b\u0439 \u043f\u0440\u043e\u0432\u043e\u043b\u043e\u0447\u043d\u044b\u0439 \u043f\u043e\u0442\u0435\u043d\u0446\u0438\u043e\u043c\u0435\u0442\u0440 (03).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:3%D0%B04.685.134_%D1%81%D0%BF%D0%B0%D1%80%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%BB%D0%BE%D1%87%D0%BD%D1%8B%D0%B9_%D0%BF%D0%BE%D1%82%D0%B5%D0%BD%D1%86%D0%B8%D0%BE%D0%BC%D0%B5%D1%82%D1%80_(03).jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "155LA3",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/f8/3%D0%B04.685.134_%D1%81%D0%BF%D0%B0%D1%80%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%BB%D0%BE%D1%87%D0%BD%D1%8B%D0%B9_%D0%BF%D0%BE%D1%82%D0%B5%D0%BD%D1%86%D0%B8%D0%BE%D0%BC%D0%B5%D1%82%D1%80_%2803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Potentiometer",
+        null
+      ]
+    ],
+    "split": "val"
+  },
+  {
+    "file": "electrolytic_00.jpg",
+    "category": "electrolytic",
+    "title": "File:Condansator.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Condansator.JPG",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "http://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:MEOGLOBAL",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/81/Condansator.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Electrolytic capacitor",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "electrolytic_03.jpg",
+    "category": "electrolytic",
+    "title": "File:BBR 10-150, 10 MFD, 150 WVDC Cornell Dubilier 85C Capacitor, pic1.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:BBR_10-150,_10_MFD,_150_WVDC_Cornell_Dubilier_85C_Capacitor,_pic1.JPG",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Alf van Beem",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/d4/BBR_10-150%2C_10_MFD%2C_150_WVDC_Cornell_Dubilier_85C_Capacitor%2C_pic1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Electrolytic capacitor",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "electrolytic_07.jpg",
+    "category": "electrolytic",
+    "title": "File:D865PERL bulge 1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:D865PERL_bulge_1.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "WizardTim",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/a1/D865PERL_bulge_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Electrolytic capacitor",
+        null
+      ]
+    ],
+    "split": "val"
+  },
+  {
+    "file": "electrolytic_09.jpg",
+    "category": "electrolytic",
+    "title": "File:Dry Electrolytic capacitor, pic1.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Dry_Electrolytic_capacitor,_pic1.JPG",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Alf van Beem",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/75/Dry_Electrolytic_capacitor%2C_pic1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Electrolytic capacitor",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "electrolytic_10.jpg",
+    "category": "electrolytic",
+    "title": "File:D865PERL bulge 2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:D865PERL_bulge_2.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "WizardTim",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/69/D865PERL_bulge_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Electrolytic capacitor",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "switch_00.jpg",
+    "category": "switch",
+    "title": "File:Dipswitch.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Dipswitch.JPG",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Dipswitch.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "DIP switch",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "switch_01.jpg",
+    "category": "switch",
+    "title": "File:DIP switch (1).JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:DIP_switch_(1).JPG",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "CyberXRef",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/c1/DIP_switch_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "DIP switch",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "switch_04.jpg",
+    "category": "switch",
+    "title": "File:DIP switch (2).JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:DIP_switch_(2).JPG",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "CyberXRef",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/6a/DIP_switch_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "DIP switch",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "switch_07.jpg",
+    "category": "switch",
+    "title": "File:Sab Tri state type DIP switch.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sab_Tri_state_type_DIP_switch.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Cindy CY Chen",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Sab_Tri_state_type_DIP_switch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "DIP switch",
+        null
+      ]
+    ],
+    "split": "val"
+  },
+  {
+    "file": "switch_12.jpg",
+    "category": "switch",
+    "title": "File:Sender for a motor driven gate - board - ALCO Adeios DIP switch-9691.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sender_for_a_motor_driven_gate_-_board_-_ALCO_Adeios_DIP_switch-9691.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Raimond Spekking",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Sender_for_a_motor_driven_gate_-_board_-_ALCO_Adeios_DIP_switch-9691.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "DIP switch",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "header_01.jpg",
+    "category": "header",
+    "title": "File:HEAD-I01-X-04PI-01 (16421992192).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:HEAD-I01-X-04PI-01_(16421992192).jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "oomlout",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/cf/HEAD-I01-X-04PI-01_%2816421992192%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Pin header",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "header_04.jpg",
+    "category": "header",
+    "title": "File:HEAD-I01-X-03PI-01 (16237029757).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:HEAD-I01-X-03PI-01_(16237029757).jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "oomlout",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/44/HEAD-I01-X-03PI-01_%2816237029757%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Pin header",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "header_06.jpg",
+    "category": "header",
+    "title": "File:HEAD-I01-X-02PI-01 (15802878113).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:HEAD-I01-X-02PI-01_(15802878113).jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "oomlout",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/91/HEAD-I01-X-02PI-01_%2815802878113%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Pin header",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "header_09.jpg",
+    "category": "header",
+    "title": "File:Header - 2x5 Pin (Male, 1.27mm) (48021150953).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Header_-_2x5_Pin_(Male,_1.27mm)_(48021150953).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "SparkFun Electronics from Boulder, USA",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Header_-_2x5_Pin_%28Male%2C_1.27mm%29_%2848021150953%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Pin header",
+        null
+      ]
+    ],
+    "split": "val"
+  },
+  {
+    "file": "header_10.jpg",
+    "category": "header",
+    "title": "File:2 Pin Header.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:2_Pin_Header.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "oomlout",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/4c/2_Pin_Header.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Pin header",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "header_14.jpg",
+    "category": "header",
+    "title": "File:36 Pin Header.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:36_Pin_Header.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "oomlout",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/90/36_Pin_Header.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Pin header",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "bridge_02.jpg",
+    "category": "bridge",
+    "title": "File:Graetz DG 5 - Siemens B30C250-3125.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Graetz_DG_5_-_Siemens_B30C250-3125.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Raimond Spekking",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/84/Graetz_DG_5_-_Siemens_B30C250-3125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Bridge rectifier",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "bridge_06.jpg",
+    "category": "bridge",
+    "title": "File:Dell HP-U2106F3 - board - PEC 5082 KBU 6K-3172.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Dell_HP-U2106F3_-_board_-_PEC_5082_KBU_6K-3172.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Raimond Spekking",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/52/Dell_HP-U2106F3_-_board_-_PEC_5082_KBU_6K-3172.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Bridge rectifier",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "bridge_07.jpg",
+    "category": "bridge",
+    "title": "File:B6 2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:B6_2.jpg",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Ulfbastel (talk)",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/8c/B6_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Bridge rectifier",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "bridge_09.jpg",
+    "category": "bridge",
+    "title": "File:GBL04 diode bridge.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:GBL04_diode_bridge.jpg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Retired electrician",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/d1/GBL04_diode_bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Bridge rectifier",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "bridge_10.jpg",
+    "category": "bridge",
+    "title": "File:25A,600V noname rectifier bridge 03.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:25A,600V_noname_rectifier_bridge_03.jpg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Retired electrician",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/22/25A%2C600V_noname_rectifier_bridge_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Bridge rectifier",
+        null
+      ]
+    ],
+    "split": "val"
+  },
+  {
+    "file": "bridge_11.jpg",
+    "category": "bridge",
+    "title": "File:25A,600V noname rectifier bridge 01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:25A,600V_noname_rectifier_bridge_01.jpg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Retired electrician",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/5c/25A%2C600V_noname_rectifier_bridge_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Bridge rectifier",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "bridge_12.jpg",
+    "category": "bridge",
+    "title": "File:Apple 60W MagSafe Power Adapter (A1344) - board - GBL406-4561.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Apple_60W_MagSafe_Power_Adapter_(A1344)_-_board_-_GBL406-4561.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Raimond Spekking",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/45/Apple_60W_MagSafe_Power_Adapter_%28A1344%29_-_board_-_GBL406-4561.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Bridge rectifier",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "bridge_13.jpg",
+    "category": "bridge",
+    "title": "File:BenQ FP93GX - power supplay board - Taiwan Semiconductor KBP205G-9656.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:BenQ_FP93GX_-_power_supplay_board_-_Taiwan_Semiconductor_KBP205G-9656.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Raimond Spekking",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/3/34/BenQ_FP93GX_-_power_supplay_board_-_Taiwan_Semiconductor_KBP205G-9656.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Bridge rectifier",
+        null
+      ]
+    ],
+    "split": "train"
+  },
+  {
+    "file": "bridge_14.jpg",
+    "category": "bridge",
+    "title": "File:Acer V233H - board 1 - General Semiconductor VSIB4A60-7197.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Acer_V233H_-_board_1_-_General_Semiconductor_VSIB4A60-7197.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Raimond Spekking",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/1/17/Acer_V233H_-_board_1_-_General_Semiconductor_VSIB4A60-7197.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "annotations": [
+      [
+        "Bridge rectifier",
+        null
+      ]
+    ],
+    "split": "train"
+  }
+]

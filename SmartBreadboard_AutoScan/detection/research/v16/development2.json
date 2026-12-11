@@ -1,0 +1,1444 @@
+[
+  {
+    "seed": 3200,
+    "kind": "axial",
+    "stress": "normal",
+    "expected": [
+      "D3",
+      "D8"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "D3",
+      "D8"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.227,
+    "rank_score": 1.0646701372928686,
+    "rank_margin": 0.394397675369881
+  },
+  {
+    "seed": 3201,
+    "kind": "radial",
+    "stress": "normal",
+    "expected": [
+      "D26",
+      "D27"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "D27",
+      "D26"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.199,
+    "rank_score": 0.9688060446043675,
+    "rank_margin": 0.5103306571213642
+  },
+  {
+    "seed": 3202,
+    "kind": "triple",
+    "stress": "normal",
+    "expected": [
+      "H7",
+      "H8",
+      "H9"
+    ],
+    "status": "Review candidate",
+    "predicted": [
+      "H8",
+      "H9",
+      "H7"
+    ],
+    "correct": true,
+    "strong": false,
+    "seconds": 0.281,
+    "rank_score": 0.7846377792762624,
+    "rank_margin": 0.19356668508424912
+  },
+  {
+    "seed": 3203,
+    "kind": "dip",
+    "stress": "normal",
+    "expected": [
+      "E7",
+      "E8",
+      "E9",
+      "E10",
+      "E11",
+      "E12",
+      "F7",
+      "F8",
+      "F9",
+      "F10",
+      "F11",
+      "F12"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "E7",
+      "E8",
+      "E9",
+      "E10",
+      "E11",
+      "E12",
+      "F7",
+      "F8",
+      "F9",
+      "F10",
+      "F11",
+      "F12"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.33,
+    "rank_score": 0.8565234449324155,
+    "rank_margin": 0.8565234449324155
+  },
+  {
+    "seed": 3204,
+    "kind": "axial",
+    "stress": "normal",
+    "expected": [
+      "F7",
+      "J7"
+    ],
+    "status": "Review candidate",
+    "predicted": [
+      "J7",
+      "F7"
+    ],
+    "correct": true,
+    "strong": false,
+    "seconds": 0.159,
+    "rank_score": 0.6677072231425841,
+    "rank_margin": 0.6677072231425841
+  },
+  {
+    "seed": 3205,
+    "kind": "radial",
+    "stress": "normal",
+    "expected": [
+      "I10",
+      "I11"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "I10",
+      "I11"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.184,
+    "rank_score": 0.9513847388044485,
+    "rank_margin": 0.4774582274956083
+  },
+  {
+    "seed": 3206,
+    "kind": "triple",
+    "stress": "normal",
+    "expected": [
+      "H6",
+      "H7",
+      "H8"
+    ],
+    "status": "Review candidate",
+    "predicted": [
+      "H7",
+      "H6",
+      "H8"
+    ],
+    "correct": true,
+    "strong": false,
+    "seconds": 0.326,
+    "rank_score": 0.7953031878598332,
+    "rank_margin": 0.21847492562684245
+  },
+  {
+    "seed": 3207,
+    "kind": "dip",
+    "stress": "normal",
+    "expected": [
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "F21",
+      "F22",
+      "F23",
+      "F24",
+      "F25"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "F21",
+      "F22",
+      "F23",
+      "F24",
+      "F25"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.306,
+    "rank_score": 0.8725236359502903,
+    "rank_margin": 0.8725236359502903
+  },
+  {
+    "seed": 3208,
+    "kind": "axial",
+    "stress": "bent",
+    "expected": [
+      "B7",
+      "B13"
+    ],
+    "status": "Review candidate",
+    "predicted": [
+      "B8",
+      "B12"
+    ],
+    "correct": false,
+    "strong": false,
+    "seconds": 0.162,
+    "rank_score": 1.0519873333333334,
+    "rank_margin": 0.010203882625977378
+  },
+  {
+    "seed": 3209,
+    "kind": "radial",
+    "stress": "bent",
+    "expected": [
+      "I13",
+      "I14"
+    ],
+    "status": "Review candidate",
+    "predicted": [
+      "I14",
+      "I13"
+    ],
+    "correct": true,
+    "strong": false,
+    "seconds": 0.146,
+    "rank_score": 0.632629655194272,
+    "rank_margin": 0.632629655194272
+  },
+  {
+    "seed": 3210,
+    "kind": "triple",
+    "stress": "bent",
+    "expected": [
+      "I4",
+      "I5",
+      "I6"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "I5",
+      "I4",
+      "I6"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.162,
+    "rank_score": 1.0161607860299287,
+    "rank_margin": 0.4080433992642547
+  },
+  {
+    "seed": 3211,
+    "kind": "dip",
+    "stress": "bent",
+    "expected": [
+      "E4",
+      "E5",
+      "E6",
+      "E7",
+      "E8",
+      "E9",
+      "E10",
+      "F4",
+      "F5",
+      "F6",
+      "F7",
+      "F8",
+      "F9",
+      "F10"
+    ],
+    "status": "Unresolved",
+    "predicted": [],
+    "correct": false,
+    "strong": false,
+    "seconds": 0.303,
+    "rank_score": null,
+    "rank_margin": null
+  },
+  {
+    "seed": 3212,
+    "kind": "axial",
+    "stress": "hidden",
+    "expected": [
+      "C9",
+      "C14"
+    ],
+    "status": "Unresolved",
+    "predicted": [],
+    "correct": false,
+    "strong": false,
+    "seconds": 0.162,
+    "rank_score": null,
+    "rank_margin": null
+  },
+  {
+    "seed": 3213,
+    "kind": "radial",
+    "stress": "hidden",
+    "expected": [
+      "I16",
+      "I17"
+    ],
+    "status": "Unresolved",
+    "predicted": [],
+    "correct": false,
+    "strong": false,
+    "seconds": 0.145,
+    "rank_score": null,
+    "rank_margin": null
+  },
+  {
+    "seed": 3214,
+    "kind": "triple",
+    "stress": "hidden",
+    "expected": [
+      "C10",
+      "C11",
+      "C12"
+    ],
+    "status": "Unresolved",
+    "predicted": [],
+    "correct": false,
+    "strong": false,
+    "seconds": 0.184,
+    "rank_score": null,
+    "rank_margin": null
+  },
+  {
+    "seed": 3215,
+    "kind": "dip",
+    "stress": "hidden",
+    "expected": [
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "F10",
+      "F11",
+      "F12",
+      "F13",
+      "F14",
+      "F15"
+    ],
+    "status": "Unresolved",
+    "predicted": [],
+    "correct": false,
+    "strong": false,
+    "seconds": 0.266,
+    "rank_score": null,
+    "rank_margin": null
+  },
+  {
+    "seed": 3216,
+    "kind": "axial",
+    "stress": "one_missing",
+    "expected": [
+      "F9",
+      "J9"
+    ],
+    "status": "Unresolved",
+    "predicted": [],
+    "correct": false,
+    "strong": false,
+    "seconds": 0.137,
+    "rank_score": null,
+    "rank_margin": null
+  },
+  {
+    "seed": 3217,
+    "kind": "radial",
+    "stress": "one_missing",
+    "expected": [
+      "I9",
+      "I10"
+    ],
+    "status": "Review candidate",
+    "predicted": [
+      "I9",
+      "J9"
+    ],
+    "correct": false,
+    "strong": false,
+    "seconds": 0.173,
+    "rank_score": 0.5859660562483247,
+    "rank_margin": 0.1613997594617
+  },
+  {
+    "seed": 3218,
+    "kind": "triple",
+    "stress": "one_missing",
+    "expected": [
+      "H9",
+      "H10",
+      "H11"
+    ],
+    "status": "Review candidate",
+    "predicted": [
+      "H10",
+      "H9",
+      "I10"
+    ],
+    "correct": false,
+    "strong": false,
+    "seconds": 0.204,
+    "rank_score": 0.5873850841980266,
+    "rank_margin": 0.10833302485955437
+  },
+  {
+    "seed": 3219,
+    "kind": "dip",
+    "stress": "one_missing",
+    "expected": [
+      "E7",
+      "E8",
+      "E9",
+      "E10",
+      "F7",
+      "F8",
+      "F9",
+      "F10"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "E7",
+      "E8",
+      "E9",
+      "E10",
+      "F7",
+      "F8",
+      "F9",
+      "F10"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.304,
+    "rank_score": 0.8800399924232847,
+    "rank_margin": 0.8800399924232847
+  },
+  {
+    "seed": 3220,
+    "kind": "axial",
+    "stress": "complex",
+    "expected": [
+      "B8",
+      "B12"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "B12",
+      "B8"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.218,
+    "rank_score": 0.9115595450311617,
+    "rank_margin": 0.4519710312001479
+  },
+  {
+    "seed": 3221,
+    "kind": "radial",
+    "stress": "complex",
+    "expected": [
+      "D12",
+      "D13"
+    ],
+    "status": "Review candidate",
+    "predicted": [
+      "D12",
+      "D13"
+    ],
+    "correct": true,
+    "strong": false,
+    "seconds": 0.155,
+    "rank_score": 0.56884158939608,
+    "rank_margin": 0.1618935797701268
+  },
+  {
+    "seed": 3222,
+    "kind": "triple",
+    "stress": "complex",
+    "expected": [
+      "D17",
+      "D18",
+      "D19"
+    ],
+    "status": "Review candidate",
+    "predicted": [
+      "D18",
+      "D17",
+      "D19"
+    ],
+    "correct": true,
+    "strong": false,
+    "seconds": 0.167,
+    "rank_score": 0.5391946911348555,
+    "rank_margin": 0.03632006584228653
+  },
+  {
+    "seed": 3223,
+    "kind": "dip",
+    "stress": "complex",
+    "expected": [
+      "E5",
+      "E6",
+      "E7",
+      "E8",
+      "F5",
+      "F6",
+      "F7",
+      "F8"
+    ],
+    "status": "Unresolved",
+    "predicted": [],
+    "correct": false,
+    "strong": false,
+    "seconds": 0.396,
+    "rank_score": null,
+    "rank_margin": null
+  },
+  {
+    "seed": 3224,
+    "kind": "axial",
+    "stress": "loose",
+    "expected": [
+      "B4",
+      "B9"
+    ],
+    "status": "Review candidate",
+    "predicted": [
+      "B9",
+      "B3"
+    ],
+    "correct": false,
+    "strong": false,
+    "seconds": 0.219,
+    "rank_score": 0.6158273109401861,
+    "rank_margin": 0.09789506632979705
+  },
+  {
+    "seed": 3225,
+    "kind": "radial",
+    "stress": "loose",
+    "expected": [
+      "I6",
+      "I7"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "I6",
+      "I7"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.173,
+    "rank_score": 0.8700410633544022,
+    "rank_margin": 0.3148207612773728
+  },
+  {
+    "seed": 3226,
+    "kind": "triple",
+    "stress": "loose",
+    "expected": [
+      "H8",
+      "H9",
+      "H10"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "H8",
+      "H9",
+      "H10"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.228,
+    "rank_score": 0.8838721082065732,
+    "rank_margin": 0.2961639500171336
+  },
+  {
+    "seed": 3227,
+    "kind": "dip",
+    "stress": "loose",
+    "expected": [
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "F10",
+      "F11",
+      "F12",
+      "F13",
+      "F14",
+      "F15"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "F10",
+      "F11",
+      "F12",
+      "F13",
+      "F14",
+      "F15"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.329,
+    "rank_score": 0.9085828796119011,
+    "rank_margin": 0.9085828796119011
+  },
+  {
+    "seed": 3228,
+    "kind": "axial",
+    "stress": "normal",
+    "expected": [
+      "F8",
+      "J8"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "J8",
+      "F8"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.169,
+    "rank_score": 1.057343416192781,
+    "rank_margin": 1.057343416192781
+  },
+  {
+    "seed": 3229,
+    "kind": "radial",
+    "stress": "normal",
+    "expected": [
+      "C9",
+      "C10"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "C9",
+      "C10"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.16,
+    "rank_score": 0.9821585217287303,
+    "rank_margin": 0.4704302676107974
+  },
+  {
+    "seed": 3230,
+    "kind": "triple",
+    "stress": "normal",
+    "expected": [
+      "I5",
+      "I6",
+      "I7"
+    ],
+    "status": "Review candidate",
+    "predicted": [
+      "I7",
+      "I5",
+      "I6"
+    ],
+    "correct": true,
+    "strong": false,
+    "seconds": 0.223,
+    "rank_score": 0.7190334663427949,
+    "rank_margin": 0.12543683084756685
+  },
+  {
+    "seed": 3231,
+    "kind": "dip",
+    "stress": "normal",
+    "expected": [
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "F22",
+      "F23",
+      "F24",
+      "F25",
+      "F26",
+      "F27"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "F22",
+      "F23",
+      "F24",
+      "F25",
+      "F26",
+      "F27"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.38,
+    "rank_score": 0.8993048220380433,
+    "rank_margin": 0.8993048220380433
+  },
+  {
+    "seed": 3232,
+    "kind": "axial",
+    "stress": "normal",
+    "expected": [
+      "C10",
+      "C15"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "C10",
+      "C15"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.181,
+    "rank_score": 1.0474899610558264,
+    "rank_margin": 0.3736977175541992
+  },
+  {
+    "seed": 3233,
+    "kind": "radial",
+    "stress": "normal",
+    "expected": [
+      "H4",
+      "H5"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "H5",
+      "H4"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.211,
+    "rank_score": 0.8655915989220602,
+    "rank_margin": 0.43163037876922944
+  },
+  {
+    "seed": 3234,
+    "kind": "triple",
+    "stress": "normal",
+    "expected": [
+      "D19",
+      "D20",
+      "D21"
+    ],
+    "status": "Review candidate",
+    "predicted": [
+      "D20",
+      "D21",
+      "D19"
+    ],
+    "correct": true,
+    "strong": false,
+    "seconds": 0.211,
+    "rank_score": 0.6669142431674014,
+    "rank_margin": 0.16391505946301144
+  },
+  {
+    "seed": 3235,
+    "kind": "dip",
+    "stress": "normal",
+    "expected": [
+      "E8",
+      "E9",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "F8",
+      "F9",
+      "F10",
+      "F11",
+      "F12",
+      "F13"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "E8",
+      "E9",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "F8",
+      "F9",
+      "F10",
+      "F11",
+      "F12",
+      "F13"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.361,
+    "rank_score": 0.9328539686116435,
+    "rank_margin": 0.9328539686116435
+  },
+  {
+    "seed": 3236,
+    "kind": "axial",
+    "stress": "normal",
+    "expected": [
+      "I10",
+      "I14"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "I14",
+      "I10"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.182,
+    "rank_score": 0.8919960341208573,
+    "rank_margin": 0.2997223854580018
+  },
+  {
+    "seed": 3237,
+    "kind": "radial",
+    "stress": "normal",
+    "expected": [
+      "D12",
+      "D13"
+    ],
+    "status": "Review candidate",
+    "predicted": [
+      "D12",
+      "D13"
+    ],
+    "correct": true,
+    "strong": false,
+    "seconds": 0.164,
+    "rank_score": 0.7820886629265839,
+    "rank_margin": 0.25148837939136737
+  },
+  {
+    "seed": 3238,
+    "kind": "triple",
+    "stress": "normal",
+    "expected": [
+      "D6",
+      "D7",
+      "D8"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "D7",
+      "D8",
+      "D6"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.173,
+    "rank_score": 0.8398861409978424,
+    "rank_margin": 0.2484709674697918
+  },
+  {
+    "seed": 3239,
+    "kind": "dip",
+    "stress": "normal",
+    "expected": [
+      "E9",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "F9",
+      "F10",
+      "F11",
+      "F12",
+      "F13"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "E9",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "F9",
+      "F10",
+      "F11",
+      "F12",
+      "F13"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.303,
+    "rank_score": 0.8941602765606825,
+    "rank_margin": 0.8941602765606825
+  },
+  {
+    "seed": 3240,
+    "kind": "axial",
+    "stress": "bent",
+    "expected": [
+      "F26",
+      "J26"
+    ],
+    "status": "Review candidate",
+    "predicted": [
+      "J26",
+      "F26"
+    ],
+    "correct": true,
+    "strong": false,
+    "seconds": 0.149,
+    "rank_score": 0.6603619694029758,
+    "rank_margin": 0.6603619694029758
+  },
+  {
+    "seed": 3241,
+    "kind": "radial",
+    "stress": "bent",
+    "expected": [
+      "I9",
+      "I10"
+    ],
+    "status": "Review candidate",
+    "predicted": [
+      "I10",
+      "I9"
+    ],
+    "correct": true,
+    "strong": false,
+    "seconds": 0.177,
+    "rank_score": 0.713688148366804,
+    "rank_margin": 0.713688148366804
+  },
+  {
+    "seed": 3242,
+    "kind": "triple",
+    "stress": "bent",
+    "expected": [
+      "I5",
+      "I6",
+      "I7"
+    ],
+    "status": "Review candidate",
+    "predicted": [
+      "I6",
+      "I7",
+      "J6"
+    ],
+    "correct": false,
+    "strong": false,
+    "seconds": 0.218,
+    "rank_score": 0.5197386942116509,
+    "rank_margin": 0.10586265519687332
+  },
+  {
+    "seed": 3243,
+    "kind": "dip",
+    "stress": "bent",
+    "expected": [
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "F11",
+      "F12",
+      "F13",
+      "F14",
+      "F15"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "F11",
+      "F12",
+      "F13",
+      "F14",
+      "F15"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.338,
+    "rank_score": 0.7858770246698034,
+    "rank_margin": 0.7858770246698034
+  },
+  {
+    "seed": 3244,
+    "kind": "axial",
+    "stress": "hidden",
+    "expected": [
+      "I5",
+      "I10"
+    ],
+    "status": "Review candidate",
+    "predicted": [
+      "G8",
+      "J7"
+    ],
+    "correct": false,
+    "strong": false,
+    "seconds": 0.194,
+    "rank_score": 0.3011780309753713,
+    "rank_margin": 0.11523719640247568
+  },
+  {
+    "seed": 3245,
+    "kind": "radial",
+    "stress": "hidden",
+    "expected": [
+      "H5",
+      "H6"
+    ],
+    "status": "Unresolved",
+    "predicted": [],
+    "correct": false,
+    "strong": false,
+    "seconds": 0.212,
+    "rank_score": null,
+    "rank_margin": null
+  },
+  {
+    "seed": 3246,
+    "kind": "triple",
+    "stress": "hidden",
+    "expected": [
+      "D20",
+      "D21",
+      "D22"
+    ],
+    "status": "Unresolved",
+    "predicted": [],
+    "correct": false,
+    "strong": false,
+    "seconds": 0.254,
+    "rank_score": null,
+    "rank_margin": null
+  },
+  {
+    "seed": 3247,
+    "kind": "dip",
+    "stress": "hidden",
+    "expected": [
+      "E5",
+      "E6",
+      "E7",
+      "E8",
+      "F5",
+      "F6",
+      "F7",
+      "F8"
+    ],
+    "status": "Unresolved",
+    "predicted": [],
+    "correct": false,
+    "strong": false,
+    "seconds": 0.441,
+    "rank_score": null,
+    "rank_margin": null
+  },
+  {
+    "seed": 3248,
+    "kind": "axial",
+    "stress": "one_missing",
+    "expected": [
+      "B3",
+      "B9"
+    ],
+    "status": "Unresolved",
+    "predicted": [],
+    "correct": false,
+    "strong": false,
+    "seconds": 0.2,
+    "rank_score": null,
+    "rank_margin": null
+  },
+  {
+    "seed": 3249,
+    "kind": "radial",
+    "stress": "one_missing",
+    "expected": [
+      "C11",
+      "C12"
+    ],
+    "status": "Review candidate",
+    "predicted": [
+      "C11",
+      "D11"
+    ],
+    "correct": false,
+    "strong": false,
+    "seconds": 0.182,
+    "rank_score": 0.46229035955669234,
+    "rank_margin": 0.46229035955669234
+  },
+  {
+    "seed": 3250,
+    "kind": "triple",
+    "stress": "one_missing",
+    "expected": [
+      "H11",
+      "H12",
+      "H13"
+    ],
+    "status": "Review candidate",
+    "predicted": [
+      "H12",
+      "H11",
+      "I12"
+    ],
+    "correct": false,
+    "strong": false,
+    "seconds": 0.225,
+    "rank_score": 0.5889433811795766,
+    "rank_margin": 0.014525706607124045
+  },
+  {
+    "seed": 3251,
+    "kind": "dip",
+    "stress": "one_missing",
+    "expected": [
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "F10",
+      "F11",
+      "F12",
+      "F13",
+      "F14",
+      "F15"
+    ],
+    "status": "Unresolved",
+    "predicted": [],
+    "correct": false,
+    "strong": false,
+    "seconds": 0.32,
+    "rank_score": null,
+    "rank_margin": null
+  },
+  {
+    "seed": 3252,
+    "kind": "axial",
+    "stress": "complex",
+    "expected": [
+      "F6",
+      "J6"
+    ],
+    "status": "Review candidate",
+    "predicted": [
+      "J6",
+      "F6"
+    ],
+    "correct": true,
+    "strong": false,
+    "seconds": 0.171,
+    "rank_score": 0.6209627215558687,
+    "rank_margin": 0.6209627215558687
+  },
+  {
+    "seed": 3253,
+    "kind": "radial",
+    "stress": "complex",
+    "expected": [
+      "H7",
+      "H8"
+    ],
+    "status": "Review candidate",
+    "predicted": [
+      "H7",
+      "H8"
+    ],
+    "correct": true,
+    "strong": false,
+    "seconds": 0.225,
+    "rank_score": 0.5235018702580514,
+    "rank_margin": 0.5235018702580514
+  },
+  {
+    "seed": 3254,
+    "kind": "triple",
+    "stress": "complex",
+    "expected": [
+      "C8",
+      "C9",
+      "C10"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "C8",
+      "C10",
+      "C9"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.172,
+    "rank_score": 0.8839779595510731,
+    "rank_margin": 0.31041072984053264
+  },
+  {
+    "seed": 3255,
+    "kind": "dip",
+    "stress": "complex",
+    "expected": [
+      "E9",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "F9",
+      "F10",
+      "F11",
+      "F12",
+      "F13"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "E9",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "F9",
+      "F10",
+      "F11",
+      "F12",
+      "F13"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.372,
+    "rank_score": 0.8020859695511083,
+    "rank_margin": 0.8020859695511083
+  },
+  {
+    "seed": 3256,
+    "kind": "axial",
+    "stress": "loose",
+    "expected": [
+      "C9",
+      "C14"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "C9",
+      "C14"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.212,
+    "rank_score": 1.0102981423805555,
+    "rank_margin": 0.36416653071014093
+  },
+  {
+    "seed": 3257,
+    "kind": "radial",
+    "stress": "loose",
+    "expected": [
+      "C6",
+      "C7"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "C7",
+      "C6"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.166,
+    "rank_score": 0.9960325142723614,
+    "rank_margin": 0.4656875884347509
+  },
+  {
+    "seed": 3258,
+    "kind": "triple",
+    "stress": "loose",
+    "expected": [
+      "I7",
+      "I8",
+      "I9"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "I8",
+      "I7",
+      "I9"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.21,
+    "rank_score": 0.8254843967716972,
+    "rank_margin": 0.2616887550330409
+  },
+  {
+    "seed": 3259,
+    "kind": "dip",
+    "stress": "loose",
+    "expected": [
+      "E4",
+      "E5",
+      "E6",
+      "E7",
+      "E8",
+      "F4",
+      "F5",
+      "F6",
+      "F7",
+      "F8"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "E4",
+      "E5",
+      "E6",
+      "E7",
+      "E8",
+      "F4",
+      "F5",
+      "F6",
+      "F7",
+      "F8"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.356,
+    "rank_score": 0.8804922763903935,
+    "rank_margin": 0.8804922763903935
+  },
+  {
+    "seed": 3260,
+    "kind": "axial",
+    "stress": "normal",
+    "expected": [
+      "H3",
+      "H8"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "H3",
+      "H8"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.224,
+    "rank_score": 1.0646701372928689,
+    "rank_margin": 0.3933010367797837
+  },
+  {
+    "seed": 3261,
+    "kind": "radial",
+    "stress": "normal",
+    "expected": [
+      "C16",
+      "C17"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "C16",
+      "C17"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.196,
+    "rank_score": 1.016532290665298,
+    "rank_margin": 0.4858096118977616
+  },
+  {
+    "seed": 3262,
+    "kind": "triple",
+    "stress": "normal",
+    "expected": [
+      "H6",
+      "H7",
+      "H8"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "H7",
+      "H6",
+      "H8"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.272,
+    "rank_score": 0.9185201182391785,
+    "rank_margin": 0.31215025111778893
+  },
+  {
+    "seed": 3263,
+    "kind": "dip",
+    "stress": "normal",
+    "expected": [
+      "E8",
+      "E9",
+      "E10",
+      "E11",
+      "E12",
+      "F8",
+      "F9",
+      "F10",
+      "F11",
+      "F12"
+    ],
+    "status": "Strong proposal",
+    "predicted": [
+      "E8",
+      "E9",
+      "E10",
+      "E11",
+      "E12",
+      "F8",
+      "F9",
+      "F10",
+      "F11",
+      "F12"
+    ],
+    "correct": true,
+    "strong": true,
+    "seconds": 0.367,
+    "rank_score": 0.8864040986945388,
+    "rank_margin": 0.8864040986945388
+  }
+]

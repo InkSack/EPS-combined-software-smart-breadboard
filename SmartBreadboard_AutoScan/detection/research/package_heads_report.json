@@ -1,0 +1,15 @@
+{
+  "Potentiometer": {
+    "train_views": 685,
+    "validation_n": 181,
+    "test_n": 188,
+    "accepted": 177,
+    "correct_accepted": 175,
+    "top1_accuracy": 0.9787234042553191,
+    "threshold": 0.75,
+    "test_counts": {
+      "Rotary shaft package": 169,
+      "Trimmer package": 19
+    }
+  }
+}

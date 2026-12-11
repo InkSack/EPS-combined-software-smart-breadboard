@@ -1,0 +1,46 @@
+[
+  {
+    "category": "Inductor",
+    "subtype": "radial choke",
+    "name": "10mH Murata through-hole mini choke 01.jpg",
+    "split": "candidate",
+    "source": "https://commons.wikimedia.org/wiki/File:10mH_Murata_through-hole_mini_choke_01.jpg",
+    "asset": "0d14682173cf.jpg",
+    "author": "Retired electrician",
+    "license": "CC0 1.0",
+    "modifications": "resized for atlas; axial examples cropped for training"
+  },
+  {
+    "category": "Inductor",
+    "subtype": "radial choke",
+    "name": "10mH Murata through-hole mini choke 02.jpg",
+    "split": "candidate",
+    "source": "https://commons.wikimedia.org/wiki/File:10mH_Murata_through-hole_mini_choke_02.jpg",
+    "asset": "484f8dc6e9a5.jpg",
+    "author": "Retired electrician",
+    "license": "CC0 1.0",
+    "modifications": "resized for atlas; axial examples cropped for training"
+  },
+  {
+    "category": "Inductor",
+    "subtype": "radial choke",
+    "name": "10mH Murata through-hole mini choke 03.jpg",
+    "split": "candidate",
+    "source": "https://commons.wikimedia.org/wiki/File:10mH_Murata_through-hole_mini_choke_03.jpg",
+    "asset": "23df45f946bc.jpg",
+    "author": "Retired electrician",
+    "license": "CC0 1.0",
+    "modifications": "resized for atlas; axial examples cropped for training"
+  },
+  {
+    "category": "Inductor",
+    "subtype": "axial choke",
+    "name": "EC24 miniature axial inductors.jpg",
+    "split": "candidate",
+    "source": "https://commons.wikimedia.org/wiki/File:EC24_miniature_axial_inductors.jpg",
+    "asset": "d9f894dcdcb5.jpg",
+    "author": "Retired electrician",
+    "license": "CC0 1.0",
+    "modifications": "resized for atlas; axial examples cropped for training"
+  }
+]

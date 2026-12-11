@@ -1,0 +1,2174 @@
+[
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Resistor/Resistor (7257).jpg",
+    "label": "Resistor",
+    "split": "test",
+    "crop": null,
+    "package": "axial / power",
+    "review_ix": 41
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Resistor/Resistor (9546).jpg",
+    "label": "Resistor",
+    "split": "test",
+    "crop": null,
+    "package": "axial / power",
+    "review_ix": 45
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Resistor/Resistor (20).jpeg",
+    "label": "Resistor",
+    "split": "test",
+    "crop": null,
+    "package": "axial / power",
+    "review_ix": 6
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Resistor/Resistor (7400).jpg",
+    "label": "Resistor",
+    "split": "test",
+    "crop": null,
+    "package": "axial / power",
+    "review_ix": 21
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Resistor/Resistor (7446).jpg",
+    "label": "Resistor",
+    "split": "valid",
+    "crop": null,
+    "package": "axial / power",
+    "review_ix": 65
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Resistor/Resistor (7509).jpg",
+    "label": "Resistor",
+    "split": "valid",
+    "crop": null,
+    "package": "axial / power",
+    "review_ix": 23
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Resistor/Resistor (6729).jpg",
+    "label": "Resistor",
+    "split": "valid",
+    "crop": null,
+    "package": "axial / power",
+    "review_ix": 43
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Resistor/Resistor (7317).jpg",
+    "label": "Resistor",
+    "split": "train",
+    "crop": null,
+    "package": "axial / power",
+    "review_ix": 56
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Resistor/Resistor (4784).jpg",
+    "label": "Resistor",
+    "split": "train",
+    "crop": null,
+    "package": "axial / power",
+    "review_ix": 44
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Resistor/Resistor (5017).jpg",
+    "label": "Resistor",
+    "split": "train",
+    "crop": null,
+    "package": "axial / power",
+    "review_ix": 79
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Resistor/Resistor (4833).jpg",
+    "label": "Resistor",
+    "split": "train",
+    "crop": null,
+    "package": "axial / power",
+    "review_ix": 51
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Resistor/Resistor (4934).jpg",
+    "label": "Resistor",
+    "split": "train",
+    "crop": null,
+    "package": "axial / power",
+    "review_ix": 27
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Resistor/Resistor (23).png",
+    "label": "Resistor",
+    "split": "train",
+    "crop": null,
+    "package": "axial / power",
+    "review_ix": 25
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Resistor/Resistor (7478).jpg",
+    "label": "Resistor",
+    "split": "train",
+    "crop": null,
+    "package": "axial / power",
+    "review_ix": 72
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Resistor/Resistor (4870).jpg",
+    "label": "Resistor",
+    "split": "train",
+    "crop": null,
+    "package": "axial / power",
+    "review_ix": 19
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Resistor/Resistor (9455).jpg",
+    "label": "Resistor",
+    "split": "train",
+    "crop": null,
+    "package": "axial / power",
+    "review_ix": 78
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Resistor/Resistor (6352).jpg",
+    "label": "Resistor",
+    "split": "train",
+    "crop": null,
+    "package": "axial / power",
+    "review_ix": 70
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Resistor/Resistor (7562).jpg",
+    "label": "Resistor",
+    "split": "train",
+    "crop": null,
+    "package": "axial / power",
+    "review_ix": 81
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (6838).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "test",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 55
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (5798).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "test",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 72
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (7804).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "test",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 56
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (5392).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "test",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 75
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (5707).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "test",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 32
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (9546).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "test",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 2
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (5890).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "test",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 54
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (8266).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "test",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 66
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (8504).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "test",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 67
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (9496).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "test",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 19
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (6611).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "valid",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 13
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (5577).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "valid",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 44
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (8904).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "valid",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 59
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (8).png",
+    "label": "Electrolytic capacitor",
+    "split": "valid",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 25
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (5444).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "valid",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 14
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (6165).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "valid",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 12
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (9505).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "valid",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 40
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (5910).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "valid",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 43
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (6754).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 76
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (7663).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 51
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (5335).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 6
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (6026).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 57
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (6046).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 37
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (7579).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 60
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (6102).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 81
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (7675).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 71
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (9570).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 63
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (9621).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 74
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (5142).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 87
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (9159).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 68
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (8812).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 21
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (7297).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 48
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (8750).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 64
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (5941).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 28
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (6174).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 49
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (8682).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 91
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (6228).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 3
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (8628).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 34
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (5445).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 18
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (8193).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 23
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (7157).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 24
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (9582).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 45
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (8768).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 20
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (6842).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 88
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Capacitor/Capacitor (8215).jpg",
+    "label": "Electrolytic capacitor",
+    "split": "train",
+    "crop": null,
+    "package": "radial or axial can",
+    "review_ix": 50
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (4377).jpg",
+    "label": "Transistor / TO-92",
+    "split": "test",
+    "crop": null,
+    "package": "Transistor / TO-92",
+    "review_ix": 19
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (2048).jpg",
+    "label": "Transistor / TO-92",
+    "split": "test",
+    "crop": null,
+    "package": "Transistor / TO-92",
+    "review_ix": 61
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (4715).jpg",
+    "label": "Transistor / TO-92",
+    "split": "valid",
+    "crop": null,
+    "package": "Transistor / TO-92",
+    "review_ix": 73
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (4704).jpg",
+    "label": "Transistor / TO-92",
+    "split": "train",
+    "crop": null,
+    "package": "Transistor / TO-92",
+    "review_ix": 31
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (1889).jpg",
+    "label": "Transistor / TO-92",
+    "split": "train",
+    "crop": null,
+    "package": "Transistor / TO-92",
+    "review_ix": 67
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (4450).jpg",
+    "label": "Transistor / TO-92",
+    "split": "train",
+    "crop": null,
+    "package": "Transistor / TO-92",
+    "review_ix": 78
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (1974).jpg",
+    "label": "Transistor / TO-92",
+    "split": "train",
+    "crop": null,
+    "package": "Transistor / TO-92",
+    "review_ix": 3
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (3094).jpg",
+    "label": "Transistor / TO-92",
+    "split": "train",
+    "crop": null,
+    "package": "Transistor / TO-92",
+    "review_ix": 32
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (3479).jpg",
+    "label": "TO-220 semiconductor",
+    "split": "test",
+    "crop": null,
+    "package": "TO-220 semiconductor",
+    "review_ix": 57
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (3064).jpg",
+    "label": "TO-220 semiconductor",
+    "split": "test",
+    "crop": null,
+    "package": "TO-220 semiconductor",
+    "review_ix": 15
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (2307).jpg",
+    "label": "TO-220 semiconductor",
+    "split": "test",
+    "crop": null,
+    "package": "TO-220 semiconductor",
+    "review_ix": 4
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (1386).jpg",
+    "label": "TO-220 semiconductor",
+    "split": "test",
+    "crop": null,
+    "package": "TO-220 semiconductor",
+    "review_ix": 30
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (4467).jpg",
+    "label": "TO-220 semiconductor",
+    "split": "test",
+    "crop": null,
+    "package": "TO-220 semiconductor",
+    "review_ix": 34
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (4643).jpg",
+    "label": "TO-220 semiconductor",
+    "split": "valid",
+    "crop": null,
+    "package": "TO-220 semiconductor",
+    "review_ix": 6
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (1171).jpg",
+    "label": "TO-220 semiconductor",
+    "split": "valid",
+    "crop": null,
+    "package": "TO-220 semiconductor",
+    "review_ix": 71
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (1927).jpg",
+    "label": "TO-220 semiconductor",
+    "split": "valid",
+    "crop": null,
+    "package": "TO-220 semiconductor",
+    "review_ix": 79
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (763).jpg",
+    "label": "TO-220 semiconductor",
+    "split": "valid",
+    "crop": null,
+    "package": "TO-220 semiconductor",
+    "review_ix": 45
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (2459).jpg",
+    "label": "TO-220 semiconductor",
+    "split": "train",
+    "crop": null,
+    "package": "TO-220 semiconductor",
+    "review_ix": 83
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (3226).jpg",
+    "label": "TO-220 semiconductor",
+    "split": "train",
+    "crop": null,
+    "package": "TO-220 semiconductor",
+    "review_ix": 49
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (4393).jpg",
+    "label": "TO-220 semiconductor",
+    "split": "train",
+    "crop": null,
+    "package": "TO-220 semiconductor",
+    "review_ix": 24
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (3220).jpg",
+    "label": "TO-220 semiconductor",
+    "split": "train",
+    "crop": null,
+    "package": "TO-220 semiconductor",
+    "review_ix": 52
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (2418).jpg",
+    "label": "TO-220 semiconductor",
+    "split": "train",
+    "crop": null,
+    "package": "TO-220 semiconductor",
+    "review_ix": 51
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (1849).jpg",
+    "label": "TO-220 semiconductor",
+    "split": "train",
+    "crop": null,
+    "package": "TO-220 semiconductor",
+    "review_ix": 56
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (1206).jpg",
+    "label": "TO-220 semiconductor",
+    "split": "train",
+    "crop": null,
+    "package": "TO-220 semiconductor",
+    "review_ix": 9
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (3480).jpg",
+    "label": "TO-220 semiconductor",
+    "split": "train",
+    "crop": null,
+    "package": "TO-220 semiconductor",
+    "review_ix": 93
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (4610).jpg",
+    "label": "TO-220 semiconductor",
+    "split": "train",
+    "crop": null,
+    "package": "TO-220 semiconductor",
+    "review_ix": 84
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (24).jpeg",
+    "label": "TO-220 semiconductor",
+    "split": "train",
+    "crop": null,
+    "package": "TO-220 semiconductor",
+    "review_ix": 63
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (311).jpg",
+    "label": "TO-220 semiconductor",
+    "split": "train",
+    "crop": null,
+    "package": "TO-220 semiconductor",
+    "review_ix": 12
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (4392).jpg",
+    "label": "TO-220 semiconductor",
+    "split": "train",
+    "crop": null,
+    "package": "TO-220 semiconductor",
+    "review_ix": 94
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (2335).jpg",
+    "label": "TO-220 semiconductor",
+    "split": "train",
+    "crop": null,
+    "package": "TO-220 semiconductor",
+    "review_ix": 72
+  },
+  {
+    "dataset": "basic",
+    "source": "https://www.kaggle.com/datasets/julioazancort/basic-electronic-components",
+    "path": "Transistor/Transistor (1790).jpg",
+    "label": "TO-220 semiconductor",
+    "split": "train",
+    "crop": null,
+    "package": "TO-220 semiconductor",
+    "review_ix": 69
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/semiconductor-diode/semiconductor-diode398.jpg",
+    "label": "Diode",
+    "split": "test",
+    "crop": null,
+    "package": "glass or moulded axial",
+    "review_ix": 82
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/semiconductor-diode/semiconductor-diode297.jpg",
+    "label": "Diode",
+    "split": "test",
+    "crop": null,
+    "package": "glass or moulded axial",
+    "review_ix": 11
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/semiconductor-diode/semiconductor-diode222.jpg",
+    "label": "Diode",
+    "split": "valid",
+    "crop": null,
+    "package": "glass or moulded axial",
+    "review_ix": 14
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/semiconductor-diode/semiconductor-diode028.jpg",
+    "label": "Diode",
+    "split": "valid",
+    "crop": null,
+    "package": "glass or moulded axial",
+    "review_ix": 45
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/semiconductor-diode/semiconductor-diode415.jpg",
+    "label": "Diode",
+    "split": "train",
+    "crop": null,
+    "package": "glass or moulded axial",
+    "review_ix": 74
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/semiconductor-diode/semiconductor-diode396.jpg",
+    "label": "Diode",
+    "split": "train",
+    "crop": null,
+    "package": "glass or moulded axial",
+    "review_ix": 37
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/semiconductor-diode/semiconductor-diode059.jpg",
+    "label": "Diode",
+    "split": "train",
+    "crop": null,
+    "package": "glass or moulded axial",
+    "review_ix": 13
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/semiconductor-diode/semiconductor-diode002.jpg",
+    "label": "Diode",
+    "split": "train",
+    "crop": null,
+    "package": "glass or moulded axial",
+    "review_ix": 84
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/semiconductor-diode/semiconductor-diode281.jpg",
+    "label": "Diode",
+    "split": "train",
+    "crop": null,
+    "package": "glass or moulded axial",
+    "review_ix": 77
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/LED/LED618.jpg",
+    "label": "LED",
+    "split": "test",
+    "crop": null,
+    "package": "domed, clear or coloured",
+    "review_ix": 63
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/LED/led_2_17.jpeg",
+    "label": "LED",
+    "split": "test",
+    "crop": null,
+    "package": "domed, clear or coloured",
+    "review_ix": 85
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/LED/LED375.jpg",
+    "label": "LED",
+    "split": "test",
+    "crop": null,
+    "package": "domed, clear or coloured",
+    "review_ix": 37
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/LED/LED634.jpg",
+    "label": "LED",
+    "split": "valid",
+    "crop": null,
+    "package": "domed, clear or coloured",
+    "review_ix": 51
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/LED/LED063.jpg",
+    "label": "LED",
+    "split": "valid",
+    "crop": null,
+    "package": "domed, clear or coloured",
+    "review_ix": 72
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/LED/LED111.jpg",
+    "label": "LED",
+    "split": "train",
+    "crop": null,
+    "package": "domed, clear or coloured",
+    "review_ix": 11
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/LED/LED108.jpg",
+    "label": "LED",
+    "split": "train",
+    "crop": null,
+    "package": "domed, clear or coloured",
+    "review_ix": 77
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/LED/LED909.jpg",
+    "label": "LED",
+    "split": "train",
+    "crop": null,
+    "package": "domed, clear or coloured",
+    "review_ix": 13
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/LED/LED265.jpg",
+    "label": "LED",
+    "split": "train",
+    "crop": null,
+    "package": "domed, clear or coloured",
+    "review_ix": 7
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/LED/LED640.jpg",
+    "label": "LED",
+    "split": "train",
+    "crop": null,
+    "package": "domed, clear or coloured",
+    "review_ix": 62
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/LED/LED645.jpg",
+    "label": "LED",
+    "split": "train",
+    "crop": null,
+    "package": "domed, clear or coloured",
+    "review_ix": 48
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/LED/LED630.jpg",
+    "label": "LED",
+    "split": "train",
+    "crop": null,
+    "package": "domed, clear or coloured",
+    "review_ix": 75
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/relay/relay088.jpg",
+    "label": "Relay (reference only)",
+    "split": "reference only",
+    "crop": null,
+    "package": "PCB through-hole relay",
+    "review_ix": 86
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/relay/relay442.jpg",
+    "label": "Relay (reference only)",
+    "split": "reference only",
+    "crop": null,
+    "package": "PCB through-hole relay",
+    "review_ix": 7
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/relay/relay280.jpg",
+    "label": "Relay (reference only)",
+    "split": "reference only",
+    "crop": null,
+    "package": "PCB through-hole relay",
+    "review_ix": 91
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/relay/relay057.jpg",
+    "label": "Relay (reference only)",
+    "split": "reference only",
+    "crop": null,
+    "package": "PCB through-hole relay",
+    "review_ix": 58
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/relay/relay397.jpg",
+    "label": "Relay (reference only)",
+    "split": "reference only",
+    "crop": null,
+    "package": "PCB through-hole relay",
+    "review_ix": 89
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/relay/relay291.jpg",
+    "label": "Relay (reference only)",
+    "split": "reference only",
+    "crop": null,
+    "package": "PCB through-hole relay",
+    "review_ix": 81
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/relay/relay244.jpg",
+    "label": "Relay (reference only)",
+    "split": "reference only",
+    "crop": null,
+    "package": "PCB through-hole relay",
+    "review_ix": 54
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/relay/relay221.jpg",
+    "label": "Relay (reference only)",
+    "split": "reference only",
+    "crop": null,
+    "package": "PCB through-hole relay",
+    "review_ix": 6
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/relay/relay354.jpg",
+    "label": "Relay (reference only)",
+    "split": "reference only",
+    "crop": null,
+    "package": "PCB through-hole relay",
+    "review_ix": 35
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/relay/relay400.jpg",
+    "label": "Relay (reference only)",
+    "split": "reference only",
+    "crop": null,
+    "package": "PCB through-hole relay",
+    "review_ix": 33
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/relay/relay300.jpg",
+    "label": "Relay (reference only)",
+    "split": "reference only",
+    "crop": null,
+    "package": "PCB through-hole relay",
+    "review_ix": 3
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/relay/relay046.jpg",
+    "label": "Relay (reference only)",
+    "split": "reference only",
+    "crop": null,
+    "package": "PCB through-hole relay",
+    "review_ix": 76
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/relay/relay409.jpg",
+    "label": "Relay (reference only)",
+    "split": "reference only",
+    "crop": null,
+    "package": "PCB through-hole relay",
+    "review_ix": 42
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/relay/relay362.jpg",
+    "label": "Relay (reference only)",
+    "split": "reference only",
+    "crop": null,
+    "package": "PCB through-hole relay",
+    "review_ix": 75
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/relay/relay390.jpg",
+    "label": "Relay (reference only)",
+    "split": "reference only",
+    "crop": null,
+    "package": "PCB through-hole relay",
+    "review_ix": 20
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/relay/relay289.jpg",
+    "label": "Relay (reference only)",
+    "split": "reference only",
+    "crop": null,
+    "package": "PCB through-hole relay",
+    "review_ix": 52
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/relay/relay258.jpg",
+    "label": "Relay (reference only)",
+    "split": "reference only",
+    "crop": null,
+    "package": "PCB through-hole relay",
+    "review_ix": 43
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/relay/relay148.jpg",
+    "label": "Relay (reference only)",
+    "split": "reference only",
+    "crop": null,
+    "package": "PCB through-hole relay",
+    "review_ix": 94
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/relay/relay117.jpg",
+    "label": "Relay (reference only)",
+    "split": "reference only",
+    "crop": null,
+    "package": "PCB through-hole relay",
+    "review_ix": 51
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/relay/relay423.jpg",
+    "label": "Relay (reference only)",
+    "split": "reference only",
+    "crop": null,
+    "package": "PCB through-hole relay",
+    "review_ix": 65
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/relay/relay033.jpg",
+    "label": "Relay (reference only)",
+    "split": "reference only",
+    "crop": null,
+    "package": "PCB through-hole relay",
+    "review_ix": 9
+  },
+  {
+    "dataset": "ary",
+    "source": "https://www.kaggle.com/datasets/aryaminus/electronic-components",
+    "path": "images/relay/relay272.jpg",
+    "label": "Relay (reference only)",
+    "split": "reference only",
+    "crop": null,
+    "package": "PCB through-hole relay",
+    "review_ix": 92
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:0_ohm_axial_resistor.jpg",
+    "path": "45bd633784be.jpg",
+    "source_filename": "0 ohm axial resistor.jpg",
+    "label": "Resistor",
+    "package": "axial bands",
+    "split": "train",
+    "crop": null,
+    "review_ix": 0
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:1_kiloohm_5%25_axial_resistor.jpg",
+    "path": "aa848d0856ca.jpg",
+    "source_filename": "1 kiloohm 5% axial resistor.jpg",
+    "label": "Resistor",
+    "package": "axial bands",
+    "split": "train",
+    "crop": null,
+    "review_ix": 1
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:100_kiloohms_5%25_axial_resistor.jpg",
+    "path": "348055d5051f.jpg",
+    "source_filename": "100 kiloohms 5% axial resistor.jpg",
+    "label": "Resistor",
+    "package": "axial bands",
+    "split": "train",
+    "crop": null,
+    "review_ix": 2
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:100_ohms_5%25_axial_resistor.jpg",
+    "path": "d72e6f43c00f.jpg",
+    "source_filename": "100 ohms 5% axial resistor.jpg",
+    "label": "Resistor",
+    "package": "axial bands",
+    "split": "train",
+    "crop": null,
+    "review_ix": 3
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:6.8_kiloohms_5%25_axial_resistor.jpg",
+    "path": "f0e8a95d5223.jpg",
+    "source_filename": "6.8 kiloohms 5% axial resistor.jpg",
+    "label": "Resistor",
+    "package": "axial bands",
+    "split": "train",
+    "crop": null,
+    "review_ix": 4
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:680_ohms_5%25_axial_resistor.jpg",
+    "path": "055f5dfcc2ad.jpg",
+    "source_filename": "680 ohms 5% axial resistor.jpg",
+    "label": "Resistor",
+    "package": "axial bands",
+    "split": "train",
+    "crop": null,
+    "review_ix": 5
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Diode_1n4148.jpg",
+    "path": "f2e5407e85b0.jpg",
+    "source_filename": "Diode 1n4148.jpg",
+    "label": "Diode",
+    "package": "glass axial",
+    "split": "train",
+    "crop": [
+      0.04,
+      0.09999999999999999,
+      0.86,
+      0.28
+    ],
+    "review_ix": 6
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Diode_1n4148.jpg",
+    "path": "f2e5407e85b0.jpg",
+    "source_filename": "Diode 1n4148.jpg",
+    "label": "Diode",
+    "package": "glass axial",
+    "split": "train",
+    "crop": [
+      0.04,
+      0.26999999999999996,
+      0.86,
+      0.44999999999999996
+    ],
+    "review_ix": 6
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Diode_1n4148.jpg",
+    "path": "f2e5407e85b0.jpg",
+    "source_filename": "Diode 1n4148.jpg",
+    "label": "Diode",
+    "package": "glass axial",
+    "split": "train",
+    "crop": [
+      0.04,
+      0.44,
+      0.86,
+      0.62
+    ],
+    "review_ix": 6
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dioden2.jpg",
+    "path": "608cd98d52de.jpg",
+    "source_filename": "Dioden2.jpg",
+    "label": "Diode",
+    "package": "black axial",
+    "split": "train",
+    "crop": [
+      0,
+      0.31,
+      1,
+      0.53
+    ],
+    "review_ix": 7
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dioden2.jpg",
+    "path": "608cd98d52de.jpg",
+    "source_filename": "Dioden2.jpg",
+    "label": "Diode",
+    "package": "black axial",
+    "split": "train",
+    "crop": [
+      0,
+      0.53,
+      1,
+      0.68
+    ],
+    "review_ix": 7
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Diode_1n4001.jpg",
+    "path": "bea19a763a11.jpg",
+    "source_filename": "Diode 1n4001.jpg",
+    "label": "Diode",
+    "package": "black axial",
+    "split": "test",
+    "crop": [
+      0.05,
+      0,
+      0.95,
+      0.48
+    ],
+    "review_ix": 8
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ceramic_Capacitor-1.jpg",
+    "path": "8ba78360240e.jpg",
+    "source_filename": "Ceramic Capacitor-1.jpg",
+    "label": "Ceramic capacitor",
+    "package": "disc",
+    "split": "reference only",
+    "crop": null,
+    "review_ix": 9
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Tantal-P1100196c.jpg",
+    "path": "34e00d423d28.jpg",
+    "source_filename": "Tantal-P1100196c.jpg",
+    "label": "Tantalum capacitor",
+    "package": "dipped bead",
+    "split": "reference only",
+    "crop": null,
+    "review_ix": 10
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:10mH_Murata_through-hole_mini_choke_01.jpg",
+    "path": "0d14682173cf.jpg",
+    "source_filename": "10mH Murata through-hole mini choke 01.jpg",
+    "label": "Inductor",
+    "package": "radial choke",
+    "split": "train",
+    "crop": null,
+    "review_ix": 11
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:10mH_Murata_through-hole_mini_choke_02.jpg",
+    "path": "484f8dc6e9a5.jpg",
+    "source_filename": "10mH Murata through-hole mini choke 02.jpg",
+    "label": "Inductor",
+    "package": "radial choke",
+    "split": "train",
+    "crop": null,
+    "review_ix": 12
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:10mH_Murata_through-hole_mini_choke_03.jpg",
+    "path": "23df45f946bc.jpg",
+    "source_filename": "10mH Murata through-hole mini choke 03.jpg",
+    "label": "Inductor",
+    "package": "radial choke",
+    "split": "train",
+    "crop": null,
+    "review_ix": 13
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:EC24_miniature_axial_inductors.jpg",
+    "path": "d9f894dcdcb5.jpg",
+    "source_filename": "EC24 miniature axial inductors.jpg",
+    "label": "Inductor",
+    "package": "axial choke",
+    "split": "train",
+    "crop": [
+      0.13,
+      0.063,
+      0.87,
+      0.137
+    ],
+    "review_ix": 14
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:EC24_miniature_axial_inductors.jpg",
+    "path": "d9f894dcdcb5.jpg",
+    "source_filename": "EC24 miniature axial inductors.jpg",
+    "label": "Inductor",
+    "package": "axial choke",
+    "split": "train",
+    "crop": [
+      0.13,
+      0.153,
+      0.87,
+      0.227
+    ],
+    "review_ix": 14
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:EC24_miniature_axial_inductors.jpg",
+    "path": "d9f894dcdcb5.jpg",
+    "source_filename": "EC24 miniature axial inductors.jpg",
+    "label": "Inductor",
+    "package": "axial choke",
+    "split": "train",
+    "crop": [
+      0.13,
+      0.24300000000000002,
+      0.87,
+      0.317
+    ],
+    "review_ix": 14
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:EC24_miniature_axial_inductors.jpg",
+    "path": "d9f894dcdcb5.jpg",
+    "source_filename": "EC24 miniature axial inductors.jpg",
+    "label": "Inductor",
+    "package": "axial choke",
+    "split": "train",
+    "crop": [
+      0.13,
+      0.333,
+      0.87,
+      0.407
+    ],
+    "review_ix": 14
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:EC24_miniature_axial_inductors.jpg",
+    "path": "d9f894dcdcb5.jpg",
+    "source_filename": "EC24 miniature axial inductors.jpg",
+    "label": "Inductor",
+    "package": "axial choke",
+    "split": "train",
+    "crop": [
+      0.13,
+      0.42300000000000004,
+      0.87,
+      0.497
+    ],
+    "review_ix": 14
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:EC24_miniature_axial_inductors.jpg",
+    "path": "d9f894dcdcb5.jpg",
+    "source_filename": "EC24 miniature axial inductors.jpg",
+    "label": "Inductor",
+    "package": "axial choke",
+    "split": "train",
+    "crop": [
+      0.13,
+      0.513,
+      0.87,
+      0.5870000000000001
+    ],
+    "review_ix": 14
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:EC24_miniature_axial_inductors.jpg",
+    "path": "d9f894dcdcb5.jpg",
+    "source_filename": "EC24 miniature axial inductors.jpg",
+    "label": "Inductor",
+    "package": "axial choke",
+    "split": "train",
+    "crop": [
+      0.13,
+      0.603,
+      0.87,
+      0.677
+    ],
+    "review_ix": 14
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:EC24_miniature_axial_inductors.jpg",
+    "path": "d9f894dcdcb5.jpg",
+    "source_filename": "EC24 miniature axial inductors.jpg",
+    "label": "Inductor",
+    "package": "axial choke",
+    "split": "train",
+    "crop": [
+      0.13,
+      0.693,
+      0.87,
+      0.767
+    ],
+    "review_ix": 14
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Inductors-USSR_low_current_inductor.JPG",
+    "path": "19291574251d.jpg",
+    "source_filename": "Inductors-USSR low current inductor.JPG",
+    "label": "Inductor",
+    "package": "exposed winding",
+    "split": "train",
+    "crop": null,
+    "review_ix": 0
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Plustherm_Inductor.JPG",
+    "path": "d091e1e26ba4.jpg",
+    "source_filename": "Plustherm Inductor.JPG",
+    "label": "Inductor",
+    "package": "loop coil",
+    "split": "train",
+    "crop": null,
+    "review_ix": 1
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Small_Toroidal_Inductors.jpg",
+    "path": "7997b79d1855.jpg",
+    "source_filename": "Small Toroidal Inductors.jpg",
+    "label": "Inductor",
+    "package": "toroidal inductor",
+    "split": "train",
+    "crop": [
+      0.09,
+      0.01,
+      0.34,
+      0.29
+    ],
+    "review_ix": 2
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Small_Toroidal_Inductors.jpg",
+    "path": "7997b79d1855.jpg",
+    "source_filename": "Small Toroidal Inductors.jpg",
+    "label": "Inductor",
+    "package": "toroidal inductor",
+    "split": "train",
+    "crop": [
+      0.43,
+      0.01,
+      0.7,
+      0.31
+    ],
+    "review_ix": 2
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Small_Toroidal_Inductors.jpg",
+    "path": "7997b79d1855.jpg",
+    "source_filename": "Small Toroidal Inductors.jpg",
+    "label": "Inductor",
+    "package": "toroidal inductor",
+    "split": "train",
+    "crop": [
+      0.15,
+      0.28,
+      0.37,
+      0.6
+    ],
+    "review_ix": 2
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Small_Toroidal_Inductors.jpg",
+    "path": "7997b79d1855.jpg",
+    "source_filename": "Small Toroidal Inductors.jpg",
+    "label": "Inductor",
+    "package": "toroidal inductor",
+    "split": "train",
+    "crop": [
+      0.64,
+      0.25,
+      0.91,
+      0.6
+    ],
+    "review_ix": 2
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Small_Toroidal_Inductors.jpg",
+    "path": "7997b79d1855.jpg",
+    "source_filename": "Small Toroidal Inductors.jpg",
+    "label": "Inductor",
+    "package": "toroidal inductor",
+    "split": "train",
+    "crop": [
+      0.13,
+      0.6,
+      0.41,
+      0.88
+    ],
+    "review_ix": 2
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Small_Toroidal_Inductors.jpg",
+    "path": "7997b79d1855.jpg",
+    "source_filename": "Small Toroidal Inductors.jpg",
+    "label": "Inductor",
+    "package": "toroidal inductor",
+    "split": "train",
+    "crop": [
+      0.38,
+      0.56,
+      0.62,
+      0.87
+    ],
+    "review_ix": 2
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Toroidal_Inductor-Simple_with_Return_Winding.JPG",
+    "path": "8344d2080408.jpg",
+    "source_filename": "Toroidal Inductor-Simple with Return Winding.JPG",
+    "label": "Inductor",
+    "package": "toroidal winding",
+    "split": "train",
+    "crop": null,
+    "review_ix": 3
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:100%2C000pf_Ceramic_capacitor.jpg",
+    "path": "9a0bb3d07d4c.jpg",
+    "source_filename": "100,000pf Ceramic capacitor.jpg",
+    "label": "Ceramic capacitor",
+    "package": "radial disc/dipped package",
+    "split": "train",
+    "crop": null,
+    "review_ix": 4
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:22_pF_Capacitor.jpg",
+    "path": "07ad6b8d2ef2.jpg",
+    "source_filename": "22 pF Capacitor.jpg",
+    "label": "Ceramic capacitor",
+    "package": "radial disc/dipped package",
+    "split": "train",
+    "crop": null,
+    "review_ix": 5
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:CeramicCapacitor-220nF.jpg",
+    "path": "0a6ed784bcd7.jpg",
+    "source_filename": "CeramicCapacitor-220nF.jpg",
+    "label": "Ceramic capacitor",
+    "package": "radial disc/dipped package",
+    "split": "train",
+    "crop": null,
+    "review_ix": 10
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:CeramicCapacitor-220pF.jpg",
+    "path": "0b7dd43ea0a6.jpg",
+    "source_filename": "CeramicCapacitor-220pF.jpg",
+    "label": "Ceramic capacitor",
+    "package": "radial disc/dipped package",
+    "split": "train",
+    "crop": null,
+    "review_ix": 11
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:CAPC-TH-X-PF22-VC_%2816235274588%29.jpg",
+    "path": "12c5736bf2a8.jpg",
+    "source_filename": "CAPC-TH-X-PF22-VC (16235274588).jpg",
+    "label": "Ceramic capacitor",
+    "package": "radial disc",
+    "split": "test",
+    "crop": null,
+    "review_ix": 8
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Capacitor_class_y_example_2.jpg",
+    "path": "8ae870d697da.jpg",
+    "source_filename": "Capacitor class y example 2.jpg",
+    "label": "Ceramic capacitor",
+    "package": "blue disc",
+    "split": "train",
+    "crop": [
+      0,
+      0,
+      0.5,
+      1
+    ],
+    "review_ix": 13
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Capacitor_class_y_example_2.jpg",
+    "path": "8ae870d697da.jpg",
+    "source_filename": "Capacitor class y example 2.jpg",
+    "label": "Ceramic capacitor",
+    "package": "blue disc",
+    "split": "train",
+    "crop": [
+      0.5,
+      0,
+      1,
+      1
+    ],
+    "review_ix": 13
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Capacitor_class_y_example_3.jpg",
+    "path": "fd7b0856b00d.jpg",
+    "source_filename": "Capacitor class y example 3.jpg",
+    "label": "Ceramic capacitor",
+    "package": "blue disc",
+    "split": "valid",
+    "crop": [
+      0,
+      0,
+      0.5,
+      1
+    ],
+    "review_ix": 14
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Capacitor_class_y_example_3.jpg",
+    "path": "fd7b0856b00d.jpg",
+    "source_filename": "Capacitor class y example 3.jpg",
+    "label": "Ceramic capacitor",
+    "package": "blue disc",
+    "split": "valid",
+    "crop": [
+      0.5,
+      0,
+      1,
+      1
+    ],
+    "review_ix": 14
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:0.047%CE%BCF_capacitor.JPG",
+    "path": "00df86eaa1b8.jpg",
+    "source_filename": "0.047μF capacitor.JPG",
+    "label": "Film capacitor",
+    "package": "film capacitor box / dipped / axial",
+    "split": "train",
+    "crop": null,
+    "review_ix": 15
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Capacitor_class_x_example_1.jpg",
+    "path": "870b00640e9b.jpg",
+    "source_filename": "Capacitor class x example 1.jpg",
+    "label": "Film capacitor",
+    "package": "film capacitor box / dipped / axial",
+    "split": "train",
+    "crop": null,
+    "review_ix": 17
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Capacitor_class_x_example_2.jpg",
+    "path": "d75a6817ae67.jpg",
+    "source_filename": "Capacitor class x example 2.jpg",
+    "label": "Film capacitor",
+    "package": "film capacitor box / dipped / axial",
+    "split": "train",
+    "crop": null,
+    "review_ix": 18
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Epcos_boxed_film_capacitor_01.jpg",
+    "path": "73d86a7295c3.jpg",
+    "source_filename": "Epcos boxed film capacitor 01.jpg",
+    "label": "Film capacitor",
+    "package": "film capacitor box / dipped / axial",
+    "split": "train",
+    "crop": null,
+    "review_ix": 21
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Epcos_boxed_film_capacitor_02.jpg",
+    "path": "a1e875af8514.jpg",
+    "source_filename": "Epcos boxed film capacitor 02.jpg",
+    "label": "Film capacitor",
+    "package": "film capacitor box / dipped / axial",
+    "split": "train",
+    "crop": null,
+    "review_ix": 22
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Epcos_boxed_film_capacitor_03.jpg",
+    "path": "01b7d075577b.jpg",
+    "source_filename": "Epcos boxed film capacitor 03.jpg",
+    "label": "Film capacitor",
+    "package": "film capacitor box / dipped / axial",
+    "split": "train",
+    "crop": null,
+    "review_ix": 23
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Folienkondensator_vor_Hintergrund.jpg",
+    "path": "0d3eec3dc013.jpg",
+    "source_filename": "Folienkondensator vor Hintergrund.jpg",
+    "label": "Film capacitor",
+    "package": "film capacitor box / dipped / axial",
+    "split": "train",
+    "crop": null,
+    "review_ix": 25
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Mylar_or_PET_film_capacitor.jpg",
+    "path": "1812da10e461.jpg",
+    "source_filename": "Mylar or PET film capacitor.jpg",
+    "label": "Film capacitor",
+    "package": "film capacitor box / dipped / axial",
+    "split": "train",
+    "crop": null,
+    "review_ix": 26
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:WIMA-Bonbon-P1180613b.JPG",
+    "path": "ad7cc788c091.jpg",
+    "source_filename": "WIMA-Bonbon-P1180613b.JPG",
+    "label": "Film capacitor",
+    "package": "film capacitor box / dipped / axial",
+    "split": "train",
+    "crop": null,
+    "review_ix": 28
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:WIMA-Bonbon-P1180613c.JPG",
+    "path": "6228b5fb6990.jpg",
+    "source_filename": "WIMA-Bonbon-P1180613c.JPG",
+    "label": "Film capacitor",
+    "package": "film capacitor box / dipped / axial",
+    "split": "train",
+    "crop": null,
+    "review_ix": 29
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sprague_715P_%27orange_drop%27_polypropylene_film_and_foil_capacitor_%2814292874689%29.jpg",
+    "path": "2f05840021dd.jpg",
+    "source_filename": "Sprague 715P 'orange drop' polypropylene film and foil capacitor (14292874689).jpg",
+    "label": "Film capacitor",
+    "package": "film capacitor box / dipped / axial",
+    "split": "train",
+    "crop": null,
+    "review_ix": 30
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sprague_715P_%27orange_drop%27_polypropylene_film_and_foil_capacitor_%2814456409836%29.jpg",
+    "path": "d7755dc1d3f3.jpg",
+    "source_filename": "Sprague 715P 'orange drop' polypropylene film and foil capacitor (14456409836).jpg",
+    "label": "Film capacitor",
+    "package": "film capacitor box / dipped / axial",
+    "split": "train",
+    "crop": null,
+    "review_ix": 31
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Polyester_film_capacitor.jpg",
+    "path": "1334b9f98603.jpg",
+    "source_filename": "Polyester film capacitor.jpg",
+    "label": "Film capacitor",
+    "package": "axial film",
+    "split": "test",
+    "crop": null,
+    "review_ix": 27
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Tantal-Perle-Wiki-07-02-25-P1040364b.jpg",
+    "path": "fe33fa1bce3a.jpg",
+    "source_filename": "Tantal-Perle-Wiki-07-02-25-P1040364b.jpg",
+    "label": "Other",
+    "package": "Tantalum capacitor (unsupported package)",
+    "split": "train",
+    "crop": null,
+    "review_ix": 32
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Tantalum_capacitor_%2810uF_35V%29_in_dipped_radial_through-hole_package_%2814292917808%29.jpg",
+    "path": "8f1db622a7ec.jpg",
+    "source_filename": "Tantalum capacitor (10uF 35V) in dipped radial through-hole package (14292917808).jpg",
+    "label": "Other",
+    "package": "Tantalum capacitor (unsupported package)",
+    "split": "train",
+    "crop": null,
+    "review_ix": 33
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Tantalum_capacitor_%2810uF_35V%29_in_dipped_radial_through-hole_package_%2814476129291%29.jpg",
+    "path": "266b42e13bc6.jpg",
+    "source_filename": "Tantalum capacitor (10uF 35V) in dipped radial through-hole package (14476129291).jpg",
+    "label": "Other",
+    "package": "Tantalum capacitor (unsupported package)",
+    "split": "train",
+    "crop": null,
+    "review_ix": 34
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Tantalum_capacitor.JPG",
+    "path": "4870c6797e42.jpg",
+    "source_filename": "Tantalum capacitor.JPG",
+    "label": "Other",
+    "package": "Tantalum capacitor (unsupported package)",
+    "split": "train",
+    "crop": null,
+    "review_ix": 35
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:CAPT-TH-X-NF100-VC_%2815802879283%29.jpg",
+    "path": "9c691d18b3d0.jpg",
+    "source_filename": "CAPT-TH-X-NF100-VC (15802879283).jpg",
+    "label": "Other",
+    "package": "Tantalum capacitor (unsupported package)",
+    "split": "train",
+    "crop": null,
+    "review_ix": 37
+  },
+  {
+    "dataset": "commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Tantalos.JPG",
+    "path": "79dee8b7bf81.jpg",
+    "source_filename": "Tantalos.JPG",
+    "label": "Tantalum capacitor",
+    "package": "multiple colour variations",
+    "split": "reference only",
+    "crop": null,
+    "review_ix": 38
+  }
+]

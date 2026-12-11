@@ -1,0 +1,865 @@
+[
+  {
+    "file": "research/v11_photos/board_03.jpg",
+    "valid_grid": true,
+    "old": [
+      {
+        "id": "C1",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "B1",
+          "B6"
+        ],
+        "predicted": [
+          "A1",
+          "A7"
+        ],
+        "correct": false,
+        "pin_matches": 0,
+        "strong": false,
+        "rank_score": 0.6554506080991482,
+        "rank_margin": 0.05487129681137182,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.263,
+        "approx_tip_error_pitch": [
+          0.3475205561740738,
+          0.21637844112431248
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C2",
+        "label": "Resistor",
+        "status": "Unresolved",
+        "expected": [
+          "A6",
+          "A11"
+        ],
+        "predicted": [],
+        "correct": false,
+        "pin_matches": 0,
+        "strong": false,
+        "rank_score": null,
+        "rank_margin": null,
+        "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+        "seconds": 0.263,
+        "approx_tip_error_pitch": [
+          0.4237654324101679,
+          0.43629937656440104
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C3",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "B11",
+          "B15"
+        ],
+        "predicted": [
+          "A7",
+          "B16"
+        ],
+        "correct": false,
+        "pin_matches": 0,
+        "strong": false,
+        "rank_score": 0.38815929954192097,
+        "rank_margin": 0.0050397120132343876,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.263,
+        "approx_tip_error_pitch": [
+          0.13887119204273374,
+          0.3645898313223788
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C4",
+        "label": "Resistor",
+        "status": "Strong proposal",
+        "expected": [
+          "C11",
+          "G11"
+        ],
+        "predicted": [
+          "C11",
+          "G11"
+        ],
+        "correct": true,
+        "pin_matches": 2,
+        "strong": true,
+        "rank_score": 1.049341826602981,
+        "rank_margin": 0.34425458364085737,
+        "reason": "Compatible package geometry, visible lead evidence and separated alternatives. Verify before use.",
+        "seconds": 0.263,
+        "approx_tip_error_pitch": [
+          0.339240600573391,
+          0.24616614359346528
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C5",
+        "label": "Resistor",
+        "status": "Strong proposal",
+        "expected": [
+          "D15",
+          "G15"
+        ],
+        "predicted": [
+          "D15",
+          "G15"
+        ],
+        "correct": true,
+        "pin_matches": 2,
+        "strong": true,
+        "rank_score": 1.0581632191506585,
+        "rank_margin": 0.4462313357099946,
+        "reason": "Compatible package geometry, visible lead evidence and separated alternatives. Verify before use.",
+        "seconds": 0.263,
+        "approx_tip_error_pitch": [
+          0.2530387134524423,
+          0.14406906284470514
+        ],
+        "tip_landmarks_usable": true
+      }
+    ],
+    "new": [
+      {
+        "id": "C1",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "B1",
+          "B6"
+        ],
+        "predicted": [
+          "A1",
+          "A7"
+        ],
+        "correct": false,
+        "pin_matches": 0,
+        "strong": false,
+        "rank_score": 0.7340431523006676,
+        "rank_margin": 0.015409864217711733,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.49,
+        "approx_tip_error_pitch": [
+          0.3475205561740738,
+          0.21637844112431248
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C2",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "A6",
+          "A11"
+        ],
+        "predicted": [
+          "A6",
+          "A11"
+        ],
+        "correct": true,
+        "pin_matches": 2,
+        "strong": false,
+        "rank_score": 0.34338857485417995,
+        "rank_margin": 0.04623803375851243,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.49,
+        "approx_tip_error_pitch": [
+          0.4237654324101679,
+          0.43629937656440104
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C3",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "B11",
+          "B15"
+        ],
+        "predicted": [
+          "B11",
+          "B16"
+        ],
+        "correct": false,
+        "pin_matches": 1,
+        "strong": false,
+        "rank_score": 0.6413604020004959,
+        "rank_margin": 0.05684176852951095,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.49,
+        "approx_tip_error_pitch": [
+          0.13887119204273374,
+          0.3645898313223788
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C4",
+        "label": "Resistor",
+        "status": "Strong proposal",
+        "expected": [
+          "C11",
+          "G11"
+        ],
+        "predicted": [
+          "C11",
+          "G11"
+        ],
+        "correct": true,
+        "pin_matches": 2,
+        "strong": true,
+        "rank_score": 0.9117285084478297,
+        "rank_margin": 0.09734879520237327,
+        "reason": "Compatible package geometry, visible lead evidence and separated alternatives. Verify before use.",
+        "seconds": 0.49,
+        "approx_tip_error_pitch": [
+          0.339240600573391,
+          0.24616614359346528
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C5",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "D15",
+          "G15"
+        ],
+        "predicted": [
+          "G15",
+          "D15"
+        ],
+        "correct": true,
+        "pin_matches": 2,
+        "strong": false,
+        "rank_score": 0.8881004463249905,
+        "rank_margin": 0.360012795162459,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.49,
+        "approx_tip_error_pitch": [
+          0.2530387134524423,
+          0.14406906284470514
+        ],
+        "tip_landmarks_usable": true
+      }
+    ]
+  },
+  {
+    "file": "research/board_photos/lm358_board.jpg",
+    "valid_grid": true,
+    "old": [
+      {
+        "id": "C1",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "B5",
+          "B9"
+        ],
+        "predicted": [
+          "B9",
+          "B4"
+        ],
+        "correct": false,
+        "pin_matches": 1,
+        "strong": false,
+        "rank_score": 0.8057696129637023,
+        "rank_margin": 0.0853730158464685,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.263,
+        "approx_tip_error_pitch": [
+          0.12912117120033045,
+          0.01969702341778761
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C2",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "D3",
+          "D8"
+        ],
+        "predicted": [
+          "D3",
+          "D9"
+        ],
+        "correct": false,
+        "pin_matches": 1,
+        "strong": false,
+        "rank_score": 0.644375206983625,
+        "rank_margin": 0.028636437220674105,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.263,
+        "approx_tip_error_pitch": [
+          0.06172686312055121,
+          0.08295554493606042
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C3",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "B14",
+          "B18"
+        ],
+        "predicted": [
+          "C15",
+          "A-outer-14"
+        ],
+        "correct": false,
+        "pin_matches": 0,
+        "strong": false,
+        "rank_score": 0.4784349779266507,
+        "rank_margin": 0.002397004389868229,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.263,
+        "approx_tip_error_pitch": [
+          0.22643841850593932,
+          0.08687240654055439
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C4",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "D18",
+          "D27"
+        ],
+        "predicted": [
+          "D25",
+          "D18"
+        ],
+        "correct": false,
+        "pin_matches": 1,
+        "strong": false,
+        "rank_score": 0.9326369329008571,
+        "rank_margin": 0.020308119400752833,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.263,
+        "approx_tip_error_pitch": [
+          0.04881112730345012,
+          0.12860112327791126
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C5",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "B25",
+          "B29"
+        ],
+        "predicted": [
+          "A29",
+          "C26"
+        ],
+        "correct": false,
+        "pin_matches": 0,
+        "strong": false,
+        "rank_score": 0.6388390837040242,
+        "rank_margin": 0.13347124357428042,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.263,
+        "approx_tip_error_pitch": [
+          0.42555937583632786,
+          0.1703599789084753
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C6",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "B36",
+          "B41"
+        ],
+        "predicted": [
+          "B36",
+          "B40"
+        ],
+        "correct": false,
+        "pin_matches": 1,
+        "strong": false,
+        "rank_score": 1.0501565429747441,
+        "rank_margin": 0.006134261162610288,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.263,
+        "approx_tip_error_pitch": [
+          0.46296007996185434,
+          0.09947321182655607
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C7",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "A38",
+          "A42"
+        ],
+        "predicted": [
+          "A42",
+          "A37"
+        ],
+        "correct": false,
+        "pin_matches": 1,
+        "strong": false,
+        "rank_score": 0.46280249212409214,
+        "rank_margin": 0.06994516256627498,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.263,
+        "approx_tip_error_pitch": [
+          0.16216053001226255,
+          0.3688976066907219
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C8",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "E16",
+          "F16"
+        ],
+        "predicted": [
+          "G17",
+          "D15"
+        ],
+        "correct": false,
+        "pin_matches": 0,
+        "strong": false,
+        "rank_score": 0.5140108583687384,
+        "rank_margin": 0.019158752545453406,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.263,
+        "approx_tip_error_pitch": [
+          0.23634471437872082,
+          0.31823147298169424
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C9",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "E43",
+          "F43"
+        ],
+        "predicted": [
+          "E42",
+          "F44"
+        ],
+        "correct": false,
+        "pin_matches": 0,
+        "strong": false,
+        "rank_score": 0.5864057110348602,
+        "rank_margin": 0.03872980894452693,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.263,
+        "approx_tip_error_pitch": [
+          0.36738082147748424,
+          0.3601525088473332
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C10",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "D46",
+          "F46"
+        ],
+        "predicted": [
+          "G45",
+          "D46"
+        ],
+        "correct": false,
+        "pin_matches": 1,
+        "strong": false,
+        "rank_score": 0.5755283383429627,
+        "rank_margin": 0.061812810115807304,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.263,
+        "approx_tip_error_pitch": [
+          0.5276125326415971,
+          0.26119036983274
+        ],
+        "tip_landmarks_usable": false
+      },
+      {
+        "id": "C11",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "G47",
+          "G52"
+        ],
+        "predicted": [
+          "F50",
+          "H49"
+        ],
+        "correct": false,
+        "pin_matches": 0,
+        "strong": false,
+        "rank_score": 0.553106102456422,
+        "rank_margin": 0.003647575645974177,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.263,
+        "approx_tip_error_pitch": [
+          0.15356886471501313,
+          0.2865438336776982
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C12",
+        "label": "Resistor",
+        "status": "Strong proposal",
+        "expected": [
+          "J16",
+          "J20"
+        ],
+        "predicted": [
+          "J16",
+          "I19"
+        ],
+        "correct": false,
+        "pin_matches": 1,
+        "strong": true,
+        "rank_score": 0.7971413053702306,
+        "rank_margin": 0.13551839258877085,
+        "reason": "Compatible package geometry, visible lead evidence and separated alternatives. Verify before use.",
+        "seconds": 0.263,
+        "approx_tip_error_pitch": [
+          0.25149246375361256,
+          0.17132799129427526
+        ],
+        "tip_landmarks_usable": true
+      }
+    ],
+    "new": [
+      {
+        "id": "C1",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "B5",
+          "B9"
+        ],
+        "predicted": [
+          "B5",
+          "B9"
+        ],
+        "correct": true,
+        "pin_matches": 2,
+        "strong": false,
+        "rank_score": 0.6848779470656363,
+        "rank_margin": 0.07279936634129702,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.649,
+        "approx_tip_error_pitch": [
+          0.12912117120033045,
+          0.01969702341778761
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C2",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "D3",
+          "D8"
+        ],
+        "predicted": [
+          "D3",
+          "D8"
+        ],
+        "correct": true,
+        "pin_matches": 2,
+        "strong": false,
+        "rank_score": 0.7003080997418145,
+        "rank_margin": 0.11875138064409618,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.649,
+        "approx_tip_error_pitch": [
+          0.06172686312055121,
+          0.08295554493606042
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C3",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "B14",
+          "B18"
+        ],
+        "predicted": [
+          "B14",
+          "B18"
+        ],
+        "correct": true,
+        "pin_matches": 2,
+        "strong": false,
+        "rank_score": 0.7523178886293077,
+        "rank_margin": 0.29344368518224645,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.649,
+        "approx_tip_error_pitch": [
+          0.22643841850593932,
+          0.08687240654055439
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C4",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "D18",
+          "D27"
+        ],
+        "predicted": [
+          "D19",
+          "D25"
+        ],
+        "correct": false,
+        "pin_matches": 0,
+        "strong": false,
+        "rank_score": 0.5503974364798438,
+        "rank_margin": 0.00021129001945818793,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.649,
+        "approx_tip_error_pitch": [
+          0.04881112730345012,
+          0.12860112327791126
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C5",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "B25",
+          "B29"
+        ],
+        "predicted": [
+          "B29",
+          "B26"
+        ],
+        "correct": false,
+        "pin_matches": 1,
+        "strong": false,
+        "rank_score": 0.7727856584803091,
+        "rank_margin": 0.42972451780874354,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.649,
+        "approx_tip_error_pitch": [
+          0.42555937583632786,
+          0.1703599789084753
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C6",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "B36",
+          "B41"
+        ],
+        "predicted": [
+          "B41",
+          "B36"
+        ],
+        "correct": true,
+        "pin_matches": 2,
+        "strong": false,
+        "rank_score": 0.5748355586139579,
+        "rank_margin": 0.031970647273525166,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.649,
+        "approx_tip_error_pitch": [
+          0.46296007996185434,
+          0.09947321182655607
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C7",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "A38",
+          "A42"
+        ],
+        "predicted": [
+          "A42",
+          "A33"
+        ],
+        "correct": false,
+        "pin_matches": 1,
+        "strong": false,
+        "rank_score": 0.3803768696268143,
+        "rank_margin": 0.07378017934193182,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.649,
+        "approx_tip_error_pitch": [
+          0.16216053001226255,
+          0.3688976066907219
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C8",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "E16",
+          "F16"
+        ],
+        "predicted": [
+          "F16",
+          "D16"
+        ],
+        "correct": false,
+        "pin_matches": 1,
+        "strong": false,
+        "rank_score": 0.6069774947138329,
+        "rank_margin": 0.0685025110787959,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.649,
+        "approx_tip_error_pitch": [
+          0.23634471437872082,
+          0.31823147298169424
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C9",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "E43",
+          "F43"
+        ],
+        "predicted": [
+          "E43",
+          "F43"
+        ],
+        "correct": true,
+        "pin_matches": 2,
+        "strong": false,
+        "rank_score": 0.6014271922998845,
+        "rank_margin": 0.2684266636567858,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.649,
+        "approx_tip_error_pitch": [
+          0.36738082147748424,
+          0.3601525088473332
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C10",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "D46",
+          "F46"
+        ],
+        "predicted": [
+          "I46",
+          "D45"
+        ],
+        "correct": false,
+        "pin_matches": 0,
+        "strong": false,
+        "rank_score": 0.6058802446757616,
+        "rank_margin": 0.007104871939487278,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.649,
+        "approx_tip_error_pitch": [
+          0.5276125326415971,
+          0.26119036983274
+        ],
+        "tip_landmarks_usable": false
+      },
+      {
+        "id": "C11",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "G47",
+          "G52"
+        ],
+        "predicted": [
+          "F54",
+          "G47"
+        ],
+        "correct": false,
+        "pin_matches": 1,
+        "strong": false,
+        "rank_score": 0.6576306117118581,
+        "rank_margin": 0.009854392702363435,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.649,
+        "approx_tip_error_pitch": [
+          0.15356886471501313,
+          0.2865438336776982
+        ],
+        "tip_landmarks_usable": true
+      },
+      {
+        "id": "C12",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "expected": [
+          "J16",
+          "J20"
+        ],
+        "predicted": [
+          "J16",
+          "J20"
+        ],
+        "correct": true,
+        "pin_matches": 2,
+        "strong": false,
+        "rank_score": 0.6826186438503588,
+        "rank_margin": 0.11677005005991814,
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "seconds": 0.649,
+        "approx_tip_error_pitch": [
+          0.25149246375361256,
+          0.17132799129427526
+        ],
+        "tip_landmarks_usable": true
+      }
+    ]
+  }
+]

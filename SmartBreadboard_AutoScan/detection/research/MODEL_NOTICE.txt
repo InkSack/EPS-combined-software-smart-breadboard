@@ -1,0 +1,62 @@
+EPS Smart Breadboard Vision V5
+================================
+Original app code, including training scripts, provided under AGPL-3.0
+(see MODEL_LICENSE_AGPL-3.0.txt).
+
+DINOv2-small, Meta AI Research, Apache-2.0:
+https://huggingface.co/facebook/dinov2-small
+https://github.com/facebookresearch/dinov2
+ONNX conversion, ONNX Community:
+https://huggingface.co/onnx-community/dinov2-small
+https://huggingface.co/onnx-community/dinov2-small/resolve/main/onnx/model_quantized.onnx
+Redistributed quantized visual feature extractor; Apache 2.0 text is included.
+
+MobileNetV2: ONNX Model Zoo, Apache-2.0 (used in the model comparison and
+provided for optional training reproduction, not loaded by normal V4 scans).
+https://huggingface.co/onnxmodelzoo/mobilenetv2-12
+Modified exported graph to expose pooled features rather than ImageNet logits.
+
+CircuitCoach AI — JatheelMHD, AGPL-3.0 (location proposer, unmodified weights)
+https://huggingface.co/JatheelMHD/circuitcoach-yolo26n
+https://huggingface.co/JatheelMHD/circuitcoach-yolo26n/resolve/main/circuitcoach-yolo26n.onnx
+Original source and training/export scripts:
+https://github.com/Jatheel/circuitcoach-ai
+The V5 classifier does not use this model's predicted component labels.
+
+Training datasets:
+ElectroCom61: A Multiclass Dataset for Detection of Electronic Components,
+Sayeedi et al., Mendeley Data, v2, CC BY 4.0:
+https://data.mendeley.com/datasets/6scy6h8sjz/2
+https://doi.org/10.1016/j.dib.2025.111331
+https://www.kaggle.com/datasets/faiyazabdullah/electrocom61
+Electronic Parts, Olavo Mendes:
+https://www.kaggle.com/datasets/olavomendes/elec-dataset
+Additional curated examples:
+https://www.kaggle.com/datasets/julioazancort/basic-electronic-components
+https://www.kaggle.com/datasets/aryaminus/electronic-components
+Manifests identify selected supplementary training files. Raw datasets not included.
+examples/ folder contains CC-BY 4.0 ElectroCom61 photos (except as noted below), some cropped
+to a single labelled part (changes indicated in single_sample_sources.json).
+Original multi-object files:
+IMG20240417115151_jpg.rf.e827e8bde630deb8ac37341c11f8c46d.jpg (test_scene_1.jpg)
+IMG20240228130343_jpg.rf.246cd0f4b0d32ddcff7e4701ffb56889.jpg (test_scene_2.jpg)
+License https://creativecommons.org/licenses/by/4.0/
+All original photos remain attributed to dataset authors.
+single_led.jpg is from Electronic Parts, Olavo Mendes, CC0 according to
+the Kaggle dataset catalog; source path in single_sample_sources.json.
+Public Commons external evaluation photos are not redistributed;
+source attribution is recorded in models/external_stress_test.json.
+
+V5 additional sources:
+A Low-Resolution Used Electronic Parts Image Dataset for Sorting Application (Chand et al.), Data 2023, 8(1), 20.
+https://www.mdpi.com/2306-5729/8/1/20
+https://github.com/praneelchand10/Electronics-Parts-Dataset
+Repository states CC0; paper published CC BY 4.0. Photos attributed to original dataset authors. Used cropped colour images (classes 1, 2, 3) with sequence splits; images in photo atlas resized.
+
+ParsaVictor/pcb-component-classifier (MIT dataset card):
+https://huggingface.co/datasets/ParsaVictor/pcb-component-classifier
+SMD PCB crop photographs used only as unsupported/Other rejection examples.
+
+Wikimedia Commons curated supplementary photography: exact file URLs, crop coordinates and split in models/v5_curated_manifest.json. Raw images not redistributed except CC0 inductor atlas photographs, Retired electrician; exact attribution and modification record in research/inductor_photo_attribution.json. CC0 license: https://creativecommons.org/publicdomain/zero/1.0/
+
+Research contact sheets 01–04 are cropped/resized source photographs from ElectroCom61 (CC BY 4.0). Sheet 05 contains resized images from Electronics Parts Dataset. Source photo manifest identifies individual originals. Dataset images remain subject to their original licenses. Additional product archives are not redistributed.

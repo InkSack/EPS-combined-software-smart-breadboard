@@ -1,0 +1,8 @@
+# V5.3 development tests — 3 December 2026
+- Original V5.2 family-classifier and detector weights are unchanged. No user webcam data has been supplied.
+- Bundled smoke checks passed: blank image in 3 modes, six selected single-component example photos, and example multi-part scene.
+- Selected part mode: all six bundled example photos retained their expected labels when manually framed around the part. These examples are not independent accuracy tests.
+- Simulated fixed-paper reference: a synthetic silhouette and wire were localised, and an identical empty image produced no foreground region.
+- Headless camera/capture workflow tests passed (five camera connection tests and capture workflow). Physical Windows webcam/ESP32 and GUI behaviour not verified.
+- Development comparison: six existing annotated dataset scenes, artificially downscaled to 360px longest dimension, slightly blurred, dimmed and JPEG compressed (not physical webcam images and not an independent test of the pretrained detector). V5.2: 6 of 10 known annotated objects correctly accepted, 0 wrong accepted labels, 27 uncertain boxes. V5.3: 8 of 10 correctly accepted, 0 wrong accepted labels, 63 uncertain boxes. This small comparison suggests higher recall, but the extra unclassified proposals show significant clutter and remain a limitation. Uncertain boxes are not confirmed components. Counts use centre/overlap matching and include possible duplicates among the uncertain boxes. See v53_low_resolution_comparison.json for test details.
+- Next step: diagnose real user photographs with automatic versus manually selected crops, then train/validate on labelled real camera images, using a split grouped by physical component specimen rather than merely a new frame of the same part.

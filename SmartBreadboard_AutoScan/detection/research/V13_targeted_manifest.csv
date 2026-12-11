@@ -1,0 +1,458 @@
+class,group,origin,split
+Fuse,ceramic-cart,targeted new photo,train
+Fuse,ceramic-cart,targeted new photo degraded,train
+Fuse,ceramic-cart,targeted new photo degraded,train
+Fuse,ceramic-cart,targeted new photo degraded,train
+Fuse,glass-fuse,targeted new photo,train
+Fuse,glass-fuse,targeted new photo degraded,train
+Fuse,glass-fuse,targeted new photo degraded,train
+Fuse,glass-fuse,targeted new photo degraded,train
+Fuse,glass-standing,targeted new photo,test
+Fuse,glass-spring,targeted new photo,train
+Fuse,glass-spring,targeted new photo degraded,train
+Fuse,glass-spring,targeted new photo degraded,train
+Fuse,glass-spring,targeted new photo degraded,train
+LED,clear-blue,targeted new photo,train
+LED,clear-blue,targeted new photo degraded,train
+LED,clear-blue,targeted new photo degraded,train
+LED,clear-blue,targeted new photo degraded,train
+LED,clear-diode,targeted new photo,train
+LED,clear-diode,targeted new photo degraded,train
+LED,clear-diode,targeted new photo degraded,train
+LED,clear-diode,targeted new photo degraded,train
+LED,ir-led,targeted new photo,test
+LED,red-led,targeted new photo,train
+LED,red-led,targeted new photo degraded,train
+LED,red-led,targeted new photo degraded,train
+LED,red-led,targeted new photo degraded,train
+LED,rgb-light,targeted new photo,train
+LED,rgb-light,targeted new photo degraded,train
+LED,rgb-light,targeted new photo degraded,train
+LED,rgb-light,targeted new photo degraded,train
+LED,clear-led-upright,targeted new photo,train
+LED,clear-led-upright,targeted new photo degraded,train
+LED,clear-led-upright,targeted new photo degraded,train
+LED,clear-led-upright,targeted new photo degraded,train
+Ceramic capacitor,red-disc,targeted new photo,test
+Transistor / TO-92,bc-transistor,targeted new photo,train
+Transistor / TO-92,bc-transistor,targeted new photo degraded,train
+Transistor / TO-92,bc-transistor,targeted new photo degraded,train
+Transistor / TO-92,bc-transistor,targeted new photo degraded,train
+Transistor / TO-92,to92-multi,targeted new photo,train
+Transistor / TO-92,to92-multi,targeted new photo degraded,train
+Transistor / TO-92,to92-multi,targeted new photo degraded,train
+Transistor / TO-92,to92-multi,targeted new photo degraded,train
+Transistor / TO-92,to92-multi,targeted new photo,train
+Transistor / TO-92,to92-multi,targeted new photo degraded,train
+Transistor / TO-92,to92-multi,targeted new photo degraded,train
+Transistor / TO-92,to92-multi,targeted new photo degraded,train
+Transistor / TO-92,to92-multi,targeted new photo,train
+Transistor / TO-92,to92-multi,targeted new photo degraded,train
+Transistor / TO-92,to92-multi,targeted new photo degraded,train
+Transistor / TO-92,to92-multi,targeted new photo degraded,train
+Transistor / TO-92,to92-multi,targeted new photo,train
+Transistor / TO-92,to92-multi,targeted new photo degraded,train
+Transistor / TO-92,to92-multi,targeted new photo degraded,train
+Transistor / TO-92,to92-multi,targeted new photo degraded,train
+Transistor / TO-92,to92-legs,targeted new photo,test
+Transistor / TO-92,to92-variety,targeted new photo,train
+Transistor / TO-92,to92-variety,targeted new photo degraded,train
+Transistor / TO-92,to92-variety,targeted new photo degraded,train
+Transistor / TO-92,to92-variety,targeted new photo degraded,train
+Transistor / TO-92,to92-variety,targeted new photo,train
+Transistor / TO-92,to92-variety,targeted new photo degraded,train
+Transistor / TO-92,to92-variety,targeted new photo degraded,train
+Transistor / TO-92,to92-variety,targeted new photo degraded,train
+Transistor / TO-92,to92-variety,targeted new photo,train
+Transistor / TO-92,to92-variety,targeted new photo degraded,train
+Transistor / TO-92,to92-variety,targeted new photo degraded,train
+Transistor / TO-92,to92-variety,targeted new photo degraded,train
+Transistor / TO-92,to92-variety,targeted new photo,train
+Transistor / TO-92,to92-variety,targeted new photo degraded,train
+Transistor / TO-92,to92-variety,targeted new photo degraded,train
+Transistor / TO-92,to92-variety,targeted new photo degraded,train
+Transistor / TO-92,package-compare,targeted new photo,train
+Transistor / TO-92,package-compare,targeted new photo degraded,train
+Transistor / TO-92,package-compare,targeted new photo degraded,train
+Transistor / TO-92,package-compare,targeted new photo degraded,train
+Push button,tactile,targeted new photo,train
+Push button,tactile,targeted new photo degraded,train
+Push button,tactile,targeted new photo degraded,train
+Push button,tactile,targeted new photo degraded,train
+Push button,smd-tactile,targeted new photo,test
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_04,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real empty grid negatives,train
+Other,board_05,real rail negatives,train
+Other,board_05,real rail negatives,train
+Other,board_05,real rail negatives,train
+Other,board_05,real rail negatives,train
+Other,board_05,real rail negatives,train
+Other,board_05,real rail negatives,train
+Other,board_05,real rail negatives,train
+Other,board_05,real rail negatives,train
+Other,board_05,real rail negatives,train
+Other,board_05,real rail negatives,train
+Other,board_05,real rail negatives,train
+Other,board_05,real rail negatives,train
+Other,board_05,real rail negatives,train
+Other,board_05,real rail negatives,train
+Other,board_05,real rail negatives,train
+Other,board_05,real rail negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real empty grid negatives,train
+Other,board_08,real rail negatives,train
+Other,board_08,real rail negatives,train
+Other,board_08,real rail negatives,train
+Other,board_08,real rail negatives,train
+Other,board_08,real rail negatives,train
+Other,board_08,real rail negatives,train
+Other,board_08,real rail negatives,train
+Other,board_08,real rail negatives,train
+Other,board_08,real rail negatives,train
+Other,board_08,real rail negatives,train
+Other,board_08,real rail negatives,train
+Other,board_08,real rail negatives,train
+Other,board_08,real rail negatives,train
+Other,board_08,real rail negatives,train
+Other,board_08,real rail negatives,train
+Other,board_08,real rail negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real empty grid negatives,train
+Other,board_10,real rail negatives,train
+Other,board_10,real rail negatives,train
+Other,board_10,real rail negatives,train
+Other,board_10,real rail negatives,train
+Other,board_10,real rail negatives,train
+Other,board_10,real rail negatives,train
+Other,board_10,real rail negatives,train
+Other,board_10,real rail negatives,train
+Other,board_10,real rail negatives,train
+Other,board_10,real rail negatives,train
+Other,board_10,real rail negatives,train
+Other,board_10,real rail negatives,train
+Other,board_10,real rail negatives,train
+Other,board_10,real rail negatives,train
+Other,board_10,real rail negatives,train
+Other,board_10,real rail negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_12,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real empty grid negatives,train
+Other,board_14,real rail negatives,train
+Other,board_14,real rail negatives,train
+Other,board_14,real rail negatives,train
+Other,board_14,real rail negatives,train
+Other,board_14,real rail negatives,train
+Other,board_14,real rail negatives,train
+Other,board_14,real rail negatives,train
+Other,board_14,real rail negatives,train
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Other,board_16,real empty grid negatives,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_1K8,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_1K8,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_1K8,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_1K8,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_1K8,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_1K8,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_1K8,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_1K8,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_1K8,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_1K8,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_1K8,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_1K8,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_1K8,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_1K8,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_1K8,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_33R,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_33R,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_33R,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_33R,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_33R,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_33R,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_33R,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_33R,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_33R,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_33R,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_33R,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_33R,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_33R,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_33R,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_33R,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B4_820K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_1K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_1K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_1K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_1K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_1K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_1K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_1K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_1K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_1K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_1K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_1K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_1K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_1K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_1K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_1K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_300K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_300K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_300K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_300K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_300K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_300K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_300K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_300K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_300K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_300K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_300K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_300K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_300K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_300K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_300K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_51K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_51K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_51K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_51K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_51K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_51K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_51K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_51K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_51K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_51K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_51K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_51K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_51K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_51K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_51K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_68K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_68K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_68K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_68K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_68K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_68K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_68K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_68K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_68K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_68K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_68K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_68K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_68K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_68K,V12 heldout photo,test
+Resistor,ResiBee_resistors_dataset_cropped_80x32/B5_68K,V12 heldout photo,test
+Resistor,MME:IMG-_(17,V12 heldout photo,test
+Inductor,MME:IMG_65,V12 heldout photo,test
+Resistor,MME:IMG_65,V12 heldout photo,test
+Potentiometer,MME:IMG_65,V12 heldout photo,test
+Resistor,MME:IMG_65,V12 heldout photo,test
+Resistor,MME:IMG_65,V12 heldout photo,test
+Diode,MME:IMG_65,V12 heldout photo,test
+Inductor,MME:IMG_65,V12 heldout photo,test
+Inductor,MME:IMG_65,V12 heldout photo,test
+Inductor,MME:IMG_65,V12 heldout photo,test
+Resistor,MME:IMG_65,V12 heldout photo,test
+Diode,MME:IMG_65,V12 heldout photo,test
+Resistor,MME:IMG_65,V12 heldout photo,test
+Resistor,MME:IMG_65,V12 heldout photo,test
+Resistor,MME:IMG_65,V12 heldout photo,test
+Potentiometer,MME:IMG_65,V12 heldout photo,test
+Inductor,MME:IMG_65,V12 heldout photo,test
+Resistor,MME:IMG_65,V12 heldout photo,test
+Resistor,MME:IMG_65,V12 heldout photo,test
+Diode,MME:IMG_65,V12 heldout photo,test
+Resistor,MME:IMG_65,V12 heldout photo,test
+Resistor,MME:IMG_65,V12 heldout photo,test
+Inductor,MME:IMG_65,V12 heldout photo,test
+Inductor,MME:IMG_65,V12 heldout photo,test
+Inductor,MME:IMG_65,V12 heldout photo,test

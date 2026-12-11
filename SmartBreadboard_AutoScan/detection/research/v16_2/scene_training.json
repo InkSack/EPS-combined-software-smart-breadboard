@@ -1,0 +1,331 @@
+{
+  "training_proposals": 301,
+  "training_groups": [
+    "board_03.jpg",
+    "board_04.jpg",
+    "board_10.jpg",
+    "phone-development",
+    "simulated-scene-28100",
+    "simulated-scene-28101",
+    "simulated-scene-28102",
+    "simulated-scene-28103",
+    "simulated-scene-28104",
+    "simulated-scene-28105",
+    "simulated-scene-28108",
+    "simulated-scene-28109",
+    "simulated-scene-28110",
+    "simulated-scene-28111",
+    "simulated-scene-28113",
+    "simulated-scene-28114",
+    "simulated-scene-28115",
+    "simulated-scene-28116",
+    "simulated-scene-28117",
+    "simulated-scene-28118",
+    "simulated-scene-28120",
+    "simulated-scene-28121",
+    "simulated-scene-28122",
+    "simulated-scene-28123",
+    "simulated-scene-28125",
+    "simulated-scene-28126",
+    "simulated-scene-28127",
+    "simulated-scene-28128",
+    "simulated-scene-28129",
+    "simulated-scene-28130",
+    "simulated-scene-28131",
+    "simulated-scene-28132",
+    "simulated-scene-28133",
+    "simulated-scene-28134",
+    "simulated-scene-28135"
+  ],
+  "training_body_proposals": 76,
+  "test_proposals": 21,
+  "scene_labels": [
+    "Ceramic capacitor",
+    "DIP integrated circuit",
+    "Diode",
+    "Electrolytic capacitor",
+    "Fuse",
+    "LED",
+    "Resistor",
+    "Transistor / TO-92",
+    "Unspecified dipped component"
+  ],
+  "group_results": {
+    "board_03.jpg": {
+      "count": 39,
+      "positives": 9,
+      "selected": 9,
+      "selected_negatives": 0
+    },
+    "board_04.jpg": {
+      "count": 19,
+      "positives": 0,
+      "selected": 0,
+      "selected_negatives": 0
+    },
+    "board_10.jpg": {
+      "count": 4,
+      "positives": 0,
+      "selected": 0,
+      "selected_negatives": 0
+    },
+    "phone-development": {
+      "count": 190,
+      "positives": 36,
+      "selected": 36,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28100": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28101": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28102": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28103": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28104": {
+      "count": 2,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28105": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28108": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28109": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28110": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28111": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28113": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28114": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28115": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28116": {
+      "count": 3,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28117": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28118": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28120": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28121": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28122": {
+      "count": 3,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28123": {
+      "count": 8,
+      "positives": 2,
+      "selected": 2,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28125": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28126": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28127": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28128": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28129": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28130": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28131": {
+      "count": 2,
+      "positives": 0,
+      "selected": 0,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28132": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28133": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28134": {
+      "count": 3,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28135": {
+      "count": 4,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28137": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28138": {
+      "count": 1,
+      "positives": 1,
+      "selected": 0,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28139": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28140": {
+      "count": 3,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28141": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28142": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28143": {
+      "count": 2,
+      "positives": 0,
+      "selected": 0,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28144": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28145": {
+      "count": 5,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28146": {
+      "count": 4,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    },
+    "simulated-scene-28147": {
+      "count": 1,
+      "positives": 1,
+      "selected": 1,
+      "selected_negatives": 0
+    }
+  }
+}

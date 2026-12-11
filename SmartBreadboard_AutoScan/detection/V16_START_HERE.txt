@@ -1,0 +1,30 @@
+EPS SMART BREADBOARD — V16 COMPONENT PIN MAPPING
+------------------------------------------------
+Complete standalone package. Extract all files into a new directory.
+Keep existing working OV5640 firmware (protocol 4); no reflash needed.
+For fresh setup, use the included firmware and V15_START_HERE.txt / QUICK_START.txt.
+
+1. Double-click START_Windows.bat. Use Python 3.12 x64, not Python 3.15.
+2. Connect the XIAO camera, or Open image. Capture & Scan on a steady board.
+   Use full-resolution sharp images, diffuse lighting, board filling the frame.
+3. Press "V16 Grid & pins". Fit the correct board profile (17/30/63 columns
+   or custom). Check A1/J orientation against the actual board; use flip controls
+   or named anchors if needed. Confirm numbering.
+4. Click "Map component pins". Existing detector body boxes are imported.
+   Pin mapping begins automatically; wait for the result. No blank-board
+   reference or manual training is necessary.
+5. Select a component in the table. View the proposed hole IDs and lead traces.
+   Green = strong visual proposal (NOT verified electrical connection).
+   Amber = review candidate. Red = unresolved. Blue = human-reviewed selection.
+   Circles are proposed locations; squares indicate geometry-only DIP estimates.
+   "Geometry only" alternatives in the detail pane are not asserted positions.
+6. Correct a box if needed, choose a package override, then Analyse all
+   components. Select holes manually or explicitly review a proposal.
+7. Export JSON & PNG to save the evidence. It does not generate a schematic.
+
+To test mapping without the camera or neural runtime, use START_GRID.bat.
+Open demo/V16_axial_demo.png, choose the 17 or 30 column count indicated
+in V16_GUIDE.md, fit and confirm, then add the component body region manually.
+The V16 feature is an automatic geometry/vision mapper, not a new neural
+classifier. Models, recognition memory, autofocus and orientation are unchanged.
+See V16_GUIDE.md for research, benchmarks and known limitations.

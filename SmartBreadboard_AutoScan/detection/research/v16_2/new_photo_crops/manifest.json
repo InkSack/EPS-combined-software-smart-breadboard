@@ -1,0 +1,562 @@
+[
+  {
+    "file": "138_01_1.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (138).jpg",
+    "box": [
+      3148,
+      1541,
+      4092,
+      2412
+    ],
+    "source_class": 1,
+    "group": "MME-13",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_067.jpg",
+    "class_name": "Film capacitor",
+    "source_group": "MME-13",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "177_03_1.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (177).jpg",
+    "box": [
+      1134,
+      615,
+      2121,
+      1243
+    ],
+    "source_class": 1,
+    "group": "MME-17",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_079.jpg",
+    "class_name": "Film capacitor",
+    "source_group": "MME-17",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "139_15_1.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (139).jpg",
+    "box": [
+      374,
+      1667,
+      1409,
+      2640
+    ],
+    "source_class": 1,
+    "group": "MME-13",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_091.jpg",
+    "class_name": "Film capacitor",
+    "source_group": "MME-13",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "130_13_0.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (130).jpg",
+    "box": [
+      893,
+      1846,
+      1630,
+      2202
+    ],
+    "source_class": 0,
+    "group": "MME-13",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_107.jpg",
+    "class_name": "Film capacitor",
+    "source_group": "MME-13",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "180_15_1.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (180).jpg",
+    "box": [
+      923,
+      1721,
+      1695,
+      2739
+    ],
+    "source_class": 1,
+    "group": "MME-18",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_114.jpg",
+    "class_name": "Film capacitor",
+    "source_group": "MME-18",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "138_14_0.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (138).jpg",
+    "box": [
+      1749,
+      1268,
+      2542,
+      1677
+    ],
+    "source_class": 0,
+    "group": "MME-13",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_076.jpg",
+    "class_name": "LED",
+    "source_group": "MME-13",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "177_01_0.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (177).jpg",
+    "box": [
+      1038,
+      863,
+      1264,
+      1596
+    ],
+    "source_class": 0,
+    "group": "MME-17",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_077.jpg",
+    "class_name": "LED",
+    "source_group": "MME-17",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "198_01_0.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (198).jpg",
+    "box": [
+      1360,
+      1552,
+      1806,
+      2321
+    ],
+    "source_class": 0,
+    "group": "MME-19",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_093.jpg",
+    "class_name": "LED",
+    "source_group": "MME-19",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "198_10_1.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (198).jpg",
+    "box": [
+      1900,
+      1133,
+      2467,
+      1553
+    ],
+    "source_class": 1,
+    "group": "MME-19",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_096.jpg",
+    "class_name": "LED",
+    "source_group": "MME-19",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "180_08_0.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (180).jpg",
+    "box": [
+      1227,
+      889,
+      1426,
+      1708
+    ],
+    "source_class": 0,
+    "group": "MME-18",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_112.jpg",
+    "class_name": "LED",
+    "source_group": "MME-18",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "699_03_1.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (699).jpg",
+    "box": [
+      1748,
+      2325,
+      1961,
+      2855
+    ],
+    "source_class": 1,
+    "group": "MME-69",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_057.jpg",
+    "class_name": "Ceramic capacitor",
+    "source_group": "MME-69",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "138_04_1.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (138).jpg",
+    "box": [
+      2107,
+      372,
+      2364,
+      790
+    ],
+    "source_class": 1,
+    "group": "MME-13",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_069.jpg",
+    "class_name": "Ceramic capacitor",
+    "source_group": "MME-13",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "138_10_0.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (138).jpg",
+    "box": [
+      1905,
+      1609,
+      2347,
+      2094
+    ],
+    "source_class": 0,
+    "group": "MME-13",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_072.jpg",
+    "class_name": "Ceramic capacitor",
+    "source_group": "MME-13",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "138_11_1.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (138).jpg",
+    "box": [
+      2025,
+      1707,
+      2363,
+      2181
+    ],
+    "source_class": 1,
+    "group": "MME-13",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_073.jpg",
+    "class_name": "Ceramic capacitor",
+    "source_group": "MME-13",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "139_04_1.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (139).jpg",
+    "box": [
+      240,
+      1673,
+      410,
+      2291
+    ],
+    "source_class": 1,
+    "group": "MME-13",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_086.jpg",
+    "class_name": "Ceramic capacitor",
+    "source_group": "MME-13",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "177_04_2.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (177).jpg",
+    "box": [
+      825,
+      2041,
+      1140,
+      2548
+    ],
+    "source_class": 2,
+    "group": "MME-17",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_080.jpg",
+    "class_name": "Crystal / resonator",
+    "source_group": "MME-17",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "139_16_2.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (139).jpg",
+    "box": [
+      623,
+      3044,
+      1071,
+      3556
+    ],
+    "source_class": 2,
+    "group": "MME-13",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_092.jpg",
+    "class_name": "Crystal / resonator",
+    "source_group": "MME-13",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "130_04_2.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (130).jpg",
+    "box": [
+      1825,
+      1781,
+      2142,
+      2348
+    ],
+    "source_class": 2,
+    "group": "MME-13",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_101.jpg",
+    "class_name": "Crystal / resonator",
+    "source_group": "MME-13",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "177_15_0.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (177).jpg",
+    "box": [
+      1656,
+      1556,
+      2245,
+      2050
+    ],
+    "source_class": 0,
+    "group": "MME-17",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_083.jpg",
+    "class_name": "TO-220 semiconductor",
+    "source_group": "MME-17",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "198_05_2.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (198).jpg",
+    "box": [
+      2969,
+      1388,
+      3553,
+      2275
+    ],
+    "source_class": 2,
+    "group": "MME-19",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_094.jpg",
+    "class_name": "TO-220 semiconductor",
+    "source_group": "MME-19",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "180_00_2.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (180).jpg",
+    "box": [
+      1236,
+      2786,
+      1654,
+      3769
+    ],
+    "source_class": 2,
+    "group": "MME-18",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_109.jpg",
+    "class_name": "TO-220 semiconductor",
+    "source_group": "MME-18",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "697_03_2.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (697).jpg",
+    "box": [
+      1002,
+      92,
+      1683,
+      1138
+    ],
+    "source_class": 2,
+    "group": "MME-69",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_036.jpg",
+    "class_name": "Transistor / TO-92",
+    "source_group": "MME-69",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "138_00_7.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (138).jpg",
+    "box": [
+      1906,
+      882,
+      2387,
+      1507
+    ],
+    "source_class": 7,
+    "group": "MME-13",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_176.jpg",
+    "class_name": "Potentiometer",
+    "source_group": "MME-13",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "177_06_7.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (177).jpg",
+    "box": [
+      989,
+      3070,
+      1469,
+      3498
+    ],
+    "source_class": 7,
+    "group": "MME-17",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_178.jpg",
+    "class_name": "Potentiometer",
+    "source_group": "MME-17",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "139_12_7.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (139).jpg",
+    "box": [
+      1946,
+      2230,
+      2494,
+      2662
+    ],
+    "source_class": 7,
+    "group": "MME-13",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_185.jpg",
+    "class_name": "Potentiometer",
+    "source_group": "MME-13",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "198_04_7.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (198).jpg",
+    "box": [
+      2058,
+      1389,
+      2496,
+      1923
+    ],
+    "source_class": 7,
+    "group": "MME-19",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_188.jpg",
+    "class_name": "Potentiometer",
+    "source_group": "MME-19",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "130_08_7.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (130).jpg",
+    "box": [
+      917,
+      1739,
+      1544,
+      2381
+    ],
+    "source_class": 7,
+    "group": "MME-13",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_193.jpg",
+    "class_name": "Potentiometer",
+    "source_group": "MME-13",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  },
+  {
+    "file": "180_01_7.jpg",
+    "source_frame": "MMEWaste/01-rgb-images/01-Low dimness/IMG- (180).jpg",
+    "box": [
+      2197,
+      2745,
+      2776,
+      3252
+    ],
+    "source_class": 7,
+    "group": "MME-18",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.5281/zenodo.17239217",
+    "author": "Wanqi Ma and Yu Jiang",
+    "filename": "new_194.jpg",
+    "class_name": "Potentiometer",
+    "source_group": "MME-18",
+    "split": "train",
+    "note": "Previously unused crop; manually reviewed visible package. Capture sessions may overlap earlier images."
+  }
+]

@@ -1,0 +1,321 @@
+[
+  {
+    "file": "board_03.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Camilofigueroa",
+    "url": "https://commons.wikimedia.org/wiki/File:Circuito_en_malla.jpg",
+    "grid_valid": true,
+    "seconds_grid": 2.02,
+    "seconds_pin": 0.98,
+    "components": [
+      {
+        "id": "C1",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "proposed_sites": [
+          "A1",
+          "A7"
+        ],
+        "pin_evidence": [
+          {
+            "site": "A1",
+            "basis": "lead supported"
+          },
+          {
+            "site": "A7",
+            "basis": "geometry only"
+          }
+        ],
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "approx_visible_tips_px": [
+          [
+            126,
+            155
+          ],
+          [
+            338,
+            159
+          ]
+        ],
+        "nearest_grid_to_approx_tips": [
+          "B1",
+          "B6"
+        ],
+        "agrees_with_approx_tips": false
+      },
+      {
+        "id": "C2",
+        "label": "Resistor",
+        "status": "Unresolved",
+        "proposed_sites": [],
+        "pin_evidence": [],
+        "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review.",
+        "approx_visible_tips_px": [
+          [
+            337,
+            110
+          ],
+          [
+            540,
+            112
+          ]
+        ],
+        "nearest_grid_to_approx_tips": [
+          "A6",
+          "A11"
+        ],
+        "agrees_with_approx_tips": false
+      },
+      {
+        "id": "C3",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "proposed_sites": [
+          "A7",
+          "B16"
+        ],
+        "pin_evidence": [
+          {
+            "site": "A7",
+            "basis": "geometry only"
+          },
+          {
+            "site": "B16",
+            "basis": "geometry only"
+          }
+        ],
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection.",
+        "approx_visible_tips_px": [
+          [
+            550,
+            161
+          ],
+          [
+            738,
+            161
+          ]
+        ],
+        "nearest_grid_to_approx_tips": [
+          "B11",
+          "B15"
+        ],
+        "agrees_with_approx_tips": false
+      },
+      {
+        "id": "C4",
+        "label": "Resistor",
+        "status": "Strong proposal",
+        "proposed_sites": [
+          "C11",
+          "G11"
+        ],
+        "pin_evidence": [
+          {
+            "site": "C11",
+            "basis": "lead supported"
+          },
+          {
+            "site": "G11",
+            "basis": "lead supported"
+          }
+        ],
+        "reason": "Compatible package geometry, visible lead evidence and separated alternatives. Verify before use.",
+        "approx_visible_tips_px": [
+          [
+            551,
+            192
+          ],
+          [
+            560,
+            439
+          ]
+        ],
+        "nearest_grid_to_approx_tips": [
+          "C11",
+          "G11"
+        ],
+        "agrees_with_approx_tips": true
+      },
+      {
+        "id": "C5",
+        "label": "Resistor",
+        "status": "Strong proposal",
+        "proposed_sites": [
+          "D15",
+          "G15"
+        ],
+        "pin_evidence": [
+          {
+            "site": "D15",
+            "basis": "lead supported"
+          },
+          {
+            "site": "G15",
+            "basis": "lead supported"
+          }
+        ],
+        "reason": "Compatible package geometry, visible lead evidence and separated alternatives. Verify before use.",
+        "approx_visible_tips_px": [
+          [
+            731,
+            236
+          ],
+          [
+            735,
+            444
+          ]
+        ],
+        "nearest_grid_to_approx_tips": [
+          "D15",
+          "G15"
+        ],
+        "agrees_with_approx_tips": true
+      }
+    ],
+    "numbering": "Research-only image-relative orientation; no actual numbering assertion"
+  },
+  {
+    "file": "board_18.jpg",
+    "license": "CC0",
+    "artist": "01x07x2022000",
+    "url": "https://commons.wikimedia.org/wiki/File:ATMEGA88PA_%26_Breadboard.jpg",
+    "grid_valid": true,
+    "seconds_grid": 2.22,
+    "seconds_pin": 1.33,
+    "components": [
+      {
+        "id": "C1",
+        "label": "Resistor",
+        "status": "Unresolved",
+        "proposed_sites": [],
+        "pin_evidence": [],
+        "reason": "Body centre is outside mapped board."
+      },
+      {
+        "id": "C2",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "proposed_sites": [
+          "H16",
+          "D18"
+        ],
+        "pin_evidence": [
+          {
+            "site": "H16",
+            "basis": "geometry only"
+          },
+          {
+            "site": "D18",
+            "basis": "geometry only"
+          }
+        ],
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection."
+      },
+      {
+        "id": "C3",
+        "label": "Resistor",
+        "status": "Review candidate",
+        "proposed_sites": [
+          "H23",
+          "J19"
+        ],
+        "pin_evidence": [
+          {
+            "site": "H23",
+            "basis": "geometry only"
+          },
+          {
+            "site": "J19",
+            "basis": "geometry only"
+          }
+        ],
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection."
+      },
+      {
+        "id": "C4",
+        "label": "Resistor",
+        "status": "Unresolved",
+        "proposed_sites": [],
+        "pin_evidence": [],
+        "reason": "Body centre is outside mapped board."
+      },
+      {
+        "id": "C5",
+        "label": "DIP integrated circuit",
+        "status": "Unresolved",
+        "proposed_sites": [],
+        "pin_evidence": [],
+        "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review."
+      },
+      {
+        "id": "C6",
+        "label": "Crystal / resonator",
+        "status": "Unresolved",
+        "proposed_sites": [],
+        "pin_evidence": [],
+        "reason": "Package/pin count not reliable from class alone; manually select sites."
+      },
+      {
+        "id": "C7",
+        "label": "LED",
+        "status": "Unresolved",
+        "proposed_sites": [],
+        "pin_evidence": [],
+        "reason": "Body centre is outside mapped board."
+      },
+      {
+        "id": "C8",
+        "label": "Electrolytic capacitor",
+        "status": "Review candidate",
+        "proposed_sites": [
+          "E23",
+          "D23"
+        ],
+        "pin_evidence": [
+          {
+            "site": "E23",
+            "basis": "lead supported"
+          },
+          {
+            "site": "D23",
+            "basis": "lead supported"
+          }
+        ],
+        "reason": "Incomplete/ambiguous visual evidence, or provisional rail location. Do not infer a connection."
+      },
+      {
+        "id": "C9",
+        "label": "Electrolytic capacitor",
+        "status": "Unresolved",
+        "proposed_sites": [],
+        "pin_evidence": [],
+        "reason": "Body centre is outside mapped board."
+      },
+      {
+        "id": "C10",
+        "label": "Transistor / TO-92",
+        "status": "Unresolved",
+        "proposed_sites": [],
+        "pin_evidence": [],
+        "reason": "No complete package-consistent visible lead set. Hidden or bent pins need review."
+      }
+    ],
+    "numbering": "Research-only image-relative orientation; no actual numbering assertion"
+  },
+  {
+    "file": "board_11.jpg",
+    "license": "CC0",
+    "artist": "Retired electrician",
+    "url": "https://commons.wikimedia.org/wiki/File:GL5528_photoresistors_02.jpg",
+    "grid_valid": false,
+    "seconds_grid": 1.49
+  },
+  {
+    "file": "board_15.jpg",
+    "license": "CC0",
+    "artist": "Retired electrician",
+    "url": "https://commons.wikimedia.org/wiki/File:GL5528_photoresistors_01.jpg",
+    "grid_valid": false,
+    "seconds_grid": 1.55
+  }
+]

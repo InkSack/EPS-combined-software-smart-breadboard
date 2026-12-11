@@ -1,0 +1,251 @@
+{
+  "training_views": 5544,
+  "training_base": 3492,
+  "new_curated_real_crops": 28,
+  "test_views": 521,
+  "train_groups": 2353,
+  "classes": [
+    "7-segment display",
+    "Bridge rectifier",
+    "Ceramic capacitor",
+    "Crystal / resonator",
+    "DIP integrated circuit",
+    "DIP switch",
+    "Diode",
+    "Electrolytic capacitor",
+    "Film capacitor",
+    "Fuse",
+    "Inductor",
+    "LED",
+    "Photoresistor",
+    "Pin header",
+    "Potentiometer",
+    "Push button",
+    "Resistor",
+    "TO-220 semiconductor",
+    "Thermistor",
+    "Transistor / TO-92"
+  ],
+  "real": {
+    "n": 251,
+    "positive": 181,
+    "negative": 70,
+    "body_recall": 0.9779005524861878,
+    "background_reject": 0.8714285714285714,
+    "top1": 128,
+    "accepted": 104,
+    "accepted_correct": 103
+  },
+  "synthetic": {
+    "n": 270,
+    "positive": 170,
+    "negative": 100,
+    "body_recall": 0.9941176470588236,
+    "background_reject": 0.99,
+    "top1": 134,
+    "accepted": 35,
+    "accepted_correct": 35
+  },
+  "per_class": {
+    "7-segment display": {
+      "n": 0,
+      "positive": 0,
+      "negative": 0,
+      "body_recall": null,
+      "background_reject": null,
+      "top1": 0,
+      "accepted": 0,
+      "accepted_correct": 0
+    },
+    "Bridge rectifier": {
+      "n": 1,
+      "positive": 1,
+      "negative": 0,
+      "body_recall": 1.0,
+      "background_reject": null,
+      "top1": 0,
+      "accepted": 0,
+      "accepted_correct": 0
+    },
+    "Ceramic capacitor": {
+      "n": 2,
+      "positive": 2,
+      "negative": 0,
+      "body_recall": 0.5,
+      "background_reject": null,
+      "top1": 0,
+      "accepted": 0,
+      "accepted_correct": 0
+    },
+    "Crystal / resonator": {
+      "n": 4,
+      "positive": 4,
+      "negative": 0,
+      "body_recall": 1.0,
+      "background_reject": null,
+      "top1": 2,
+      "accepted": 0,
+      "accepted_correct": 0
+    },
+    "DIP integrated circuit": {
+      "n": 2,
+      "positive": 2,
+      "negative": 0,
+      "body_recall": 1.0,
+      "background_reject": null,
+      "top1": 0,
+      "accepted": 0,
+      "accepted_correct": 0
+    },
+    "DIP switch": {
+      "n": 1,
+      "positive": 1,
+      "negative": 0,
+      "body_recall": 1.0,
+      "background_reject": null,
+      "top1": 0,
+      "accepted": 0,
+      "accepted_correct": 0
+    },
+    "Diode": {
+      "n": 10,
+      "positive": 10,
+      "negative": 0,
+      "body_recall": 0.9,
+      "background_reject": null,
+      "top1": 1,
+      "accepted": 0,
+      "accepted_correct": 0
+    },
+    "Electrolytic capacitor": {
+      "n": 6,
+      "positive": 6,
+      "negative": 0,
+      "body_recall": 1.0,
+      "background_reject": null,
+      "top1": 1,
+      "accepted": 0,
+      "accepted_correct": 0
+    },
+    "Film capacitor": {
+      "n": 8,
+      "positive": 8,
+      "negative": 0,
+      "body_recall": 1.0,
+      "background_reject": null,
+      "top1": 6,
+      "accepted": 0,
+      "accepted_correct": 0
+    },
+    "Fuse": {
+      "n": 1,
+      "positive": 1,
+      "negative": 0,
+      "body_recall": 1.0,
+      "background_reject": null,
+      "top1": 0,
+      "accepted": 0,
+      "accepted_correct": 0
+    },
+    "Inductor": {
+      "n": 14,
+      "positive": 14,
+      "negative": 0,
+      "body_recall": 1.0,
+      "background_reject": null,
+      "top1": 12,
+      "accepted": 9,
+      "accepted_correct": 9
+    },
+    "LED": {
+      "n": 4,
+      "positive": 4,
+      "negative": 0,
+      "body_recall": 1.0,
+      "background_reject": null,
+      "top1": 2,
+      "accepted": 0,
+      "accepted_correct": 0
+    },
+    "Photoresistor": {
+      "n": 1,
+      "positive": 1,
+      "negative": 0,
+      "body_recall": 0.0,
+      "background_reject": null,
+      "top1": 0,
+      "accepted": 0,
+      "accepted_correct": 0
+    },
+    "Pin header": {
+      "n": 1,
+      "positive": 1,
+      "negative": 0,
+      "body_recall": 0.0,
+      "background_reject": null,
+      "top1": 1,
+      "accepted": 0,
+      "accepted_correct": 0
+    },
+    "Potentiometer": {
+      "n": 4,
+      "positive": 4,
+      "negative": 0,
+      "body_recall": 1.0,
+      "background_reject": null,
+      "top1": 1,
+      "accepted": 2,
+      "accepted_correct": 1
+    },
+    "Push button": {
+      "n": 2,
+      "positive": 2,
+      "negative": 0,
+      "body_recall": 1.0,
+      "background_reject": null,
+      "top1": 0,
+      "accepted": 0,
+      "accepted_correct": 0
+    },
+    "Resistor": {
+      "n": 109,
+      "positive": 109,
+      "negative": 0,
+      "body_recall": 1.0,
+      "background_reject": null,
+      "top1": 98,
+      "accepted": 93,
+      "accepted_correct": 93
+    },
+    "TO-220 semiconductor": {
+      "n": 7,
+      "positive": 7,
+      "negative": 0,
+      "body_recall": 1.0,
+      "background_reject": null,
+      "top1": 4,
+      "accepted": 0,
+      "accepted_correct": 0
+    },
+    "Thermistor": {
+      "n": 1,
+      "positive": 1,
+      "negative": 0,
+      "body_recall": 1.0,
+      "background_reject": null,
+      "top1": 0,
+      "accepted": 0,
+      "accepted_correct": 0
+    },
+    "Transistor / TO-92": {
+      "n": 3,
+      "positive": 3,
+      "negative": 0,
+      "body_recall": 1.0,
+      "background_reject": null,
+      "top1": 0,
+      "accepted": 0,
+      "accepted_correct": 0
+    }
+  }
+}

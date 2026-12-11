@@ -1,0 +1,80 @@
+{
+  "note": "Constructed synthetic grid with archived photo cutouts; not measured real-world accuracy.",
+  "known_placements": [
+    {
+      "file": "01_1-4_Resistor.png",
+      "expected": "Resistor",
+      "box": [
+        190,
+        100,
+        265,
+        150
+      ]
+    },
+    {
+      "file": "03_1-2_LED.png",
+      "expected": "LED",
+      "box": [
+        415,
+        140,
+        459,
+        206
+      ]
+    },
+    {
+      "file": "02_2-3_Capacitor.png",
+      "expected": "Capacitor (any subtype)",
+      "box": [
+        530,
+        310,
+        589,
+        405
+      ]
+    }
+  ],
+  "detections": [
+    {
+      "box": [
+        528,
+        308,
+        591,
+        407
+      ],
+      "candidate": "Electrolytic capacitor",
+      "accepted": "Electrolytic capacitor",
+      "score": 0.8553838729858398
+    },
+    {
+      "box": [
+        188,
+        98,
+        267,
+        152
+      ],
+      "candidate": "Resistor",
+      "accepted": null,
+      "score": 0.5118195414543152
+    },
+    {
+      "box": [
+        413,
+        138,
+        461,
+        208
+      ],
+      "candidate": "Potentiometer",
+      "accepted": null,
+      "score": 0.4937049150466919
+    }
+  ],
+  "blank_board_detections": 0,
+  "scan": {
+    "reason": "Compare proposals; shadows, leads and wires can be included.",
+    "fraction": 0.02462,
+    "shift": [
+      0,
+      0
+    ],
+    "threshold": 26
+  }
+}

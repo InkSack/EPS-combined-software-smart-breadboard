@@ -1,0 +1,48 @@
+{
+  "correct": 15,
+  "total": 31,
+  "top1": 0.4838709677419355,
+  "per_family": {
+    "Resistor": [
+      0,
+      3
+    ],
+    "Diode": [
+      0,
+      2
+    ],
+    "Inductor": [
+      0,
+      2
+    ],
+    "Capacitor": [
+      9,
+      10
+    ],
+    "LED": [
+      3,
+      4
+    ],
+    "Transistor": [
+      2,
+      3
+    ],
+    "TO-220 package": [
+      0,
+      2
+    ],
+    "IC": [
+      0,
+      2
+    ],
+    "Switch": [
+      1,
+      2
+    ],
+    "Potentiometer": [
+      0,
+      1
+    ]
+  },
+  "note": "Leave-original-photo-out among tiny approximate body crops from prior atlas. Not real XIAO or breadboard detection performance."
+}

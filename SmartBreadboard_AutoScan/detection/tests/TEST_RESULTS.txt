@@ -1,0 +1,17 @@
+EPS Smart Breadboard Complete V8 — 7 December 2026
+PASS: 14 Python unit tests (7 detector and 7 camera-control tests).
+PASS: syntax compilation of application, tests, training source.
+PASS: actual pretrained ONNX classifier via native Linux CPU runtime:
+      all 6 archived single-part example images correct; 0 blank-image labels.
+      Both multi-part scenes processed (4 and 7 accepted labels); no new
+      independent scene precision or recall was measured.
+PASS: constructed synthetic grid with 3 archived photographic cutouts:
+      3 localised regions, 1 accepted capacitor label, 2 uncertain
+      (resistor candidate and incorrect potentiometer candidate for LED).
+      Empty matching baseline yielded 0 regions.
+      The synthetic grid is a diagnostic, not a real XIAO benchmark.
+      See constructed_board_replay.json and neural_replay.json.
+Included firmware is unchanged from the previous live-controls sketch.
+Windows GUI, Arduino compilation/flash, actual USB device, and real camera
+performance have not been tested in this environment. No hardware or
+live-board accuracy claim is made.

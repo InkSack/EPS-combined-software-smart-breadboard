@@ -1,0 +1,9 @@
+............................
+----------------------------------------------------------------------
+Ran 28 tests in 5.368s
+
+OK
+
+Host-side automated tests, including mock serial protocol, actual in-memory image processing, tile coverage, memory persistence and sharp-frame selection.
+Actual model photo replay: research/V10_scene_replay.txt.
+Physical module, Arduino build/flash and Windows Tk GUI not tested here.

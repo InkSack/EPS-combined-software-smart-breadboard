@@ -1,0 +1,63 @@
+{
+  "Electrolytic capacitor": {
+    "file": "single_electrolytic_capacitor.jpg",
+    "original": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/test/images/IMG20240228125654_jpg.rf.9e9dbf556d80e21645e808b3edd44214.jpg",
+    "crop": [
+      334,
+      160,
+      498,
+      234
+    ],
+    "expected": "Electrolytic capacitor"
+  },
+  "Transistor / TO-92": {
+    "file": "single_transistor_to-92.jpg",
+    "original": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/test/images/IMG20240228125654_jpg.rf.9e9dbf556d80e21645e808b3edd44214.jpg",
+    "crop": [
+      462,
+      253,
+      528,
+      365
+    ],
+    "expected": "Transistor / TO-92"
+  },
+  "Diode": {
+    "file": "single_diode.jpg",
+    "original": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/test/images/IMG20240228125738_jpg.rf.e8861dac8b270929cd9704293911e417.jpg",
+    "crop": [
+      303,
+      446,
+      389,
+      515
+    ],
+    "expected": "Diode"
+  },
+  "Ceramic capacitor": {
+    "file": "single_ceramic_capacitor.jpg",
+    "original": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/test/images/IMG20240228130337_jpg.rf.18252d696bfe1f4e135697b056c2a65e.jpg",
+    "crop": [
+      385,
+      373,
+      440,
+      422
+    ],
+    "expected": "Ceramic capacitor"
+  },
+  "Resistor": {
+    "file": "single_resistor.jpg",
+    "original": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/test/images/IMG20240417115121_jpg.rf.07f8811136cb87a39dabc9f7bbfadd0f.jpg",
+    "crop": [
+      62,
+      306,
+      222,
+      465
+    ],
+    "expected": "Resistor"
+  },
+  "LED": {
+    "file": "single_led.jpg",
+    "original": "electronics_dataset/test_set/led/led (1).jpg",
+    "dataset": "Electronic Parts (Olavo Mendes, CC0 per Kaggle catalog)",
+    "expected": "LED"
+  }
+}

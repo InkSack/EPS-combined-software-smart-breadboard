@@ -1,0 +1,11 @@
+{
+  "description": "Illustrative coordinates ONLY; replace with actual image pixels and measured board dimensions. Use a measured board plane, e.g. known hole centers. Do not assume gap or power rail spacing.",
+  "width_mm": 80,
+  "height_mm": 50,
+  "fit_points": [
+    [130, 80, 0, 0], [1080, 65, 80, 0], [1050, 680, 80, 50], [115, 700, 0, 50]
+  ],
+  "check_points": [
+    [610, 380, 40, 25], [362, 230, 20, 12.5], [842, 545, 60, 37.5], [615, 690, 40, 50]
+  ]
+}

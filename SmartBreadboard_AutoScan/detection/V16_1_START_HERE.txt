@@ -1,0 +1,31 @@
+EPS SMART BREADBOARD — V16.1 | ADAPTIVE PIN TRACING
+==================================================
+This is a complete standalone release, not a patch. Extract the entire ZIP
+into a new folder. Existing working XIAO ESP32-S3 Sense/OV5640 protocol-4
+firmware does not need to be reflashed.
+
+1. Double-click START_Windows.bat. Use supported 64-bit Python (3.12 recommended).
+   If dependencies are missing, follow the setup prompt and QUICK_START.txt.
+2. Connect the camera, or open a full-resolution photo. Capture & Scan on
+   a stationary, evenly lit board. Fill the image with the breadboard.
+3. Click "V16.1 Grid & pins". Choose the correct 17/30/63/custom column profile.
+   Fit the lattice, verify the printed A–J/column numbering, and confirm it.
+4. Click "Map component pins". Wait for the multi-pass analysis to finish.
+   All imported component bodies are mapped in one background job.
+   No empty-board image and no manual training are required.
+5. Select a component to inspect its holes, traced leads, alternative sites,
+   local resolution and evidence. Green is a strong VISUAL proposal, not proof
+   of contact. Amber is ambiguous; red is unresolved. Blue is user-reviewed.
+   Solid path segments have visible line evidence; interrupted segments do not.
+6. Use "Analyse all components" after changing a body box or package override.
+   Correct any wrong location using "Select holes manually". Export JSON & PNG.
+
+OPTIONAL: If a pin is hidden, save an earlier photo with "Save full photo"
+before inserting a component. Without moving the board/camera, take the next
+photo and map again. In the pin workbench choose "Load earlier photo" and
+"Analyse all components". The earlier-image alignment is checked automatically.
+This is additional evidence, not compulsory or a way to see through objects.
+
+For the demo without camera / component-classifier runtime:
+launch START_GRID.bat and see V16_1_GUIDE.md. 
+Read research/v16_1/RESULTS.md for test scope, metrics, sources and limitations.

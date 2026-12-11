@@ -1,0 +1,16 @@
+{
+  "training_crops": 80,
+  "by_class": {
+    "Film capacitor": 26,
+    "Electrolytic capacitor": 8,
+    "Ceramic capacitor": 4,
+    "Diode": 11,
+    "Fuse": 25,
+    "LED": 6
+  },
+  "by_source": {
+    "MMEWaste reviewed capacitor package": 38,
+    "Commons manually reviewed": 42
+  },
+  "note": "Training only; grouped MME test rows excluded; Commons LED photos share an arrangement. Additional examples, not independent validation. Global head unchanged; lookalike specialists refitted."
+}

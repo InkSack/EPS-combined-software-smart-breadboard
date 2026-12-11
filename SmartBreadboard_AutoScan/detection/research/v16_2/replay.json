@@ -1,0 +1,302 @@
+[
+  {
+    "file": "phone_development.jpeg",
+    "source": "development",
+    "registered": true,
+    "columns": 63,
+    "terminal_candidates": 565,
+    "fit_residual": 0.0514,
+    "rail_rows": 4,
+    "rail_candidates": 174,
+    "proposals": 43,
+    "detections": [
+      {
+        "box": [
+          367,
+          314,
+          411,
+          355
+        ],
+        "label": "LED",
+        "candidate": "LED",
+        "score": 0.9137570023536682
+      },
+      {
+        "box": [
+          319,
+          355,
+          381,
+          416
+        ],
+        "label": "Electrolytic capacitor",
+        "candidate": "Electrolytic capacitor",
+        "score": 0.7856491543352604
+      },
+      {
+        "box": [
+          226,
+          400,
+          270,
+          456
+        ],
+        "label": "Electrolytic capacitor",
+        "candidate": "Electrolytic capacitor",
+        "score": 0.7805888410657644
+      },
+      {
+        "box": [
+          353,
+          481,
+          369,
+          513
+        ],
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "score": 0.8434980615973473
+      },
+      {
+        "box": [
+          314,
+          550,
+          326,
+          575
+        ],
+        "label": null,
+        "candidate": "Unspecified dipped component",
+        "score": 0.75
+      },
+      {
+        "box": [
+          241,
+          745,
+          324,
+          814
+        ],
+        "label": null,
+        "candidate": "Unspecified dipped component",
+        "score": 0.75
+      },
+      {
+        "box": [
+          393,
+          784,
+          446,
+          829
+        ],
+        "label": "LED",
+        "candidate": "LED",
+        "score": 0.7997418135404587
+      }
+    ],
+    "body_annotations": 7,
+    "hits": [
+      {
+        "label": "LED",
+        "detected": "LED",
+        "match": true,
+        "iou": 0.8732251521298174
+      },
+      {
+        "label": "Electrolytic capacitor",
+        "detected": "Electrolytic capacitor",
+        "match": true,
+        "iou": 0.5022877478393493
+      },
+      {
+        "label": "Electrolytic capacitor",
+        "detected": "Electrolytic capacitor",
+        "match": true,
+        "iou": 0.6818181818181818
+      },
+      {
+        "label": "Resistor",
+        "detected": "Resistor",
+        "match": true,
+        "iou": 0.8139904610492846
+      },
+      {
+        "label": "Unspecified dipped component",
+        "detected": null,
+        "match": false,
+        "iou": 0.625
+      },
+      {
+        "label": "Unspecified dipped component",
+        "detected": null,
+        "match": false,
+        "iou": 0.5950759559979046
+      },
+      {
+        "label": "LED",
+        "detected": "LED",
+        "match": true,
+        "iou": 0.5723270440251572
+      }
+    ],
+    "seconds": 6.04
+  },
+  {
+    "file": "board_03.jpg",
+    "source": "development",
+    "registered": true,
+    "columns": 17,
+    "terminal_candidates": 137,
+    "fit_residual": 0.097,
+    "rail_rows": 0,
+    "rail_candidates": 0,
+    "proposals": 45,
+    "detections": [
+      {
+        "box": [
+          360,
+          59,
+          530,
+          128
+        ],
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "score": 0.9711951076984405
+      },
+      {
+        "box": [
+          101,
+          109,
+          327,
+          176
+        ],
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "score": 0.9004208117723465
+      },
+      {
+        "box": [
+          559,
+          119,
+          726,
+          193
+        ],
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "score": 0.8676991432905197
+      },
+      {
+        "box": [
+          520,
+          239,
+          585,
+          406
+        ],
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "score": 0.9629050731658936
+      },
+      {
+        "box": [
+          700,
+          261,
+          807,
+          425
+        ],
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "score": 0.78392473757267
+      }
+    ],
+    "body_annotations": 5,
+    "hits": [
+      {
+        "label": "Resistor",
+        "detected": "Resistor",
+        "match": true,
+        "iou": 0.6022982432967904
+      },
+      {
+        "label": "Resistor",
+        "detected": "Resistor",
+        "match": true,
+        "iou": 0.7289002557544757
+      },
+      {
+        "label": "Resistor",
+        "detected": "Resistor",
+        "match": true,
+        "iou": 0.7256837675999352
+      },
+      {
+        "label": "Resistor",
+        "detected": "Resistor",
+        "match": true,
+        "iou": 0.8391144572913866
+      },
+      {
+        "label": "Resistor",
+        "detected": "Resistor",
+        "match": true,
+        "iou": 0.5211420104855254
+      }
+    ],
+    "seconds": 4.61
+  },
+  {
+    "file": "board_18.jpg",
+    "source": "previous holdout",
+    "registered": false
+  },
+  {
+    "file": "board_04.jpg",
+    "source": "development empty",
+    "registered": true,
+    "columns": 30,
+    "terminal_candidates": 253,
+    "fit_residual": 0.0172,
+    "rail_rows": 0,
+    "rail_candidates": 0,
+    "proposals": 19,
+    "detections": [],
+    "body_annotations": 0,
+    "hits": [],
+    "seconds": 4.55
+  },
+  {
+    "file": "board_08.jpg",
+    "source": "development empty",
+    "registered": true,
+    "columns": 63,
+    "terminal_candidates": 630,
+    "fit_residual": 0.0306,
+    "rail_rows": 4,
+    "rail_candidates": 200,
+    "proposals": 0,
+    "detections": [],
+    "body_annotations": 0,
+    "hits": [],
+    "seconds": 4.95
+  },
+  {
+    "file": "board_16.jpg",
+    "source": "previous holdout empty",
+    "registered": true,
+    "columns": 30,
+    "terminal_candidates": 257,
+    "fit_residual": 0.0185,
+    "rail_rows": 2,
+    "rail_candidates": 37,
+    "proposals": 33,
+    "detections": [
+      {
+        "box": [
+          978,
+          741,
+          1174,
+          822
+        ],
+        "label": null,
+        "candidate": "Electrolytic capacitor",
+        "score": 0.3933921564370394
+      }
+    ],
+    "body_annotations": 0,
+    "hits": [],
+    "seconds": 4.93
+  }
+]

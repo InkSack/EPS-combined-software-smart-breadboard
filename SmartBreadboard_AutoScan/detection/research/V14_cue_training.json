@@ -1,0 +1,374 @@
+{
+  "new_real_training_crops": 233,
+  "new_real_total_crops": 262,
+  "training_views": 2667,
+  "evaluation_views": 328,
+  "groups": [
+    {
+      "classes": [
+        "Diode",
+        "Fuse",
+        "Inductor",
+        "Resistor",
+        "Thermistor"
+      ],
+      "enabled": true,
+      "real_photo": {
+        "n": 167,
+        "old_shape_correct": 140,
+        "new_cue_correct": 141,
+        "evidence_eligible": 72,
+        "eligible_correct": 67
+      },
+      "simulated": {
+        "n": 25,
+        "old_shape_correct": 20,
+        "new_cue_correct": 18,
+        "evidence_eligible": 13,
+        "eligible_correct": 12
+      },
+      "per_class_real": {
+        "Diode": {
+          "n": 10,
+          "old_shape_correct": 3,
+          "new_cue_correct": 5,
+          "evidence_eligible": 1,
+          "eligible_correct": 0
+        },
+        "Fuse": {
+          "n": 1,
+          "old_shape_correct": 1,
+          "new_cue_correct": 0,
+          "evidence_eligible": 0,
+          "eligible_correct": 0
+        },
+        "Inductor": {
+          "n": 14,
+          "old_shape_correct": 11,
+          "new_cue_correct": 12,
+          "evidence_eligible": 7,
+          "eligible_correct": 7
+        },
+        "Resistor": {
+          "n": 141,
+          "old_shape_correct": 125,
+          "new_cue_correct": 124,
+          "evidence_eligible": 64,
+          "eligible_correct": 60
+        },
+        "Thermistor": {
+          "n": 1,
+          "old_shape_correct": 0,
+          "new_cue_correct": 0,
+          "evidence_eligible": 0,
+          "eligible_correct": 0
+        }
+      }
+    },
+    {
+      "classes": [
+        "Ceramic capacitor",
+        "Electrolytic capacitor",
+        "Film capacitor",
+        "LED",
+        "Photoresistor"
+      ],
+      "enabled": false,
+      "real_photo": {
+        "n": 21,
+        "old_shape_correct": 8,
+        "new_cue_correct": 6,
+        "evidence_eligible": 5,
+        "eligible_correct": 2
+      },
+      "simulated": {
+        "n": 25,
+        "old_shape_correct": 15,
+        "new_cue_correct": 13,
+        "evidence_eligible": 13,
+        "eligible_correct": 10
+      },
+      "per_class_real": {
+        "Ceramic capacitor": {
+          "n": 2,
+          "old_shape_correct": 0,
+          "new_cue_correct": 0,
+          "evidence_eligible": 1,
+          "eligible_correct": 0
+        },
+        "Electrolytic capacitor": {
+          "n": 6,
+          "old_shape_correct": 3,
+          "new_cue_correct": 2,
+          "evidence_eligible": 2,
+          "eligible_correct": 1
+        },
+        "Film capacitor": {
+          "n": 8,
+          "old_shape_correct": 4,
+          "new_cue_correct": 4,
+          "evidence_eligible": 1,
+          "eligible_correct": 1
+        },
+        "LED": {
+          "n": 4,
+          "old_shape_correct": 1,
+          "new_cue_correct": 0,
+          "evidence_eligible": 1,
+          "eligible_correct": 0
+        },
+        "Photoresistor": {
+          "n": 1,
+          "old_shape_correct": 0,
+          "new_cue_correct": 0,
+          "evidence_eligible": 0,
+          "eligible_correct": 0
+        }
+      }
+    },
+    {
+      "classes": [
+        "DIP integrated circuit",
+        "DIP switch",
+        "IC socket",
+        "Pin header",
+        "Resistor network"
+      ],
+      "enabled": false,
+      "real_photo": {
+        "n": 4,
+        "old_shape_correct": 3,
+        "new_cue_correct": 3,
+        "evidence_eligible": 4,
+        "eligible_correct": 3
+      },
+      "simulated": {
+        "n": 25,
+        "old_shape_correct": 19,
+        "new_cue_correct": 20,
+        "evidence_eligible": 21,
+        "eligible_correct": 18
+      },
+      "per_class_real": {
+        "DIP integrated circuit": {
+          "n": 2,
+          "old_shape_correct": 2,
+          "new_cue_correct": 2,
+          "evidence_eligible": 2,
+          "eligible_correct": 2
+        },
+        "DIP switch": {
+          "n": 1,
+          "old_shape_correct": 0,
+          "new_cue_correct": 0,
+          "evidence_eligible": 1,
+          "eligible_correct": 0
+        },
+        "IC socket": {
+          "n": 0,
+          "old_shape_correct": 0,
+          "new_cue_correct": 0,
+          "evidence_eligible": 0,
+          "eligible_correct": 0
+        },
+        "Pin header": {
+          "n": 1,
+          "old_shape_correct": 1,
+          "new_cue_correct": 1,
+          "evidence_eligible": 1,
+          "eligible_correct": 1
+        },
+        "Resistor network": {
+          "n": 0,
+          "old_shape_correct": 0,
+          "new_cue_correct": 0,
+          "evidence_eligible": 0,
+          "eligible_correct": 0
+        }
+      }
+    },
+    {
+      "classes": [
+        "Bridge rectifier",
+        "DIP integrated circuit",
+        "Diode",
+        "TO-220 semiconductor",
+        "Transistor / TO-92"
+      ],
+      "enabled": false,
+      "real_photo": {
+        "n": 23,
+        "old_shape_correct": 8,
+        "new_cue_correct": 13,
+        "evidence_eligible": 11,
+        "eligible_correct": 7
+      },
+      "simulated": {
+        "n": 25,
+        "old_shape_correct": 14,
+        "new_cue_correct": 15,
+        "evidence_eligible": 11,
+        "eligible_correct": 11
+      },
+      "per_class_real": {
+        "Bridge rectifier": {
+          "n": 1,
+          "old_shape_correct": 0,
+          "new_cue_correct": 0,
+          "evidence_eligible": 1,
+          "eligible_correct": 0
+        },
+        "DIP integrated circuit": {
+          "n": 2,
+          "old_shape_correct": 0,
+          "new_cue_correct": 2,
+          "evidence_eligible": 1,
+          "eligible_correct": 1
+        },
+        "Diode": {
+          "n": 10,
+          "old_shape_correct": 8,
+          "new_cue_correct": 6,
+          "evidence_eligible": 3,
+          "eligible_correct": 3
+        },
+        "TO-220 semiconductor": {
+          "n": 7,
+          "old_shape_correct": 0,
+          "new_cue_correct": 4,
+          "evidence_eligible": 5,
+          "eligible_correct": 3
+        },
+        "Transistor / TO-92": {
+          "n": 3,
+          "old_shape_correct": 0,
+          "new_cue_correct": 1,
+          "evidence_eligible": 1,
+          "eligible_correct": 0
+        }
+      }
+    },
+    {
+      "classes": [
+        "DIP switch",
+        "Pin header",
+        "Potentiometer",
+        "Push button",
+        "Rocker switch"
+      ],
+      "enabled": false,
+      "real_photo": {
+        "n": 8,
+        "old_shape_correct": 4,
+        "new_cue_correct": 6,
+        "evidence_eligible": 3,
+        "eligible_correct": 3
+      },
+      "simulated": {
+        "n": 25,
+        "old_shape_correct": 19,
+        "new_cue_correct": 22,
+        "evidence_eligible": 15,
+        "eligible_correct": 15
+      },
+      "per_class_real": {
+        "DIP switch": {
+          "n": 1,
+          "old_shape_correct": 0,
+          "new_cue_correct": 0,
+          "evidence_eligible": 0,
+          "eligible_correct": 0
+        },
+        "Pin header": {
+          "n": 1,
+          "old_shape_correct": 0,
+          "new_cue_correct": 0,
+          "evidence_eligible": 0,
+          "eligible_correct": 0
+        },
+        "Potentiometer": {
+          "n": 4,
+          "old_shape_correct": 3,
+          "new_cue_correct": 4,
+          "evidence_eligible": 3,
+          "eligible_correct": 3
+        },
+        "Push button": {
+          "n": 2,
+          "old_shape_correct": 1,
+          "new_cue_correct": 2,
+          "evidence_eligible": 0,
+          "eligible_correct": 0
+        },
+        "Rocker switch": {
+          "n": 0,
+          "old_shape_correct": 0,
+          "new_cue_correct": 0,
+          "evidence_eligible": 0,
+          "eligible_correct": 0
+        }
+      }
+    },
+    {
+      "classes": [
+        "Buzzer",
+        "Crystal / resonator",
+        "Electrolytic capacitor",
+        "Fuse",
+        "Inductor"
+      ],
+      "enabled": true,
+      "real_photo": {
+        "n": 25,
+        "old_shape_correct": 16,
+        "new_cue_correct": 17,
+        "evidence_eligible": 8,
+        "eligible_correct": 8
+      },
+      "simulated": {
+        "n": 25,
+        "old_shape_correct": 17,
+        "new_cue_correct": 20,
+        "evidence_eligible": 14,
+        "eligible_correct": 10
+      },
+      "per_class_real": {
+        "Buzzer": {
+          "n": 0,
+          "old_shape_correct": 0,
+          "new_cue_correct": 0,
+          "evidence_eligible": 0,
+          "eligible_correct": 0
+        },
+        "Crystal / resonator": {
+          "n": 4,
+          "old_shape_correct": 0,
+          "new_cue_correct": 1,
+          "evidence_eligible": 1,
+          "eligible_correct": 1
+        },
+        "Electrolytic capacitor": {
+          "n": 6,
+          "old_shape_correct": 4,
+          "new_cue_correct": 2,
+          "evidence_eligible": 1,
+          "eligible_correct": 1
+        },
+        "Fuse": {
+          "n": 1,
+          "old_shape_correct": 1,
+          "new_cue_correct": 1,
+          "evidence_eligible": 1,
+          "eligible_correct": 1
+        },
+        "Inductor": {
+          "n": 14,
+          "old_shape_correct": 11,
+          "new_cue_correct": 13,
+          "evidence_eligible": 5,
+          "eligible_correct": 5
+        }
+      }
+    }
+  ]
+}

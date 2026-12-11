@@ -1,0 +1,75 @@
+[
+  {
+    "file": "board_18.jpg",
+    "scale": 0.55,
+    "truth": 10,
+    "localized": 7,
+    "correct": 3,
+    "accepted": 6,
+    "review": 12,
+    "time_s": 137.2,
+    "matches": [
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.848
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.797
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.665
+      },
+      {
+        "truth": "Transistor / TO-92",
+        "label": null,
+        "candidate": "Inductor",
+        "iou": 0.528
+      },
+      {
+        "truth": "Electrolytic capacitor",
+        "label": null,
+        "candidate": "Electrolytic capacitor",
+        "iou": 0.357
+      },
+      {
+        "truth": "DIP integrated circuit",
+        "label": null,
+        "candidate": "Electrolytic capacitor",
+        "iou": 0.315
+      },
+      {
+        "truth": "LED",
+        "label": null,
+        "candidate": "Film capacitor",
+        "iou": 0.288
+      }
+    ],
+    "info": {
+      "reason": "Board-localized snapshot | Background estimated from snapshot (full-frame fallback) | 13 tiles | 320 candidate regions, 288 second-pass comparisons | 112 learned proposals | 513 adaptive rescans | grid scale ~10px (estimate). 1 low-priority review regions omitted.",
+      "board_map": {
+        "holes": 99,
+        "links": 152,
+        "rails": 0,
+        "gap_traces": 1,
+        "pitch": 9.7,
+        "angle": -3.5,
+        "quality": 0.842,
+        "reference": "No reference",
+        "valid": true
+      },
+      "structural_rejected": 1,
+      "pitch": 10,
+      "tiles": 13,
+      "proposals": 320,
+      "capped": true
+    }
+  }
+]

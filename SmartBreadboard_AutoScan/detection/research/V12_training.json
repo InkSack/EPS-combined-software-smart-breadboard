@@ -1,0 +1,169 @@
+{
+  "train_views": 2267,
+  "test_views": 290,
+  "rehearsal_vectors": 2442,
+  "source_counts": {
+    "ResiBee real": 780,
+    "MMEWaste real": 125,
+    "ElectroCom61 original-train replay": 552,
+    "simulated mounted": 920,
+    "simulated board negatives": 180
+  },
+  "train_by_source": {
+    "ResiBee real": 660,
+    "MMEWaste real": 100,
+    "ElectroCom61 original-train replay": 552,
+    "simulated mounted": 800,
+    "simulated board negatives": 155
+  },
+  "test_by_source": {
+    "MMEWaste real": {
+      "n": 25,
+      "v11_correct": 4,
+      "v12_correct": 13
+    },
+    "ResiBee real": {
+      "n": 120,
+      "v11_correct": 120,
+      "v12_correct": 120
+    },
+    "simulated board negatives": {
+      "n": 25,
+      "v11_correct": 25,
+      "v12_correct": 25
+    },
+    "simulated mounted": {
+      "n": 120,
+      "v11_correct": 97,
+      "v12_correct": 95
+    }
+  },
+  "test_by_class": {
+    "7-segment display": {
+      "n": 5,
+      "v11_correct": 5,
+      "v12_correct": 4
+    },
+    "Bridge rectifier": {
+      "n": 5,
+      "v11_correct": 5,
+      "v12_correct": 5
+    },
+    "Buzzer": {
+      "n": 5,
+      "v11_correct": 5,
+      "v12_correct": 5
+    },
+    "Ceramic capacitor": {
+      "n": 5,
+      "v11_correct": 3,
+      "v12_correct": 3
+    },
+    "Crystal / resonator": {
+      "n": 5,
+      "v11_correct": 5,
+      "v12_correct": 5
+    },
+    "DIP integrated circuit": {
+      "n": 5,
+      "v11_correct": 3,
+      "v12_correct": 3
+    },
+    "DIP switch": {
+      "n": 5,
+      "v11_correct": 3,
+      "v12_correct": 3
+    },
+    "Diode": {
+      "n": 8,
+      "v11_correct": 4,
+      "v12_correct": 5
+    },
+    "Electrolytic capacitor": {
+      "n": 5,
+      "v11_correct": 5,
+      "v12_correct": 5
+    },
+    "Film capacitor": {
+      "n": 5,
+      "v11_correct": 4,
+      "v12_correct": 4
+    },
+    "Fuse": {
+      "n": 5,
+      "v11_correct": 3,
+      "v12_correct": 3
+    },
+    "IC socket": {
+      "n": 5,
+      "v11_correct": 4,
+      "v12_correct": 4
+    },
+    "Inductor": {
+      "n": 13,
+      "v11_correct": 3,
+      "v12_correct": 7
+    },
+    "LED": {
+      "n": 5,
+      "v11_correct": 4,
+      "v12_correct": 3
+    },
+    "Other": {
+      "n": 25,
+      "v11_correct": 25,
+      "v12_correct": 25
+    },
+    "Photoresistor": {
+      "n": 5,
+      "v11_correct": 5,
+      "v12_correct": 5
+    },
+    "Pin header": {
+      "n": 5,
+      "v11_correct": 5,
+      "v12_correct": 5
+    },
+    "Potentiometer": {
+      "n": 7,
+      "v11_correct": 7,
+      "v12_correct": 7
+    },
+    "Push button": {
+      "n": 5,
+      "v11_correct": 5,
+      "v12_correct": 5
+    },
+    "Resistor": {
+      "n": 137,
+      "v11_correct": 125,
+      "v12_correct": 129
+    },
+    "Resistor network": {
+      "n": 5,
+      "v11_correct": 5,
+      "v12_correct": 4
+    },
+    "Rocker switch": {
+      "n": 5,
+      "v11_correct": 2,
+      "v12_correct": 2
+    },
+    "TO-220 semiconductor": {
+      "n": 5,
+      "v11_correct": 3,
+      "v12_correct": 4
+    },
+    "Thermistor": {
+      "n": 5,
+      "v11_correct": 4,
+      "v12_correct": 4
+    },
+    "Transistor / TO-92": {
+      "n": 5,
+      "v11_correct": 4,
+      "v12_correct": 4
+    }
+  },
+  "note": "Top-1 on held-out crops, not complete-board performance. ResiBee grouped by value/body folder; MMEWaste by filename block, physical specimen identity unavailable. Electro replay only original train split. Synthetic crops not real photos."
+}

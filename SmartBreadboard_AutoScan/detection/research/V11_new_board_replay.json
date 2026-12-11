@@ -1,0 +1,2268 @@
+[
+  {
+    "file": "board_03.jpg",
+    "scale": 1,
+    "truth": 5,
+    "localized": 4,
+    "correct": 4,
+    "accepted": 5,
+    "review": 66,
+    "time_s": 55.4,
+    "matches": [
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.788
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.457
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.407
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.316
+      }
+    ],
+    "boxes": [
+      [
+        [
+          380,
+          74,
+          459,
+          118
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          404,
+          82,
+          422,
+          98
+        ],
+        null,
+        "Photoresistor"
+      ],
+      [
+        [
+          483,
+          75,
+          507,
+          121
+        ],
+        null,
+        "Photoresistor"
+      ],
+      [
+        [
+          693,
+          78,
+          709,
+          96
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          134,
+          101,
+          232,
+          140
+        ],
+        null,
+        "Photoresistor"
+      ],
+      [
+        [
+          173,
+          110,
+          313,
+          181
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          276,
+          99,
+          316,
+          121
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          322,
+          100,
+          340,
+          118
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          350,
+          98,
+          379,
+          126
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          575,
+          100,
+          618,
+          142
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          617,
+          111,
+          741,
+          187
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          630,
+          114,
+          642,
+          132
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          107,
+          142,
+          126,
+          155
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          492,
+          139,
+          530,
+          176
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          537,
+          138,
+          573,
+          215
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          744,
+          132,
+          786,
+          177
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          106,
+          183,
+          125,
+          217
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          229,
+          221,
+          273,
+          263
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          623,
+          221,
+          658,
+          254
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          705,
+          230,
+          729,
+          278
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          709,
+          219,
+          748,
+          275
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          731,
+          232,
+          780,
+          300
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          495,
+          261,
+          533,
+          297
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          573,
+          261,
+          604,
+          297
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          668,
+          261,
+          717,
+          298
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          769,
+          255,
+          847,
+          381
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          105,
+          264,
+          142,
+          299
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          147,
+          264,
+          184,
+          298
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          191,
+          264,
+          227,
+          298
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          365,
+          264,
+          400,
+          297
+        ],
+        null,
+        "Transistor / TO-92"
+      ],
+      [
+        [
+          531,
+          266,
+          572,
+          294
+        ],
+        null,
+        "Photoresistor"
+      ],
+      [
+        [
+          709,
+          274,
+          750,
+          323
+        ],
+        null,
+        "Resistor"
+      ],
+      [
+        [
+          739,
+          265,
+          791,
+          298
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          201,
+          310,
+          338,
+          375
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          119,
+          312,
+          187,
+          367
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          703,
+          317,
+          778,
+          345
+        ],
+        null,
+        "Resistor"
+      ],
+      [
+        [
+          534,
+          339,
+          575,
+          370
+        ],
+        null,
+        "Photoresistor"
+      ],
+      [
+        [
+          708,
+          345,
+          757,
+          404
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          533,
+          383,
+          622,
+          447
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          189,
+          388,
+          227,
+          426
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          322,
+          386,
+          359,
+          424
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          496,
+          385,
+          534,
+          422
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          536,
+          404,
+          581,
+          464
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          627,
+          384,
+          665,
+          420
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          103,
+          431,
+          140,
+          469
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          278,
+          430,
+          316,
+          466
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          409,
+          428,
+          447,
+          466
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          454,
+          428,
+          491,
+          465
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          628,
+          422,
+          667,
+          465
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          674,
+          426,
+          711,
+          462
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          760,
+          425,
+          798,
+          461
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          278,
+          472,
+          316,
+          510
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          630,
+          469,
+          668,
+          506
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          323,
+          514,
+          360,
+          551
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          411,
+          514,
+          447,
+          538
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          633,
+          512,
+          667,
+          533
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          674,
+          511,
+          713,
+          549
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          457,
+          534,
+          543,
+          550
+        ],
+        null,
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          144,
+          559,
+          183,
+          578
+        ],
+        null,
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          189,
+          559,
+          210,
+          577
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          323,
+          557,
+          362,
+          580
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          323,
+          557,
+          452,
+          595
+        ],
+        null,
+        "Resistor"
+      ],
+      [
+        [
+          545,
+          555,
+          627,
+          592
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          721,
+          553,
+          760,
+          591
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          766,
+          553,
+          804,
+          590
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          104,
+          598,
+          136,
+          610
+        ],
+        null,
+        "Resistor"
+      ],
+      [
+        [
+          187,
+          595,
+          276,
+          633
+        ],
+        null,
+        "Resistor"
+      ],
+      [
+        [
+          142,
+          610,
+          218,
+          639
+        ],
+        null,
+        "Resistor"
+      ],
+      [
+        [
+          538,
+          625,
+          583,
+          635
+        ],
+        null,
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          297,
+          656,
+          330,
+          665
+        ],
+        null,
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          666,
+          652,
+          681,
+          662
+        ],
+        null,
+        "Bridge rectifier"
+      ]
+    ],
+    "info": {
+      "reason": "Background estimated from snapshot (full-frame fallback) | 51 tiles | 320 candidate regions, 289 second-pass comparisons | grid scale ~12px (estimate).",
+      "pitch": 12,
+      "tiles": 51,
+      "proposals": 320,
+      "capped": true
+    }
+  },
+  {
+    "file": "board_03.jpg",
+    "scale": 0.55,
+    "truth": 5,
+    "localized": 4,
+    "correct": 4,
+    "accepted": 8,
+    "review": 63,
+    "time_s": 64.8,
+    "matches": [
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.634
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.476
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.388
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.326
+      }
+    ],
+    "boxes": [
+      [
+        [
+          200,
+          29,
+          292,
+          74
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          58,
+          54,
+          174,
+          101
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          150,
+          52,
+          246,
+          122
+        ],
+        null,
+        "Resistor"
+      ],
+      [
+        [
+          150,
+          53,
+          174,
+          68
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          175,
+          53,
+          199,
+          75
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          191,
+          45,
+          207,
+          54
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          284,
+          45,
+          292,
+          54
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          290,
+          53,
+          314,
+          74
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          313,
+          50,
+          432,
+          98
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          327,
+          54,
+          336,
+          62
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          355,
+          42,
+          368,
+          51
+        ],
+        null,
+        "Resistor"
+      ],
+      [
+        [
+          364,
+          54,
+          372,
+          63
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          383,
+          52,
+          410,
+          86
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          412,
+          55,
+          430,
+          66
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          197,
+          57,
+          206,
+          67
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          359,
+          65,
+          395,
+          106
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          157,
+          77,
+          185,
+          101
+        ],
+        null,
+        "Inductor"
+      ],
+      [
+        [
+          178,
+          76,
+          198,
+          98
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          293,
+          76,
+          316,
+          99
+        ],
+        "Potentiometer",
+        "Potentiometer"
+      ],
+      [
+        [
+          338,
+          72,
+          357,
+          104
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          411,
+          76,
+          431,
+          94
+        ],
+        null,
+        "Transistor / TO-92"
+      ],
+      [
+        [
+          291,
+          97,
+          305,
+          121
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          103,
+          100,
+          127,
+          121
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          270,
+          98,
+          293,
+          120
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          294,
+          98,
+          321,
+          140
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          104,
+          122,
+          126,
+          144
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          128,
+          122,
+          150,
+          143
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          197,
+          121,
+          222,
+          144
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          270,
+          120,
+          293,
+          143
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          340,
+          119,
+          364,
+          142
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          437,
+          119,
+          458,
+          139
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          57,
+          145,
+          78,
+          165
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          200,
+          145,
+          221,
+          160
+        ],
+        null,
+        "Transistor / TO-92"
+      ],
+      [
+        [
+          222,
+          143,
+          246,
+          165
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          314,
+          143,
+          340,
+          165
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          407,
+          145,
+          430,
+          164
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          284,
+          161,
+          322,
+          190
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          391,
+          158,
+          412,
+          175
+        ],
+        null,
+        "Photoresistor"
+      ],
+      [
+        [
+          422,
+          166,
+          460,
+          208
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          65,
+          171,
+          102,
+          199
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          386,
+          172,
+          426,
+          192
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          293,
+          186,
+          315,
+          203
+        ],
+        null,
+        "Photoresistor"
+      ],
+      [
+        [
+          74,
+          198,
+          85,
+          206
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          390,
+          202,
+          415,
+          223
+        ],
+        null,
+        "Photoresistor"
+      ],
+      [
+        [
+          126,
+          212,
+          151,
+          235
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          294,
+          222,
+          320,
+          256
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          308,
+          211,
+          342,
+          233
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          368,
+          210,
+          403,
+          231
+        ],
+        null,
+        "Resistor"
+      ],
+      [
+        [
+          481,
+          210,
+          490,
+          219
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          56,
+          236,
+          78,
+          259
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          150,
+          234,
+          176,
+          259
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          175,
+          234,
+          200,
+          259
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          225,
+          235,
+          246,
+          257
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          247,
+          233,
+          272,
+          258
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          368,
+          232,
+          392,
+          257
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          403,
+          227,
+          418,
+          248
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          55,
+          260,
+          77,
+          282
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          152,
+          259,
+          174,
+          281
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          223,
+          257,
+          248,
+          282
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          272,
+          257,
+          296,
+          280
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          321,
+          257,
+          344,
+          280
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          418,
+          257,
+          440,
+          278
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          443,
+          256,
+          465,
+          278
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          104,
+          283,
+          126,
+          305
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          177,
+          282,
+          198,
+          304
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          201,
+          282,
+          223,
+          304
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          251,
+          282,
+          271,
+          295
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          395,
+          280,
+          417,
+          302
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          250,
+          305,
+          272,
+          320
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          371,
+          304,
+          394,
+          327
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          421,
+          304,
+          443,
+          326
+        ],
+        null,
+        "Rocker switch"
+      ]
+    ],
+    "info": {
+      "reason": "Background estimated from snapshot (full-frame fallback) | 16 tiles | 320 candidate regions, 308 second-pass comparisons | grid scale ~7px (estimate).",
+      "pitch": 7,
+      "tiles": 16,
+      "proposals": 320,
+      "capped": true
+    }
+  },
+  {
+    "file": "board_18.jpg",
+    "scale": 1,
+    "truth": 10,
+    "localized": 2,
+    "correct": 1,
+    "accepted": 15,
+    "review": 24,
+    "time_s": 32.2,
+    "matches": [
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.825
+      },
+      {
+        "truth": "Electrolytic capacitor",
+        "label": null,
+        "candidate": "Electrolytic capacitor",
+        "iou": 0.556
+      }
+    ],
+    "boxes": [
+      [
+        [
+          371,
+          176,
+          397,
+          215
+        ],
+        null,
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          577,
+          171,
+          658,
+          271
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          851,
+          165,
+          907,
+          223
+        ],
+        null,
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          517,
+          188,
+          547,
+          216
+        ],
+        null,
+        "Fuse"
+      ],
+      [
+        [
+          744,
+          231,
+          838,
+          307
+        ],
+        null,
+        "Electrolytic capacitor"
+      ],
+      [
+        [
+          694,
+          258,
+          764,
+          491
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          914,
+          266,
+          942,
+          328
+        ],
+        null,
+        "Resistor"
+      ],
+      [
+        [
+          625,
+          298,
+          689,
+          456
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          629,
+          297,
+          659,
+          323
+        ],
+        null,
+        "Film capacitor"
+      ],
+      [
+        [
+          753,
+          290,
+          772,
+          331
+        ],
+        null,
+        "Resistor"
+      ],
+      [
+        [
+          329,
+          345,
+          350,
+          365
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          344,
+          340,
+          372,
+          368
+        ],
+        null,
+        "Fuse"
+      ],
+      [
+        [
+          641,
+          335,
+          699,
+          371
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          740,
+          346,
+          761,
+          375
+        ],
+        null,
+        "Inductor"
+      ],
+      [
+        [
+          769,
+          350,
+          804,
+          377
+        ],
+        "Film capacitor",
+        "Film capacitor"
+      ],
+      [
+        [
+          888,
+          331,
+          916,
+          395
+        ],
+        null,
+        "Fuse"
+      ],
+      [
+        [
+          340,
+          365,
+          377,
+          402
+        ],
+        null,
+        "Fuse"
+      ],
+      [
+        [
+          506,
+          389,
+          526,
+          412
+        ],
+        null,
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          668,
+          389,
+          687,
+          408
+        ],
+        null,
+        "Thermistor"
+      ],
+      [
+        [
+          688,
+          364,
+          705,
+          381
+        ],
+        null,
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          725,
+          366,
+          755,
+          399
+        ],
+        null,
+        "Fuse"
+      ],
+      [
+        [
+          334,
+          407,
+          410,
+          424
+        ],
+        null,
+        "Resistor"
+      ],
+      [
+        [
+          735,
+          405,
+          755,
+          423
+        ],
+        null,
+        "Inductor"
+      ],
+      [
+        [
+          527,
+          467,
+          549,
+          488
+        ],
+        null,
+        "Potentiometer"
+      ],
+      [
+        [
+          528,
+          456,
+          547,
+          472
+        ],
+        "Transistor / TO-92",
+        "Transistor / TO-92"
+      ],
+      [
+        [
+          723,
+          433,
+          745,
+          456
+        ],
+        null,
+        "Inductor"
+      ],
+      [
+        [
+          680,
+          569,
+          703,
+          589
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          698,
+          558,
+          725,
+          577
+        ],
+        null,
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          699,
+          566,
+          730,
+          587
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          654,
+          601,
+          678,
+          615
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          708,
+          597,
+          737,
+          617
+        ],
+        null,
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          646,
+          630,
+          670,
+          647
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          751,
+          643,
+          773,
+          659
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          673,
+          711,
+          699,
+          728
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          729,
+          708,
+          759,
+          754
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          764,
+          737,
+          797,
+          751
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          799,
+          724,
+          828,
+          741
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          740,
+          817,
+          764,
+          835
+        ],
+        null,
+        "DIP integrated circuit"
+      ],
+      [
+        [
+          781,
+          903,
+          808,
+          922
+        ],
+        "DIP integrated circuit",
+        "DIP integrated circuit"
+      ]
+    ],
+    "info": {
+      "reason": "Background estimated from snapshot (grid support) | 46 tiles | 142 candidate regions, 123 second-pass comparisons | grid scale ~18px (estimate).",
+      "pitch": 18,
+      "tiles": 46,
+      "proposals": 142,
+      "capped": false
+    }
+  },
+  {
+    "file": "board_18.jpg",
+    "scale": 0.55,
+    "truth": 10,
+    "localized": 2,
+    "correct": 2,
+    "accepted": 8,
+    "review": 22,
+    "time_s": 43.9,
+    "matches": [
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.797
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.688
+      }
+    ],
+    "boxes": [
+      [
+        [
+          312,
+          57,
+          345,
+          126
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          247,
+          106,
+          269,
+          130
+        ],
+        null,
+        "Resistor network"
+      ],
+      [
+        [
+          335,
+          114,
+          347,
+          122
+        ],
+        null,
+        "Photoresistor"
+      ],
+      [
+        [
+          188,
+          128,
+          198,
+          139
+        ],
+        null,
+        "Photoresistor"
+      ],
+      [
+        [
+          342,
+          129,
+          360,
+          146
+        ],
+        null,
+        "Photoresistor"
+      ],
+      [
+        [
+          367,
+          126,
+          379,
+          136
+        ],
+        "Photoresistor",
+        "Photoresistor"
+      ],
+      [
+        [
+          369,
+          129,
+          384,
+          147
+        ],
+        null,
+        "Resistor"
+      ],
+      [
+        [
+          440,
+          135,
+          454,
+          146
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          503,
+          150,
+          515,
+          191
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          347,
+          163,
+          363,
+          183
+        ],
+        null,
+        "Film capacitor"
+      ],
+      [
+        [
+          404,
+          170,
+          421,
+          194
+        ],
+        "Ceramic capacitor",
+        "Ceramic capacitor"
+      ],
+      [
+        [
+          488,
+          162,
+          507,
+          210
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          188,
+          194,
+          198,
+          203
+        ],
+        null,
+        "Thermistor"
+      ],
+      [
+        [
+          229,
+          194,
+          240,
+          205
+        ],
+        null,
+        "Transistor / TO-92"
+      ],
+      [
+        [
+          343,
+          190,
+          381,
+          252
+        ],
+        null,
+        "Resistor"
+      ],
+      [
+        [
+          355,
+          185,
+          383,
+          202
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          397,
+          192,
+          416,
+          220
+        ],
+        null,
+        "Resistor"
+      ],
+      [
+        [
+          425,
+          193,
+          441,
+          205
+        ],
+        null,
+        "Film capacitor"
+      ],
+      [
+        [
+          518,
+          180,
+          527,
+          197
+        ],
+        null,
+        "Rocker switch"
+      ],
+      [
+        [
+          348,
+          214,
+          360,
+          229
+        ],
+        null,
+        "Ceramic capacitor"
+      ],
+      [
+        [
+          198,
+          224,
+          225,
+          233
+        ],
+        null,
+        "Resistor"
+      ],
+      [
+        [
+          285,
+          222,
+          294,
+          233
+        ],
+        null,
+        "Photoresistor"
+      ],
+      [
+        [
+          365,
+          232,
+          379,
+          253
+        ],
+        "Ceramic capacitor",
+        "Ceramic capacitor"
+      ],
+      [
+        [
+          387,
+          225,
+          404,
+          258
+        ],
+        null,
+        "Resistor"
+      ],
+      [
+        [
+          398,
+          223,
+          415,
+          253
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          290,
+          249,
+          303,
+          268
+        ],
+        null,
+        "Transistor / TO-92"
+      ],
+      [
+        [
+          132,
+          268,
+          214,
+          314
+        ],
+        null,
+        "Bridge rectifier"
+      ],
+      [
+        [
+          304,
+          275,
+          322,
+          309
+        ],
+        null,
+        "Ceramic capacitor"
+      ],
+      [
+        [
+          214,
+          292,
+          224,
+          302
+        ],
+        null,
+        "Photoresistor"
+      ],
+      [
+        [
+          411,
+          297,
+          434,
+          307
+        ],
+        "Resistor",
+        "Resistor"
+      ]
+    ],
+    "info": {
+      "reason": "Background estimated from snapshot (grid support) | 34 tiles | 206 candidate regions, 187 second-pass comparisons | grid scale ~10px (estimate).",
+      "pitch": 10,
+      "tiles": 34,
+      "proposals": 206,
+      "capped": false
+    }
+  }
+]

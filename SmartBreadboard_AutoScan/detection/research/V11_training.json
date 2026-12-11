@@ -1,0 +1,219 @@
+{
+  "train_views": 6724,
+  "validation_views": 1233,
+  "counts_by_source": {
+    "Chand original": 1734,
+    "Chand simulated": 291,
+    "Commons mounted": 87,
+    "Commons mounted simulated": 87,
+    "Commons original": 52,
+    "Commons original simulated": 52,
+    "prior atlas": 186,
+    "prior atlas simulated": 186,
+    "prior mounted": 81,
+    "prior mounted simulated": 81,
+    "synthetic mounted": 2400,
+    "synthetic mounted simulated": 2400,
+    "synthetic negative": 320
+  },
+  "new_reference_vectors": 2442,
+  "train_by_class": {
+    "Electrolytic capacitor": 800,
+    "Potentiometer": 772,
+    "TO-220 semiconductor": 762,
+    "Transistor / TO-92": 200,
+    "Resistor": 268,
+    "Other": 330,
+    "Photoresistor": 254,
+    "Diode": 198,
+    "Inductor": 182,
+    "Ceramic capacitor": 212,
+    "Film capacitor": 188,
+    "Thermistor": 180,
+    "DIP switch": 178,
+    "Pin header": 190,
+    "Bridge rectifier": 198,
+    "Fuse": 180,
+    "LED": 192,
+    "DIP integrated circuit": 190,
+    "Push button": 190,
+    "Rocker switch": 180,
+    "7-segment display": 180,
+    "Buzzer": 180,
+    "IC socket": 180,
+    "Crystal / resonator": 170,
+    "Resistor network": 170
+  },
+  "validation_by_source": {
+    "Chand original": {
+      "n": 300,
+      "v11_correct": 300,
+      "v10_common_n": 300,
+      "v10_common_correct": 287
+    },
+    "Chand simulated": {
+      "n": 51,
+      "v11_correct": 29,
+      "v10_common_n": 51,
+      "v10_common_correct": 21
+    },
+    "Commons mounted": {
+      "n": 20,
+      "v11_correct": 16,
+      "v10_common_n": 19,
+      "v10_common_correct": 16
+    },
+    "Commons mounted simulated": {
+      "n": 20,
+      "v11_correct": 15,
+      "v10_common_n": 19,
+      "v10_common_correct": 10
+    },
+    "Commons original": {
+      "n": 11,
+      "v11_correct": 7,
+      "v10_common_n": 10,
+      "v10_common_correct": 6
+    },
+    "Commons original simulated": {
+      "n": 11,
+      "v11_correct": 4,
+      "v10_common_n": 10,
+      "v10_common_correct": 2
+    },
+    "prior atlas": {
+      "n": 25,
+      "v11_correct": 19,
+      "v10_common_n": 25,
+      "v10_common_correct": 22
+    },
+    "prior atlas simulated": {
+      "n": 25,
+      "v11_correct": 8,
+      "v10_common_n": 25,
+      "v10_common_correct": 8
+    },
+    "synthetic mounted": {
+      "n": 360,
+      "v11_correct": 351,
+      "v10_common_n": 315,
+      "v10_common_correct": 211
+    },
+    "synthetic mounted simulated": {
+      "n": 360,
+      "v11_correct": 237,
+      "v10_common_n": 315,
+      "v10_common_correct": 137
+    },
+    "synthetic negative": {
+      "n": 50,
+      "v11_correct": 49,
+      "v10_common_n": 50,
+      "v10_common_correct": 48
+    }
+  },
+  "validation_by_class": {
+    "7-segment display": {
+      "n": 32,
+      "correct": 24
+    },
+    "Bridge rectifier": {
+      "n": 34,
+      "correct": 28
+    },
+    "Buzzer": {
+      "n": 32,
+      "correct": 32
+    },
+    "Ceramic capacitor": {
+      "n": 34,
+      "correct": 25
+    },
+    "Crystal / resonator": {
+      "n": 32,
+      "correct": 26
+    },
+    "DIP integrated circuit": {
+      "n": 34,
+      "correct": 28
+    },
+    "DIP switch": {
+      "n": 32,
+      "correct": 25
+    },
+    "Diode": {
+      "n": 36,
+      "correct": 30
+    },
+    "Electrolytic capacitor": {
+      "n": 155,
+      "correct": 131
+    },
+    "Film capacitor": {
+      "n": 36,
+      "correct": 28
+    },
+    "Fuse": {
+      "n": 32,
+      "correct": 23
+    },
+    "IC socket": {
+      "n": 32,
+      "correct": 28
+    },
+    "Inductor": {
+      "n": 34,
+      "correct": 21
+    },
+    "LED": {
+      "n": 34,
+      "correct": 23
+    },
+    "Other": {
+      "n": 60,
+      "correct": 59
+    },
+    "Photoresistor": {
+      "n": 34,
+      "correct": 27
+    },
+    "Pin header": {
+      "n": 34,
+      "correct": 31
+    },
+    "Potentiometer": {
+      "n": 151,
+      "correct": 140
+    },
+    "Push button": {
+      "n": 34,
+      "correct": 27
+    },
+    "Resistor": {
+      "n": 50,
+      "correct": 43
+    },
+    "Resistor network": {
+      "n": 30,
+      "correct": 28
+    },
+    "Rocker switch": {
+      "n": 32,
+      "correct": 25
+    },
+    "TO-220 semiconductor": {
+      "n": 149,
+      "correct": 136
+    },
+    "Thermistor": {
+      "n": 36,
+      "correct": 19
+    },
+    "Transistor / TO-92": {
+      "n": 34,
+      "correct": 28
+    }
+  },
+  "note": "Crop top-1, not detection recall. Chand split by contiguous view blocks, not independent specimen; reused atlas and synthetic views not real camera evidence.",
+  "validation_objectness_accuracy": 0.9902676399026764
+}

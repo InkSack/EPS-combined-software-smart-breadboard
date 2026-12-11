@@ -1,0 +1,170 @@
+{
+  "training_views": 977,
+  "heldout_views": 255,
+  "rehearsal_feature_vectors": 4789,
+  "new_real_photo_crops": 30,
+  "new_source_files": 21,
+  "new_photo_training_crops": 22,
+  "source_counts": {
+    "new attributed photos": 30,
+    "new attributed photos degraded": 66,
+    "V12 heldout photo": 145,
+    "V12 real replay": 90,
+    "V12 real replay degraded": 90,
+    "existing mounted photo replay": 67,
+    "existing mounted photo replay degraded": 67,
+    "mounted wider context": 67,
+    "new dense simulated mounted": 400,
+    "new simulated board negatives": 210
+  },
+  "class_results": {
+    "7-segment display": {
+      "n": 3,
+      "v12_correct": 2,
+      "v13_correct": 2
+    },
+    "Bridge rectifier": {
+      "n": 3,
+      "v12_correct": 2,
+      "v13_correct": 2
+    },
+    "Buzzer": {
+      "n": 3,
+      "v12_correct": 2,
+      "v13_correct": 2
+    },
+    "Ceramic capacitor": {
+      "n": 3,
+      "v12_correct": 1,
+      "v13_correct": 1
+    },
+    "Crystal / resonator": {
+      "n": 3,
+      "v12_correct": 1,
+      "v13_correct": 1
+    },
+    "DIP integrated circuit": {
+      "n": 3,
+      "v12_correct": 2,
+      "v13_correct": 2
+    },
+    "DIP switch": {
+      "n": 3,
+      "v12_correct": 0,
+      "v13_correct": 0
+    },
+    "Diode": {
+      "n": 9,
+      "v12_correct": 5,
+      "v13_correct": 5
+    },
+    "Electrolytic capacitor": {
+      "n": 5,
+      "v12_correct": 5,
+      "v13_correct": 5
+    },
+    "Film capacitor": {
+      "n": 5,
+      "v12_correct": 4,
+      "v13_correct": 3
+    },
+    "Fuse": {
+      "n": 3,
+      "v12_correct": 1,
+      "v13_correct": 1
+    },
+    "IC socket": {
+      "n": 3,
+      "v12_correct": 3,
+      "v13_correct": 3
+    },
+    "Inductor": {
+      "n": 11,
+      "v12_correct": 4,
+      "v13_correct": 6
+    },
+    "LED": {
+      "n": 4,
+      "v12_correct": 0,
+      "v13_correct": 0
+    },
+    "Other": {
+      "n": 30,
+      "v12_correct": 30,
+      "v13_correct": 30
+    },
+    "Photoresistor": {
+      "n": 3,
+      "v12_correct": 3,
+      "v13_correct": 3
+    },
+    "Pin header": {
+      "n": 3,
+      "v12_correct": 2,
+      "v13_correct": 2
+    },
+    "Potentiometer": {
+      "n": 5,
+      "v12_correct": 3,
+      "v13_correct": 4
+    },
+    "Push button": {
+      "n": 3,
+      "v12_correct": 2,
+      "v13_correct": 2
+    },
+    "Resistor": {
+      "n": 135,
+      "v12_correct": 126,
+      "v13_correct": 127
+    },
+    "Resistor network": {
+      "n": 3,
+      "v12_correct": 3,
+      "v13_correct": 3
+    },
+    "Rocker switch": {
+      "n": 3,
+      "v12_correct": 2,
+      "v13_correct": 2
+    },
+    "TO-220 semiconductor": {
+      "n": 3,
+      "v12_correct": 1,
+      "v13_correct": 1
+    },
+    "Thermistor": {
+      "n": 3,
+      "v12_correct": 2,
+      "v13_correct": 2
+    },
+    "Transistor / TO-92": {
+      "n": 3,
+      "v12_correct": 1,
+      "v13_correct": 1
+    }
+  },
+  "source_results": {
+    "V12 heldout photo": {
+      "n": 145,
+      "v12_correct": 131,
+      "v13_correct": 134
+    },
+    "new attributed photos": {
+      "n": 8,
+      "v12_correct": 5,
+      "v13_correct": 5
+    },
+    "new dense simulated mounted": {
+      "n": 72,
+      "v12_correct": 41,
+      "v13_correct": 41
+    },
+    "new simulated board negatives": {
+      "n": 30,
+      "v12_correct": 30,
+      "v13_correct": 30
+    }
+  },
+  "decision": "Promoted context-adaptation head"
+}

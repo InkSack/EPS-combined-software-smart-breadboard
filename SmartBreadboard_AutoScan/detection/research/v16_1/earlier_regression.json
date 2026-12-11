@@ -1,0 +1,514 @@
+[
+  {
+    "seed": 27000,
+    "kind": "axial",
+    "stress": "normal",
+    "truth": [
+      "A12",
+      "E11"
+    ],
+    "single": [
+      "E11",
+      "A12"
+    ],
+    "single_exact": true,
+    "paired": [
+      "E11",
+      "A12"
+    ],
+    "paired_exact": true,
+    "paired_status": "Review candidate",
+    "alignment": {
+      "alignment_correlation": 0.9983581477520934,
+      "shift_pitch": 9.679495512197415e-05,
+      "rotation_degrees": 0.00018090177223589236,
+      "median_change": 0.03173543140292168,
+      "source": "User-selected earlier snapshot; no automatic electrical assertion."
+    }
+  },
+  {
+    "seed": 27001,
+    "kind": "radial",
+    "stress": "normal",
+    "truth": [
+      "G11",
+      "G12"
+    ],
+    "single": [
+      "G12",
+      "G11"
+    ],
+    "single_exact": true,
+    "paired": [
+      "G12",
+      "G11"
+    ],
+    "paired_exact": true,
+    "paired_status": "Review candidate",
+    "alignment": {
+      "alignment_correlation": 0.9992124876118192,
+      "shift_pitch": 5.269161192700267e-05,
+      "rotation_degrees": 0.00010866291524618095,
+      "median_change": 0.006911074509844184,
+      "source": "User-selected earlier snapshot; no automatic electrical assertion."
+    }
+  },
+  {
+    "seed": 27002,
+    "kind": "triple",
+    "stress": "normal",
+    "truth": [
+      "B9",
+      "B10",
+      "B11"
+    ],
+    "single": [
+      "B11",
+      "B10",
+      "B9"
+    ],
+    "single_exact": true,
+    "paired": [
+      "B10",
+      "B11",
+      "B9"
+    ],
+    "paired_exact": true,
+    "paired_status": "Review candidate",
+    "alignment": {
+      "alignment_correlation": 0.8564926004681263,
+      "shift_pitch": 0.0010593502471844356,
+      "rotation_degrees": 0.002792776973221605,
+      "median_change": 0.023610487580299377,
+      "source": "User-selected earlier snapshot; no automatic electrical assertion."
+    }
+  },
+  {
+    "seed": 27003,
+    "kind": "dip",
+    "stress": "normal",
+    "truth": [
+      "E8",
+      "E9",
+      "E10",
+      "E11",
+      "E12",
+      "F8",
+      "F9",
+      "F10",
+      "F11",
+      "F12"
+    ],
+    "single": [],
+    "single_exact": false,
+    "paired": [],
+    "paired_exact": false,
+    "paired_status": "Unresolved",
+    "alignment": {
+      "alignment_correlation": 0.8745086111304106,
+      "shift_pitch": 0.003499347406129042,
+      "rotation_degrees": 0.005740801928467152,
+      "median_change": 0.02823167946189642,
+      "source": "User-selected earlier snapshot; no automatic electrical assertion."
+    }
+  },
+  {
+    "seed": 27004,
+    "kind": "axial",
+    "stress": "bent",
+    "truth": [
+      "H4",
+      "H10"
+    ],
+    "single": [
+      "H9",
+      "H4"
+    ],
+    "single_exact": false,
+    "paired": [
+      "H10",
+      "H4"
+    ],
+    "paired_exact": true,
+    "paired_status": "Review candidate",
+    "alignment": {
+      "alignment_correlation": 0.9907268857730912,
+      "shift_pitch": 0.0005943896636987726,
+      "rotation_degrees": 0.0018776481428647636,
+      "median_change": 0.026694364845752716,
+      "source": "User-selected earlier snapshot; no automatic electrical assertion."
+    }
+  },
+  {
+    "seed": 27005,
+    "kind": "radial",
+    "stress": "bent",
+    "truth": [
+      "B14",
+      "C14"
+    ],
+    "single": [
+      "C14",
+      "B14"
+    ],
+    "single_exact": true,
+    "paired": [
+      "B14",
+      "C14"
+    ],
+    "paired_exact": true,
+    "paired_status": "Strong proposal",
+    "alignment": {
+      "alignment_correlation": 0.9948753670889637,
+      "shift_pitch": 0.0016581619468828042,
+      "rotation_degrees": 0.004236013370498822,
+      "median_change": 0.01136601809412241,
+      "source": "User-selected earlier snapshot; no automatic electrical assertion."
+    }
+  },
+  {
+    "seed": 27006,
+    "kind": "triple",
+    "stress": "bent",
+    "truth": [
+      "C9",
+      "C10",
+      "C11"
+    ],
+    "single": [
+      "C11",
+      "C9",
+      "C10"
+    ],
+    "single_exact": true,
+    "paired": [
+      "C11",
+      "C9",
+      "C10"
+    ],
+    "paired_exact": true,
+    "paired_status": "Review candidate",
+    "alignment": {
+      "alignment_correlation": 0.9993022735727556,
+      "shift_pitch": 9.568772899607818e-05,
+      "rotation_degrees": 0.00014796676597699282,
+      "median_change": 0.006717704702168703,
+      "source": "User-selected earlier snapshot; no automatic electrical assertion."
+    }
+  },
+  {
+    "seed": 27007,
+    "kind": "dip",
+    "stress": "bent",
+    "truth": [
+      "E5",
+      "E6",
+      "E7",
+      "E8",
+      "E9",
+      "E10",
+      "F5",
+      "F6",
+      "F7",
+      "F8",
+      "F9",
+      "F10"
+    ],
+    "single": [
+      "E5",
+      "E6",
+      "E7",
+      "E8",
+      "E9",
+      "E10",
+      "F5",
+      "F6",
+      "F7",
+      "F8",
+      "F9",
+      "F10"
+    ],
+    "single_exact": true,
+    "paired": [
+      "E5",
+      "E6",
+      "E7",
+      "E8",
+      "E9",
+      "E10",
+      "F5",
+      "F6",
+      "F7",
+      "F8",
+      "F9",
+      "F10"
+    ],
+    "paired_exact": true,
+    "paired_status": "Review candidate",
+    "alignment": {
+      "alignment_correlation": 0.9931110411687782,
+      "shift_pitch": 0.0004158794181421399,
+      "rotation_degrees": 0.0009935466682759778,
+      "median_change": 0.006995902629569173,
+      "source": "User-selected earlier snapshot; no automatic electrical assertion."
+    }
+  },
+  {
+    "seed": 27008,
+    "kind": "axial",
+    "stress": "clutter",
+    "truth": [
+      "D6",
+      "E11"
+    ],
+    "single": [
+      "D6",
+      "E11"
+    ],
+    "single_exact": true,
+    "paired": [
+      "D6",
+      "E11"
+    ],
+    "paired_exact": true,
+    "paired_status": "Review candidate",
+    "alignment": {
+      "alignment_correlation": 0.9087999096634385,
+      "shift_pitch": 0.003371973211566607,
+      "rotation_degrees": 0.004724592009672908,
+      "median_change": 0.02915770374238491,
+      "source": "User-selected earlier snapshot; no automatic electrical assertion."
+    }
+  },
+  {
+    "seed": 27009,
+    "kind": "radial",
+    "stress": "clutter",
+    "truth": [
+      "C25",
+      "C26"
+    ],
+    "single": [
+      "C26",
+      "C25"
+    ],
+    "single_exact": true,
+    "rejected": "Earlier image alignment is ambiguous. Keep camera fixed and use a fresh previous photograph."
+  },
+  {
+    "seed": 27010,
+    "kind": "triple",
+    "stress": "clutter",
+    "truth": [
+      "A14",
+      "B14",
+      "C14"
+    ],
+    "single": [
+      "B14",
+      "C14",
+      "A14"
+    ],
+    "single_exact": true,
+    "paired": [
+      "B14",
+      "C14",
+      "A14"
+    ],
+    "paired_exact": true,
+    "paired_status": "Review candidate",
+    "alignment": {
+      "alignment_correlation": 0.9964480044940252,
+      "shift_pitch": 0.0004236434663956364,
+      "rotation_degrees": 0.0011088927176854746,
+      "median_change": 0.004645980428904295,
+      "source": "User-selected earlier snapshot; no automatic electrical assertion."
+    }
+  },
+  {
+    "seed": 27011,
+    "kind": "dip",
+    "stress": "clutter",
+    "truth": [
+      "E5",
+      "E6",
+      "E7",
+      "E8",
+      "E9",
+      "E10",
+      "E11",
+      "E12",
+      "F5",
+      "F6",
+      "F7",
+      "F8",
+      "F9",
+      "F10",
+      "F11",
+      "F12"
+    ],
+    "single": [
+      "E5",
+      "E6",
+      "E7",
+      "E8",
+      "E9",
+      "E10",
+      "E11",
+      "E12",
+      "F5",
+      "F6",
+      "F7",
+      "F8",
+      "F9",
+      "F10",
+      "F11",
+      "F12"
+    ],
+    "single_exact": true,
+    "paired": [
+      "E5",
+      "E6",
+      "E7",
+      "E8",
+      "E9",
+      "E10",
+      "E11",
+      "E12",
+      "F5",
+      "F6",
+      "F7",
+      "F8",
+      "F9",
+      "F10",
+      "F11",
+      "F12"
+    ],
+    "paired_exact": true,
+    "paired_status": "Review candidate",
+    "alignment": {
+      "alignment_correlation": 0.9788849383093557,
+      "shift_pitch": 0.0016964860260486603,
+      "rotation_degrees": 0.003963228104823142,
+      "median_change": 0.0092512140981853,
+      "source": "User-selected earlier snapshot; no automatic electrical assertion."
+    }
+  },
+  {
+    "seed": 27012,
+    "kind": "axial",
+    "stress": "lowcontrast",
+    "truth": [
+      "C12",
+      "C15"
+    ],
+    "single": [
+      "C12",
+      "C15"
+    ],
+    "single_exact": true,
+    "paired": [
+      "C12",
+      "C15"
+    ],
+    "paired_exact": true,
+    "paired_status": "Review candidate",
+    "alignment": {
+      "alignment_correlation": 0.9991933633454124,
+      "shift_pitch": 8.649647740336756e-05,
+      "rotation_degrees": 8.019432701669245e-05,
+      "median_change": 0.036496907472610474,
+      "source": "User-selected earlier snapshot; no automatic electrical assertion."
+    }
+  },
+  {
+    "seed": 27013,
+    "kind": "radial",
+    "stress": "lowcontrast",
+    "truth": [
+      "D7",
+      "D8"
+    ],
+    "single": [
+      "D8",
+      "D7"
+    ],
+    "single_exact": true,
+    "paired": [
+      "D8",
+      "D7"
+    ],
+    "paired_exact": true,
+    "paired_status": "Review candidate",
+    "alignment": {
+      "alignment_correlation": 0.9994983138950914,
+      "shift_pitch": 0.0005231381316358844,
+      "rotation_degrees": 0.0009486619575820301,
+      "median_change": 0.011283925268799067,
+      "source": "User-selected earlier snapshot; no automatic electrical assertion."
+    }
+  },
+  {
+    "seed": 27014,
+    "kind": "triple",
+    "stress": "lowcontrast",
+    "truth": [
+      "H8",
+      "H9",
+      "H10"
+    ],
+    "single": [
+      "H9",
+      "H8",
+      "H10"
+    ],
+    "single_exact": true,
+    "paired": [
+      "H8",
+      "H9",
+      "H10"
+    ],
+    "paired_exact": true,
+    "paired_status": "Review candidate",
+    "alignment": {
+      "alignment_correlation": 0.9648022743264486,
+      "shift_pitch": 0.0019204015843570232,
+      "rotation_degrees": 0.000438194321358672,
+      "median_change": 0.04206419363617897,
+      "source": "User-selected earlier snapshot; no automatic electrical assertion."
+    }
+  },
+  {
+    "seed": 27015,
+    "kind": "dip",
+    "stress": "lowcontrast",
+    "truth": [
+      "E18",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "F18",
+      "F19",
+      "F20",
+      "F21",
+      "F22",
+      "F23",
+      "F24"
+    ],
+    "single": [],
+    "single_exact": false,
+    "paired": [],
+    "paired_exact": false,
+    "paired_status": "Unresolved",
+    "alignment": {
+      "alignment_correlation": 0.9341185477549655,
+      "shift_pitch": 0.0013918148664136727,
+      "rotation_degrees": 0.0010928690371967186,
+      "median_change": 0.04364686459302902,
+      "source": "User-selected earlier snapshot; no automatic electrical assertion."
+    }
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "note": "Approximate image-pixel landmarks hand-read from source photographs (before comparing final fit); not survey-grade ground truth. Unordered outer terminal corner apertures, except board_18 where obscured corners are excluded. Error is nearest predicted corner or site as indicated; numbering not independently tested.",
+  "photos": [
+    {"file":"board_03.jpg","columns":17,"corners":[[123,118],[808,114],[828,574],[118,579]]},
+    {"file":"board_04.jpg","columns":30,"corners":[[285,208],[996,209],[993,474],[287,473]]},
+    {"file":"board_05.jpg","columns":30,"corners":[[110,43],[321,44],[320,593],[108,596]]},
+    {"file":"board_08.jpg","columns":63,"corners":[[91,452],[1110,109],[1190,268],[149,617]]},
+    {"file":"board_10.jpg","columns":30,"corners":[[214,219],[1147,338],[1092,692],[137,548]]},
+    {"file":"board_12.jpg","columns":30,"corners":[[169,93],[1178,236],[1121,611],[99,452]]},
+    {"file":"board_14.jpg","columns":30,"corners":[[345,255],[731,260],[730,1268],[347,1276]]},
+    {"file":"board_18.jpg","columns":30,"sites":[[368,285],[474,279],[544,274],[598,270],[889,319],[766,377],[877,370],[921,433]]}
+  ]
+}

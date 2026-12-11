@@ -1,0 +1,1133 @@
+{
+  "test": "resized existing dataset scenes (360 px longest side, blur, lower brightness, JPEG); not independent physical camera",
+  "stats": {
+    "V5.2": {
+      "truth": 10,
+      "uncertain": 27,
+      "proposals": 33,
+      "accepted": 6,
+      "correct": 6
+    },
+    "V5.3": {
+      "truth": 10,
+      "uncertain": 63,
+      "proposals": 78,
+      "accepted": 8,
+      "correct": 8
+    }
+  },
+  "details": [
+    {
+      "file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/test/images/IMG20240303110734_jpg.rf.63610b146291aa0a0a92eb1d4be35304.jpg",
+      "size": [
+        360,
+        360
+      ],
+      "known_truth": 1,
+      "V5.2": [
+        {
+          "label": "Unknown",
+          "box": [
+            144,
+            191,
+            257,
+            279
+          ],
+          "score": 0.6036154627799988
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            178,
+            274,
+            248,
+            358
+          ],
+          "score": 0.4039683938026428
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            58,
+            75,
+            127,
+            144
+          ],
+          "score": 0.5272957682609558
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            65,
+            195,
+            124,
+            243
+          ],
+          "score": 0.2574518024921417
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            161,
+            69,
+            225,
+            117
+          ],
+          "score": 0.48663854598999023
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            0,
+            0,
+            360,
+            10
+          ],
+          "score": 0.5414302349090576
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            92,
+            323,
+            181,
+            360
+          ],
+          "score": 0.7820262312889099
+        }
+      ],
+      "V5.3": [
+        {
+          "label": "Unknown",
+          "box": [
+            63,
+            200,
+            126,
+            222
+          ],
+          "score": 0.2599567472934723
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            144,
+            191,
+            257,
+            279
+          ],
+          "score": 0.6016985774040222
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            148,
+            274,
+            248,
+            358
+          ],
+          "score": 0.4394407570362091
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            58,
+            75,
+            127,
+            144
+          ],
+          "score": 0.528877854347229
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            164,
+            71,
+            222,
+            116
+          ],
+          "score": 0.2876242995262146
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            0,
+            0,
+            360,
+            10
+          ],
+          "score": 0.39799436926841736
+        }
+      ]
+    },
+    {
+      "file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/test/images/IMG_20240309_115756_jpg.rf.5e4c940cf19f7681b16b842bfb2da406.jpg",
+      "size": [
+        360,
+        360
+      ],
+      "known_truth": 2,
+      "V5.2": [
+        {
+          "label": "Unknown",
+          "box": [
+            60,
+            54,
+            191,
+            175
+          ],
+          "score": 0.4156223237514496
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            189,
+            0,
+            280,
+            128
+          ],
+          "score": 0.5257226228713989
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            80,
+            148,
+            255,
+            332
+          ],
+          "score": 0.5391994118690491
+        },
+        {
+          "label": "IC socket",
+          "box": [
+            214,
+            209,
+            305,
+            311
+          ],
+          "score": 0.8033154010772705
+        }
+      ],
+      "V5.3": [
+        {
+          "label": "Unknown",
+          "box": [
+            60,
+            54,
+            191,
+            175
+          ],
+          "score": 0.42318424582481384
+        },
+        {
+          "label": "Bridge rectifier",
+          "box": [
+            189,
+            0,
+            280,
+            128
+          ],
+          "score": 0.5850843191146851
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            80,
+            148,
+            255,
+            332
+          ],
+          "score": 0.5332382917404175
+        },
+        {
+          "label": "IC socket",
+          "box": [
+            214,
+            209,
+            305,
+            311
+          ],
+          "score": 0.8038960695266724
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            0,
+            196,
+            81,
+            360
+          ],
+          "score": 0.8190998435020447
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            251,
+            175,
+            267,
+            193
+          ],
+          "score": 0.7774105072021484
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            320,
+            244,
+            338,
+            259
+          ],
+          "score": 0.7888930439949036
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            0,
+            63,
+            8,
+            91
+          ],
+          "score": 0.4983993470668793
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            219,
+            334,
+            232,
+            347
+          ],
+          "score": 0.7607418894767761
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            351,
+            250,
+            360,
+            267
+          ],
+          "score": 0.7250528931617737
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            0,
+            183,
+            14,
+            193
+          ],
+          "score": 0.7689661979675293
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            2,
+            155,
+            14,
+            166
+          ],
+          "score": 0.6853575706481934
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            269,
+            181,
+            278,
+            195
+          ],
+          "score": 0.732066810131073
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            200,
+            337,
+            212,
+            345
+          ],
+          "score": 0.6479951739311218
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            344,
+            0,
+            360,
+            4
+          ],
+          "score": 0.5117238163948059
+        }
+      ]
+    },
+    {
+      "file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/test/images/IMG_20240309_113550_jpg.rf.48ac6bc569db45b40889b9fb146329c3.jpg",
+      "size": [
+        360,
+        360
+      ],
+      "known_truth": 2,
+      "V5.2": [
+        {
+          "label": "Unknown",
+          "box": [
+            5,
+            224,
+            238,
+            359
+          ],
+          "score": 0.647466242313385
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            41,
+            78,
+            108,
+            167
+          ],
+          "score": 0.4338681697845459
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            118,
+            48,
+            222,
+            142
+          ],
+          "score": 0.5535550713539124
+        },
+        {
+          "label": "IC socket",
+          "box": [
+            62,
+            132,
+            166,
+            222
+          ],
+          "score": 0.6395655274391174
+        },
+        {
+          "label": "Bridge rectifier",
+          "box": [
+            239,
+            72,
+            343,
+            213
+          ],
+          "score": 0.9896494746208191
+        }
+      ],
+      "V5.3": [
+        {
+          "label": "Unknown",
+          "box": [
+            137,
+            51,
+            220,
+            141
+          ],
+          "score": 0.5627257823944092
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            0,
+            224,
+            263,
+            360
+          ],
+          "score": 0.6448640823364258
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            41,
+            78,
+            108,
+            167
+          ],
+          "score": 0.4551926255226135
+        },
+        {
+          "label": "IC socket",
+          "box": [
+            62,
+            132,
+            166,
+            222
+          ],
+          "score": 0.6397224068641663
+        },
+        {
+          "label": "Bridge rectifier",
+          "box": [
+            239,
+            72,
+            343,
+            213
+          ],
+          "score": 0.9914231300354004
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            254,
+            304,
+            292,
+            329
+          ],
+          "score": 0.7807607650756836
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            0,
+            0,
+            91,
+            10
+          ],
+          "score": 0.48011699318885803
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            300,
+            311,
+            343,
+            321
+          ],
+          "score": 0.666386067867279
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            319,
+            258,
+            345,
+            274
+          ],
+          "score": 0.7504479289054871
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            34,
+            53,
+            64,
+            65
+          ],
+          "score": 0.7193122506141663
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            292,
+            346,
+            321,
+            358
+          ],
+          "score": 0.5555208325386047
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            261,
+            290,
+            283,
+            302
+          ],
+          "score": 0.7172341346740723
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            323,
+            350,
+            348,
+            360
+          ],
+          "score": 0.598565399646759
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            327,
+            272,
+            338,
+            284
+          ],
+          "score": 0.8189347386360168
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            350,
+            311,
+            360,
+            324
+          ],
+          "score": 0.6834585070610046
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            0,
+            26,
+            10,
+            38
+          ],
+          "score": 0.7034017443656921
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            278,
+            280,
+            293,
+            288
+          ],
+          "score": 0.521142303943634
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            304,
+            333,
+            315,
+            343
+          ],
+          "score": 0.7628405094146729
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            269,
+            267,
+            280,
+            275
+          ],
+          "score": 0.613002359867096
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            71,
+            44,
+            92,
+            48
+          ],
+          "score": 0.5419349074363708
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            320,
+            285,
+            334,
+            291
+          ],
+          "score": 0.639471709728241
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            15,
+            16,
+            27,
+            22
+          ],
+          "score": 0.6569671630859375
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            0,
+            15,
+            5,
+            26
+          ],
+          "score": 0.5454615950584412
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            326,
+            344,
+            337,
+            349
+          ],
+          "score": 0.7164047360420227
+        }
+      ]
+    },
+    {
+      "file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/test/images/IMG_20240309_115144_jpg.rf.4fe810a85a7b8edd688e18de1b06c451.jpg",
+      "size": [
+        360,
+        360
+      ],
+      "known_truth": 3,
+      "V5.2": [
+        {
+          "label": "Unknown",
+          "box": [
+            59,
+            156,
+            213,
+            359
+          ],
+          "score": 0.5643813014030457
+        },
+        {
+          "label": "IC socket",
+          "box": [
+            218,
+            192,
+            287,
+            263
+          ],
+          "score": 0.9305592775344849
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            180,
+            30,
+            314,
+            140
+          ],
+          "score": 0.5521148443222046
+        },
+        {
+          "label": "IC socket",
+          "box": [
+            128,
+            58,
+            175,
+            164
+          ],
+          "score": 0.8853999972343445
+        }
+      ],
+      "V5.3": [
+        {
+          "label": "Unknown",
+          "box": [
+            59,
+            156,
+            213,
+            359
+          ],
+          "score": 0.5675325989723206
+        },
+        {
+          "label": "IC socket",
+          "box": [
+            218,
+            192,
+            287,
+            263
+          ],
+          "score": 0.9338135719299316
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            180,
+            30,
+            314,
+            140
+          ],
+          "score": 0.5472660660743713
+        },
+        {
+          "label": "IC socket",
+          "box": [
+            137,
+            57,
+            173,
+            159
+          ],
+          "score": 0.8825518488883972
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            137,
+            137,
+            169,
+            165
+          ],
+          "score": 0.32328712940216064
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            304,
+            0,
+            343,
+            5
+          ],
+          "score": 0.4101336896419525
+        }
+      ]
+    },
+    {
+      "file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/test/images/IMG_20240303_110417_jpg.rf.5bb96e2308c82ffcd12c96cb02718d29.jpg",
+      "size": [
+        360,
+        360
+      ],
+      "known_truth": 1,
+      "V5.2": [
+        {
+          "label": "Unknown",
+          "box": [
+            149,
+            106,
+            222,
+            192
+          ],
+          "score": 0.5280914902687073
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            88,
+            139,
+            150,
+            286
+          ],
+          "score": 0.6149167418479919
+        },
+        {
+          "label": "Potentiometer",
+          "box": [
+            188,
+            48,
+            220,
+            106
+          ],
+          "score": 0.5597177147865295
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            222,
+            65,
+            275,
+            114
+          ],
+          "score": 0.5296202898025513
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            186,
+            141,
+            239,
+            197
+          ],
+          "score": 0.5369515419006348
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            220,
+            0,
+            360,
+            69
+          ],
+          "score": 0.5642479658126831
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            0,
+            181,
+            32,
+            360
+          ],
+          "score": 0.8202626705169678
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            286,
+            80,
+            320,
+            168
+          ],
+          "score": 0.26907944679260254
+        }
+      ],
+      "V5.3": [
+        {
+          "label": "Unknown",
+          "box": [
+            149,
+            106,
+            222,
+            192
+          ],
+          "score": 0.5241564512252808
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            86,
+            139,
+            150,
+            312
+          ],
+          "score": 0.624110221862793
+        },
+        {
+          "label": "Potentiometer",
+          "box": [
+            188,
+            48,
+            220,
+            106
+          ],
+          "score": 0.7502532005310059
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            222,
+            65,
+            275,
+            114
+          ],
+          "score": 0.5193935036659241
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            186,
+            141,
+            239,
+            197
+          ],
+          "score": 0.5148857235908508
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            286,
+            80,
+            323,
+            168
+          ],
+          "score": 0.3005484640598297
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            220,
+            0,
+            360,
+            69
+          ],
+          "score": 0.5096919536590576
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            0,
+            181,
+            32,
+            360
+          ],
+          "score": 0.7097627520561218
+        }
+      ]
+    },
+    {
+      "file": "ElectroCom61 A Multiclass Dataset for Detection of Electronic Components/ElectroCom-61_v2/test/images/IMG_20240303_110327_jpg.rf.9aacba9e261340e8a72859a91fab648f.jpg",
+      "size": [
+        360,
+        360
+      ],
+      "known_truth": 1,
+      "V5.2": [
+        {
+          "label": "Unknown",
+          "box": [
+            99,
+            99,
+            194,
+            205
+          ],
+          "score": 0.5622378587722778
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            68,
+            191,
+            145,
+            297
+          ],
+          "score": 0.5571922659873962
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            0,
+            79,
+            104,
+            290
+          ],
+          "score": 0.5320819020271301
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            157,
+            55,
+            208,
+            109
+          ],
+          "score": 0.45521441102027893
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            210,
+            79,
+            252,
+            149
+          ],
+          "score": 0.390488862991333
+        }
+      ],
+      "V5.3": [
+        {
+          "label": "Unknown",
+          "box": [
+            99,
+            99,
+            194,
+            205
+          ],
+          "score": 0.561026930809021
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            69,
+            195,
+            143,
+            296
+          ],
+          "score": 0.47669312357902527
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            0,
+            79,
+            104,
+            290
+          ],
+          "score": 0.5038614869117737
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            211,
+            77,
+            252,
+            148
+          ],
+          "score": 0.4421360492706299
+        },
+        {
+          "label": "Potentiometer",
+          "box": [
+            159,
+            58,
+            206,
+            108
+          ],
+          "score": 0.5634768009185791
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            221,
+            0,
+            360,
+            89
+          ],
+          "score": 0.46849825978279114
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            236,
+            154,
+            327,
+            234
+          ],
+          "score": 0.5987680554389954
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            33,
+            20,
+            69,
+            44
+          ],
+          "score": 0.7129588723182678
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            68,
+            22,
+            106,
+            35
+          ],
+          "score": 0.6607405543327332
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            174,
+            0,
+            192,
+            25
+          ],
+          "score": 0.5702406764030457
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            157,
+            10,
+            170,
+            22
+          ],
+          "score": 0.6020415425300598
+        },
+        {
+          "label": "Unknown",
+          "box": [
+            140,
+            50,
+            146,
+            63
+          ],
+          "score": 0.4592665731906891
+        }
+      ]
+    }
+  ]
+}

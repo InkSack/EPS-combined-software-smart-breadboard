@@ -1,0 +1,31 @@
+{
+  "new_real_photo_crops": 24,
+  "new_source_files": 18,
+  "training_views": 282,
+  "test_views": 175,
+  "source_counts": {
+    "targeted new photo": 24,
+    "targeted new photo degraded": 57,
+    "real empty grid negatives": 175,
+    "real rail negatives": 56,
+    "V12 heldout photo": 145
+  },
+  "source_results": {
+    "V12 heldout photo": {
+      "n": 145,
+      "v13_base_correct": 134,
+      "targeted_correct": 133
+    },
+    "real empty grid negatives": {
+      "n": 25,
+      "v13_base_correct": 25,
+      "targeted_correct": 25
+    },
+    "targeted new photo": {
+      "n": 5,
+      "v13_base_correct": 2,
+      "targeted_correct": 3
+    }
+  },
+  "decision": "Not promoted: no demonstrated aggregate gain"
+}

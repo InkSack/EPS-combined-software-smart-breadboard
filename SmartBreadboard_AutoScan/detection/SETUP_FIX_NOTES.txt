@@ -1,0 +1,6 @@
+V8 launcher compatibility update
+- Windows setup now checks and selects x64 Python 3.12 explicitly.
+- A separate .venv312 avoids reusing the failed Python 3.15 environment.
+- No neural model, research data or ESP32 firmware changes.
+- Python 3.12 Windows wheels for ONNX Runtime verified on PyPI.
+- Windows execution not tested here; launcher structure and archive checked.

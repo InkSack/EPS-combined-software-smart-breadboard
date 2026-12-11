@@ -1,0 +1,452 @@
+[
+  {
+    "file": "board_03.jpg",
+    "scale": 1,
+    "truth": 5,
+    "localized": 3,
+    "correct": 3,
+    "accepted": 10,
+    "review": 2,
+    "time_s": 41.3,
+    "matches": [
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.788
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.457
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.407
+      }
+    ],
+    "boxes": [
+      [
+        [
+          380,
+          74,
+          459,
+          118
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          173,
+          110,
+          313,
+          181
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          350,
+          98,
+          379,
+          126
+        ],
+        "Transistor / TO-92",
+        "Transistor / TO-92"
+      ],
+      [
+        [
+          617,
+          111,
+          741,
+          187
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          790,
+          96,
+          825,
+          129
+        ],
+        "Transistor / TO-92",
+        "Transistor / TO-92"
+      ],
+      [
+        [
+          579,
+          139,
+          617,
+          184
+        ],
+        null,
+        "Resistor"
+      ],
+      [
+        [
+          744,
+          132,
+          786,
+          177
+        ],
+        "Transistor / TO-92",
+        "Transistor / TO-92"
+      ],
+      [
+        [
+          744,
+          176,
+          788,
+          215
+        ],
+        "Transistor / TO-92",
+        "Transistor / TO-92"
+      ],
+      [
+        [
+          320,
+          222,
+          358,
+          258
+        ],
+        "Transistor / TO-92",
+        "Transistor / TO-92"
+      ],
+      [
+        [
+          525,
+          295,
+          580,
+          332
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          119,
+          312,
+          187,
+          367
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          710,
+          361,
+          754,
+          404
+        ],
+        "Resistor",
+        "Resistor"
+      ]
+    ],
+    "info": {
+      "reason": "Background estimated from snapshot (full-frame fallback) | 27 tiles | 320 candidate regions | grid scale ~12px (estimate).",
+      "pitch": 12,
+      "tiles": 27,
+      "proposals": 320,
+      "capped": true
+    }
+  },
+  {
+    "file": "board_03.jpg",
+    "scale": 0.55,
+    "truth": 5,
+    "localized": 4,
+    "correct": 4,
+    "accepted": 7,
+    "review": 3,
+    "time_s": 38.9,
+    "matches": [
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.634
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.476
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.388
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.326
+      }
+    ],
+    "boxes": [
+      [
+        [
+          200,
+          29,
+          292,
+          74
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          58,
+          54,
+          174,
+          101
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          359,
+          65,
+          395,
+          106
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          293,
+          76,
+          316,
+          99
+        ],
+        null,
+        "Potentiometer"
+      ],
+      [
+        [
+          338,
+          72,
+          357,
+          104
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          411,
+          76,
+          431,
+          94
+        ],
+        "Transistor / TO-92",
+        "Transistor / TO-92"
+      ],
+      [
+        [
+          284,
+          161,
+          322,
+          190
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          65,
+          171,
+          102,
+          199
+        ],
+        null,
+        "Buzzer"
+      ],
+      [
+        [
+          386,
+          172,
+          426,
+          192
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          368,
+          210,
+          403,
+          231
+        ],
+        null,
+        "Resistor"
+      ]
+    ],
+    "info": {
+      "reason": "Background estimated from snapshot (full-frame fallback) | 16 tiles | 320 candidate regions | grid scale ~7px (estimate).",
+      "pitch": 7,
+      "tiles": 16,
+      "proposals": 320,
+      "capped": true
+    }
+  },
+  {
+    "file": "board_18.jpg",
+    "scale": 1,
+    "truth": 10,
+    "localized": 3,
+    "correct": 0,
+    "accepted": 1,
+    "review": 5,
+    "time_s": 6.8,
+    "matches": [
+      {
+        "truth": "Transistor / TO-92",
+        "label": null,
+        "candidate": "Inductor",
+        "iou": 0.812
+      },
+      {
+        "truth": "Electrolytic capacitor",
+        "label": null,
+        "candidate": "Film capacitor",
+        "iou": 0.657
+      },
+      {
+        "truth": "Resistor",
+        "label": null,
+        "candidate": "Resistor",
+        "iou": 0.313
+      }
+    ],
+    "boxes": [
+      [
+        [
+          742,
+          241,
+          838,
+          304
+        ],
+        null,
+        "Film capacitor"
+      ],
+      [
+        [
+          694,
+          258,
+          764,
+          491
+        ],
+        null,
+        "Resistor"
+      ],
+      [
+        [
+          625,
+          298,
+          689,
+          456
+        ],
+        null,
+        "Resistor"
+      ],
+      [
+        [
+          671,
+          335,
+          699,
+          381
+        ],
+        null,
+        "Resistor"
+      ],
+      [
+        [
+          772,
+          352,
+          801,
+          371
+        ],
+        "Film capacitor",
+        "Film capacitor"
+      ],
+      [
+        [
+          728,
+          429,
+          768,
+          471
+        ],
+        null,
+        "Inductor"
+      ]
+    ],
+    "info": {
+      "reason": "Background estimated from snapshot (grid support) | 27 tiles | 37 candidate regions | grid scale ~18px (estimate).",
+      "pitch": 18,
+      "tiles": 27,
+      "proposals": 37,
+      "capped": false
+    }
+  },
+  {
+    "file": "board_18.jpg",
+    "scale": 0.55,
+    "truth": 10,
+    "localized": 1,
+    "correct": 1,
+    "accepted": 2,
+    "review": 0,
+    "time_s": 8.8,
+    "matches": [
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.797
+      }
+    ],
+    "boxes": [
+      [
+        [
+          343,
+          163,
+          384,
+          253
+        ],
+        "Resistor",
+        "Resistor"
+      ],
+      [
+        [
+          398,
+          223,
+          415,
+          253
+        ],
+        "Resistor",
+        "Resistor"
+      ]
+    ],
+    "info": {
+      "reason": "Background estimated from snapshot (grid support) | 22 tiles | 60 candidate regions | grid scale ~10px (estimate).",
+      "pitch": 10,
+      "tiles": 22,
+      "proposals": 60,
+      "capped": false
+    }
+  }
+]

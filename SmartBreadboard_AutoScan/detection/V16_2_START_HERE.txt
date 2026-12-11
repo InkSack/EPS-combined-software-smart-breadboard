@@ -1,0 +1,39 @@
+EPS SMART BREADBOARD — V16.2 | REGISTERED COMPONENT RECOGNITION
+================================================================
+Complete standalone release. Extract the entire ZIP into a new folder.
+Your working XIAO ESP32-S3 Sense / OV5640 AF protocol-4 firmware is unchanged.
+No reflash, previous version or manual model training needed.
+
+1. Double-click START_Windows.bat (64-bit Python 3.12 launcher).
+2. To verify the supplied failure case before connecting the camera, choose
+   Open photo & scan -> research/v16_2/phone_development.jpeg.
+   Expect 7 body regions: 2 LEDs, 2 electrolytic capacitors, 1 resistor and
+   2 visual-package review candidates. The exact dipped types cannot be
+   determined confidently from the compressed photograph.
+3. Keep Filter board features checked: it enables the new shared registration
+   and scene classifier. Default match floor is 55%. Cyan circles are observed
+   terminal aperture candidates; blue squares are provisional rail candidates.
+   No full-length overlay lines obscure the photo. Select a box/table row
+   to reveal the full label, uncertainty and crop.
+4. Connect USB, use the unchanged orientation and autofocus controls. Select
+   5 MP snapshot and 3-frame burst. Hold steady, fill the frame with the board
+   (all four corners visible), and click Capture & Scan. Diffuse lighting
+   reduces shadows and makes thin leads visible. No empty-board baseline.
+5. Click Grid & pins (V16.2). The current registered geometry is reused.
+   Check printed row/column labels; reverse letters/numbers if necessary.
+   Confirm printed numbering, then Map component pins. This separate
+   workbench analyses every labelled component in a background job.
+6. Review candidates before confirming. Solid segments indicate visual
+   trace evidence, not electrical contact. Unknown packages require a
+   package choice in the pin workbench. Hidden pins remain unresolved if
+   evidence is inadequate. Export JSON/PNG for review.
+7. Optional Tag missed part / Remember label stores a local descriptor in a
+   new V16.2 memory file. Old V16.1 embeddings remain untouched, but do not
+   migrate automatically (different descriptor). No manual training required.
+8. Unsupported, cropped or conflicting grid layouts automatically fall back
+   to the previous visual detector; the UI says unregistered fallback.
+   Use the grid profile or four named anchors to verify geometry, not guesses.
+   Single part (tight close-up) preserves the earlier neural detector.
+
+See V16_2_GUIDE.md and research/v16_2/RESULTS.md, datasets, test logs and
+annotated results. All recognition runs on the PC, ESP32 supplies images.

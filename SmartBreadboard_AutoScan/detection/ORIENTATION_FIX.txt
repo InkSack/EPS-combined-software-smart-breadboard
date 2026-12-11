@@ -1,0 +1,20 @@
+V13.1 CAMERA ORIENTATION FIX
+
+Use START_Windows.bat as usual. No Arduino upload is required.
+The host now corrects left/right mirroring by default for all USB JPEG frames.
+Check the breadboard row/column lettering in the live preview.
+
+Camera orientation:
+  Correct mirror (left/right)  - default
+  As received (no correction)  - if the camera already shows correct lettering
+  Flip top/bottom              - vertical reflection
+  Rotate 180 degrees           - upside-down view
+  Rotate 90 degrees clockwise or counterclockwise  - portrait mounting
+
+The setting is saved on this computer in camera_orientation.json.
+Changing it clears previous scan coordinates and reference, so rescan.
+The lower-level sensor mirror/flip checkboxes are advanced options and normally
+should be left as they were to avoid applying redundant transforms.
+
+V13 geometry, models, research, memory, autofocus, exposure and capture remain
+unchanged. Camera firmware and USB commands are unchanged.

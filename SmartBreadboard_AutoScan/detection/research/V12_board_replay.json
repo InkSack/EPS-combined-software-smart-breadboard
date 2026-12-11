@@ -1,0 +1,118 @@
+[
+  {
+    "file": "board_18.jpg",
+    "scale": 0.55,
+    "truth": 10,
+    "localized": 6,
+    "correct": 3,
+    "accepted": 7,
+    "review": 14,
+    "time_s": 118.5,
+    "matches": [
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.848
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.718
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.665
+      },
+      {
+        "truth": "Electrolytic capacitor",
+        "label": null,
+        "candidate": "Inductor",
+        "iou": 0.481
+      },
+      {
+        "truth": "DIP integrated circuit",
+        "label": null,
+        "candidate": "Bridge rectifier",
+        "iou": 0.359
+      },
+      {
+        "truth": "LED",
+        "label": null,
+        "candidate": "Film capacitor",
+        "iou": 0.255
+      }
+    ],
+    "info": {
+      "reason": "Board-localized snapshot | Background estimated from snapshot (full-frame fallback) | 13 tiles | 320 candidate regions, 294 second-pass comparisons | 112 learned proposals | 512 adaptive rescans | grid scale ~10px (estimate). 1 low-priority review regions omitted.",
+      "pitch": 10,
+      "tiles": 13,
+      "proposals": 320,
+      "capped": true
+    }
+  },
+  {
+    "file": "board_18.jpg",
+    "scale": 1,
+    "truth": 10,
+    "localized": 7,
+    "correct": 2,
+    "accepted": 14,
+    "review": 28,
+    "time_s": 113.7,
+    "matches": [
+      {
+        "truth": "Transistor / TO-92",
+        "label": "Inductor",
+        "candidate": "Inductor",
+        "iou": 0.856
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.678
+      },
+      {
+        "truth": "Resistor",
+        "label": null,
+        "candidate": "Resistor",
+        "iou": 0.547
+      },
+      {
+        "truth": "Resistor",
+        "label": "Resistor",
+        "candidate": "Resistor",
+        "iou": 0.397
+      },
+      {
+        "truth": "DIP integrated circuit",
+        "label": "Bridge rectifier",
+        "candidate": "Bridge rectifier",
+        "iou": 0.375
+      },
+      {
+        "truth": "Crystal / resonator",
+        "label": null,
+        "candidate": "Bridge rectifier",
+        "iou": 0.34
+      },
+      {
+        "truth": "Electrolytic capacitor",
+        "label": null,
+        "candidate": "Electrolytic capacitor",
+        "iou": 0.309
+      }
+    ],
+    "info": {
+      "reason": "Board-localized snapshot | Background estimated from snapshot (full-frame fallback) | 46 tiles | 320 candidate regions, 287 second-pass comparisons | 210 learned proposals | 463 adaptive rescans | grid scale ~14px (estimate). 8 low-priority review regions omitted.",
+      "pitch": 14,
+      "tiles": 46,
+      "proposals": 320,
+      "capped": true
+    }
+  }
+]
